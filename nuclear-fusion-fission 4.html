@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>5.3 Nuclear Fusion &amp; Fission – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./radioactivity-decay.html" rel="next">
+<link href="./kinetic-theory.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./nuclear-fusion-fission.html">5.3 Nuclear Fusion &amp; Fission</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-big-picture-核心思路" id="toc-the-big-picture-核心思路" class="nav-link" data-scroll-target="#the-big-picture-核心思路">The big picture / 核心思路</a></li>
+  </ul></li>
+  <li><a href="#nuclear-binding-energy-mass-deficit-核结合能与质量亏损" id="toc-nuclear-binding-energy-mass-deficit-核结合能与质量亏损" class="nav-link" data-scroll-target="#nuclear-binding-energy-mass-deficit-核结合能与质量亏损">5.9 Nuclear Binding Energy &amp; Mass Deficit / 核结合能与质量亏损</a>
+  <ul class="collapse">
+  <li><a href="#mass-defect-质量亏损" id="toc-mass-defect-质量亏损" class="nav-link" data-scroll-target="#mass-defect-质量亏损">Mass defect / 质量亏损</a></li>
+  <li><a href="#binding-energy-结合能" id="toc-binding-energy-结合能" class="nav-link" data-scroll-target="#binding-energy-结合能">Binding energy / 结合能</a></li>
+  <li><a href="#mass-energy-equivalence-质量-能量等价" id="toc-mass-energy-equivalence-质量-能量等价" class="nav-link" data-scroll-target="#mass-energy-equivalence-质量-能量等价">Mass-energy equivalence / 质量-能量等价</a></li>
+  <li><a href="#worked-example-1-例题-1-oxygen-16-binding-energy" id="toc-worked-example-1-例题-1-oxygen-16-binding-energy" class="nav-link" data-scroll-target="#worked-example-1-例题-1-oxygen-16-binding-energy">Worked example 1 / 例题 1 · Oxygen-16 binding energy</a></li>
+  </ul></li>
+  <li><a href="#atomic-mass-unit-原子质量单位" id="toc-atomic-mass-unit-原子质量单位" class="nav-link" data-scroll-target="#atomic-mass-unit-原子质量单位">5.10 Atomic Mass Unit / 原子质量单位</a>
+  <ul class="collapse">
+  <li><a href="#definition-and-conversions-定义与换算" id="toc-definition-and-conversions-定义与换算" class="nav-link" data-scroll-target="#definition-and-conversions-定义与换算">Definition and conversions / 定义与换算</a></li>
+  </ul></li>
+  <li><a href="#binding-energy-per-nucleon-graph-每核子的结合能图像" id="toc-binding-energy-per-nucleon-graph-每核子的结合能图像" class="nav-link" data-scroll-target="#binding-energy-per-nucleon-graph-每核子的结合能图像">5.11 Binding Energy per Nucleon Graph / 每核子的结合能图像</a>
+  <ul class="collapse">
+  <li><a href="#definition-and-stability-定义与稳定性" id="toc-definition-and-stability-定义与稳定性" class="nav-link" data-scroll-target="#definition-and-stability-定义与稳定性">Definition and stability / 定义与稳定性</a></li>
+  <li><a href="#reading-and-drawing-the-graph-读图与作图" id="toc-reading-and-drawing-the-graph-读图与作图" class="nav-link" data-scroll-target="#reading-and-drawing-the-graph-读图与作图">Reading and drawing the graph / 读图与作图</a></li>
+  <li><a href="#worked-calculation-计算方法" id="toc-worked-calculation-计算方法" class="nav-link" data-scroll-target="#worked-calculation-计算方法">Worked calculation / 计算方法</a></li>
+  </ul></li>
+  <li><a href="#nuclear-fusion-fission-核聚变与核裂变" id="toc-nuclear-fusion-fission-核聚变与核裂变" class="nav-link" data-scroll-target="#nuclear-fusion-fission-核聚变与核裂变">5.12 Nuclear Fusion &amp; Fission / 核聚变与核裂变</a>
+  <ul class="collapse">
+  <li><a href="#nuclear-fission-核裂变" id="toc-nuclear-fission-核裂变" class="nav-link" data-scroll-target="#nuclear-fission-核裂变">Nuclear fission / 核裂变</a></li>
+  <li><a href="#nuclear-fusion-核聚变" id="toc-nuclear-fusion-核聚变" class="nav-link" data-scroll-target="#nuclear-fusion-核聚变">Nuclear fusion / 核聚变</a></li>
+  <li><a href="#conditions-for-fusion-核聚变条件" id="toc-conditions-for-fusion-核聚变条件" class="nav-link" data-scroll-target="#conditions-for-fusion-核聚变条件">Conditions for fusion / 核聚变条件</a></li>
+  <li><a href="#fusion-versus-fission-聚变与裂变比较" id="toc-fusion-versus-fission-聚变与裂变比较" class="nav-link" data-scroll-target="#fusion-versus-fission-聚变与裂变比较">Fusion versus fission / 聚变与裂变比较</a></li>
+  <li><a href="#worked-example-2-例题-2-why-does-a-nuclear-reaction-release-energy" id="toc-worked-example-2-例题-2-why-does-a-nuclear-reaction-release-energy" class="nav-link" data-scroll-target="#worked-example-2-例题-2-why-does-a-nuclear-reaction-release-energy">Worked example 2 / 例题 2 · Why does a nuclear reaction release energy?</a></li>
+  </ul></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#check-1-检查-1-mass-defect" id="toc-check-1-检查-1-mass-defect" class="nav-link" data-scroll-target="#check-1-检查-1-mass-defect">Check 1 / 检查 1 · Mass defect</a></li>
+  <li><a href="#check-2-检查-2-binding-energy" id="toc-check-2-检查-2-binding-energy" class="nav-link" data-scroll-target="#check-2-检查-2-binding-energy">Check 2 / 检查 2 · Binding energy</a></li>
+  <li><a href="#check-3-检查-3-stability" id="toc-check-3-检查-3-stability" class="nav-link" data-scroll-target="#check-3-检查-3-stability">Check 3 / 检查 3 · Stability</a></li>
+  <li><a href="#check-4-检查-4-fusion-and-fission" id="toc-check-4-检查-4-fusion-and-fission" class="nav-link" data-scroll-target="#check-4-检查-4-fusion-and-fission">Check 4 / 检查 4 · Fusion and fission</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试清单" id="toc-exam-checklist-考试清单" class="nav-link" data-scroll-target="#exam-checklist-考试清单">Exam checklist / 考试清单</a></li>
+  <li><a href="#source-note-来源说明" id="toc-source-note-来源说明" class="nav-link" data-scroll-target="#source-note-来源说明">Source note / 来源说明</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">5.3 Nuclear Fusion &amp; Fission</h1>
+<p class="subtitle lead">Mass defect, binding energy, nuclear stability and fusion / 质量亏损、结合能、核稳定性与核聚变</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>define <strong>mass defect</strong> and <strong>binding energy</strong>;</li>
+<li>use mass-energy equivalence, <span class="math inline">\(\Delta E=\Delta mc^2\)</span>;</li>
+<li>use the unified atomic mass unit <span class="math inline">\(\mathrm{u}\)</span> and convert between mass and energy;</li>
+<li>calculate and interpret <strong>binding energy per nucleon</strong>;</li>
+<li>explain why light nuclei undergo <strong>fusion</strong> and heavy nuclei undergo <strong>fission</strong>;</li>
+<li>describe the conditions and products of nuclear fusion, including the deuterium-tritium reaction;</li>
+<li>draw and interpret a binding energy per nucleon graph in an exam.</li>
+</ul>
+<section id="the-big-picture-核心思路" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-big-picture-核心思路">The big picture / 核心思路</h3>
+<p>The nucleus is more stable when its nucleons are more strongly bound. The key quantity is <strong>binding energy per nucleon</strong>. It rises for light nuclei, reaches a maximum near iron, then falls slowly for very heavy nuclei.</p>
+<p>Energy is released when a reaction moves products towards the maximum of this graph:</p>
+<ul>
+<li><strong>Fusion</strong>: light nuclei combine to form a heavier nucleus;</li>
+<li><strong>Fission</strong>: a heavy nucleus splits into smaller nuclei.</li>
+</ul>
+<p>Both processes release energy because the products have a greater total binding energy than the original nucleus or nuclei.</p>
+<p><span class="tag">Mass Defect</span> <span class="tag">Binding Energy</span> <span class="tag">Nuclear Stability</span> <span class="tag">Fusion</span> <span class="tag">Fission</span></p>
+</section>
+</section>
+<section id="nuclear-binding-energy-mass-deficit-核结合能与质量亏损" class="level2">
+<h2 class="anchored" data-anchor-id="nuclear-binding-energy-mass-deficit-核结合能与质量亏损">5.9 Nuclear Binding Energy &amp; Mass Deficit / 核结合能与质量亏损</h2>
+<section id="mass-defect-质量亏损" class="level3 formula-panel">
+<h3 class="anchored" data-anchor-id="mass-defect-质量亏损">Mass defect / 质量亏损</h3>
+<p>The measured mass of a nucleus is less than the sum of the masses of its separated protons and neutrons. This difference is the <strong>mass defect</strong> <span class="math inline">\(\Delta m\)</span>:</p>
+<p><span class="math display">\[
+\Delta m=Zm_p+(A-Z)m_n-m_{\mathrm{nucleus}}.
+\]</span></p>
+<p>Here <span class="math inline">\(Z\)</span> is the proton number, <span class="math inline">\(A\)</span> is the nucleon number, <span class="math inline">\(m_p\)</span> is the proton mass and <span class="math inline">\(m_n\)</span> is the neutron mass.</p>
+<p>The separated nucleons have a greater mass than the bound nucleus. When the nucleus forms, this mass difference is converted into released energy.</p>
+</section>
+<div class="knowledge-figure">
+<p><img src="assets/notes/nuclear-fusion-fission/binding-energy-separation.png" class="img-fluid" alt="Original independently extracted diagram comparing a bound carbon nucleus with separated nucleons and their masses"></p>
+<p>Bound nucleons have a smaller total mass than separated nucleons. This does not mean that nucleons have disappeared; it means that the system has lower mass-energy when it is bound.</p>
+</div>
+<section id="binding-energy-结合能" class="level3">
+<h3 class="anchored" data-anchor-id="binding-energy-结合能">Binding energy / 结合能</h3>
+<p><strong>Binding energy</strong> is the energy required to completely separate a nucleus into its constituent protons and neutrons.</p>
+<p>Using mass-energy equivalence:</p>
+<p><span class="math display">\[
+E_b=\Delta mc^2,
+\]</span></p>
+<p>where <span class="math inline">\(E_b\)</span> is the binding energy in joules, <span class="math inline">\(\Delta m\)</span> is in kilograms and <span class="math inline">\(c=3.00\times10^8\ \mathrm{m\,s^{-1}}\)</span>.</p>
+<ul>
+<li>Formation of the nucleus releases the same amount of energy as its binding energy.</li>
+<li>Separating the nucleus requires energy input.</li>
+<li>Binding energy is not simply energy “stored inside” the nucleus; it is the energy needed to pull the nucleus apart.</li>
+</ul>
+</section>
+<section id="mass-energy-equivalence-质量-能量等价" class="level3">
+<h3 class="anchored" data-anchor-id="mass-energy-equivalence-质量-能量等价">Mass-energy equivalence / 质量-能量等价</h3>
+<p>Einstein’s equation applies to nuclear reactions, particle collisions, fusion and fission:</p>
+<p><span class="math display">\[
+\Delta E=\Delta mc^2.
+\]</span></p>
+<p>If <span class="math inline">\(\Delta m\)</span> is calculated in kg, the result is in J. For nuclear calculations, the energy may then be converted using <span class="math inline">\(1\ \mathrm{eV}=1.60\times10^{-19}\ \mathrm{J}\)</span>.</p>
+</section>
+<section id="worked-example-1-例题-1-oxygen-16-binding-energy" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-1-例题-1-oxygen-16-binding-energy">Worked example 1 / 例题 1 · Oxygen-16 binding energy</h3>
+<p>The binding energy per nucleon of Oxygen-16 is <span class="math inline">\(7.98\ \mathrm{MeV}\)</span>. Determine the approximate total energy required to completely separate its nucleons.</p>
+<p><strong>Solution / 解</strong></p>
+<p>Oxygen-16 contains <span class="math inline">\(A=16\)</span> nucleons:</p>
+<p><span class="math display">\[
+E_b=(7.98)(16)=127.68\ \mathrm{MeV}.
+\]</span></p>
+<p><strong>Answer / 答案：</strong> <span class="math inline">\(E_b\approx127.7\ \mathrm{MeV}\)</span>.</p>
+</section>
+</section>
+<section id="atomic-mass-unit-原子质量单位" class="level2">
+<h2 class="anchored" data-anchor-id="atomic-mass-unit-原子质量单位">5.10 Atomic Mass Unit / 原子质量单位</h2>
+<section id="definition-and-conversions-定义与换算" class="level3 formula-panel">
+<h3 class="anchored" data-anchor-id="definition-and-conversions-定义与换算">Definition and conversions / 定义与换算</h3>
+<p>The unified atomic mass unit, written as <span class="math inline">\(\mathrm{u}\)</span>, is defined as one-twelfth of the mass of one Carbon-12 atom.</p>
+<p><span class="math display">\[
+1\ \mathrm{u}=1.66\times10^{-27}\ \mathrm{kg}.
+\]</span></p>
+<p>Because mass and energy are equivalent:</p>
+<p><span class="math display">\[
+1\ \mathrm{u}\,c^2=931.5\ \mathrm{MeV}.
+\]</span></p>
+<p>The mass of an atom or nucleus is approximately its nucleon number in <span class="math inline">\(\mathrm{u}\)</span>, although the actual mass is slightly lower because of the mass defect.</p>
+</section>
+<div class="knowledge-figure">
+<p><img src="assets/notes/nuclear-fusion-fission/atomic-mass-unit.png" class="img-fluid" alt="Original independently extracted table of approximate masses of common particles in atomic mass units"></p>
+<p>Typical approximate values are proton <span class="math inline">\(\approx1\ \mathrm{u}\)</span>, neutron <span class="math inline">\(\approx1\ \mathrm{u}\)</span>, electron <span class="math inline">\(\approx0.0005\ \mathrm{u}\)</span> and alpha particle <span class="math inline">\(\approx4\ \mathrm{u}\)</span>.</p>
+</div>
+<div class="knowledge-figure">
+<p><img src="assets/notes/nuclear-fusion-fission/mass-unit-example.png" class="img-fluid" alt="Original independently extracted worked example converting the approximate mass of Copernicium-285 from atomic mass units to kilograms"></p>
+<p>For a rough estimate of Copernicium-285:</p>
+<p><span class="math display">\[
+m\approx285\ \mathrm{u}=285(1.66\times10^{-27})\ \mathrm{kg}
+\approx4.73\times10^{-25}\ \mathrm{kg}.
+\]</span></p>
+</div>
+</section>
+<section id="binding-energy-per-nucleon-graph-每核子的结合能图像" class="level2">
+<h2 class="anchored" data-anchor-id="binding-energy-per-nucleon-graph-每核子的结合能图像">5.11 Binding Energy per Nucleon Graph / 每核子的结合能图像</h2>
+<section id="definition-and-stability-定义与稳定性" class="level3 formula-panel">
+<h3 class="anchored" data-anchor-id="definition-and-stability-定义与稳定性">Definition and stability / 定义与稳定性</h3>
+<p>Binding energy per nucleon is:</p>
+<p><span class="math display">\[
+\text{binding energy per nucleon}=\frac{E_b}{A}.
+\]</span></p>
+<p>A higher binding energy per nucleon means that more energy is required, on average, to remove a nucleon. Therefore the nucleus is more stable.</p>
+<p>Iron-56 is close to the maximum and is one of the most stable nuclei. The exact peak is commonly shown near <span class="math inline">\(A=56\)</span> with a binding energy per nucleon of about <span class="math inline">\(8.8\ \mathrm{MeV}\)</span>.</p>
+</section>
+<div class="knowledge-figure">
+<p><img src="assets/notes/nuclear-fusion-fission/binding-energy-graph.png" class="img-fluid" alt="Original independently extracted graph of binding energy per nucleon against number of nucleons, showing fusion and fission directions and the iron peak"></p>
+<p>The graph explains both energy-releasing processes:</p>
+<ul>
+<li>At low <span class="math inline">\(A\)</span>, moving up towards iron by <strong>fusion</strong> increases binding energy per nucleon.</li>
+<li>At high <span class="math inline">\(A\)</span>, moving up towards iron by <strong>fission</strong> also increases binding energy per nucleon.</li>
+<li>Helium-4 is an important anomaly: it has unusually high binding energy per nucleon for a light nucleus.</li>
+</ul>
+</div>
+<section id="reading-and-drawing-the-graph-读图与作图" class="level3">
+<h3 class="anchored" data-anchor-id="reading-and-drawing-the-graph-读图与作图">Reading and drawing the graph / 读图与作图</h3>
+<ul>
+<li>Horizontal axis: <strong>number of nucleons in nucleus</strong>, <span class="math inline">\(A\)</span>; it has no unit.</li>
+<li>Vertical axis: <strong>average binding energy per nucleon</strong>, usually in <span class="math inline">\(\mathrm{MeV}\)</span>.</li>
+<li>Do not start the curve at <span class="math inline">\(A=0\)</span>: <span class="math inline">\(A=0\)</span> is not a nucleus.</li>
+<li>Draw a smooth best-fit curve, with the peak near iron.</li>
+<li>Show the helium anomaly if the question asks for the expected shape.</li>
+<li>Label the iron peak and include numerical scale markings and units.</li>
+</ul>
+</section>
+<section id="worked-calculation-计算方法" class="level3">
+<h3 class="anchored" data-anchor-id="worked-calculation-计算方法">Worked calculation / 计算方法</h3>
+<p>For a nucleus with proton number <span class="math inline">\(Z\)</span>, nucleon number <span class="math inline">\(A\)</span> and measured nuclear mass <span class="math inline">\(m_{\mathrm{nucleus}}\)</span>:</p>
+<ol type="1">
+<li>Calculate the number of neutrons: <span class="math inline">\(A-Z\)</span>.</li>
+<li>Calculate mass defect: <span class="math display">\[\Delta m=Zm_p+(A-Z)m_n-m_{\mathrm{nucleus}}.\]</span></li>
+<li>Calculate total binding energy: <span class="math inline">\(E_b=\Delta mc^2\)</span>.</li>
+<li>Divide by <span class="math inline">\(A\)</span> to find binding energy per nucleon.</li>
+<li>Convert J to MeV if required.</li>
+</ol>
+<p>For Iron-56, applying the data sheet masses gives a binding energy per nucleon of approximately <span class="math inline">\(8.7\ \mathrm{MeV}\)</span>.</p>
+</section>
+</section>
+<section id="nuclear-fusion-fission-核聚变与核裂变" class="level2">
+<h2 class="anchored" data-anchor-id="nuclear-fusion-fission-核聚变与核裂变">5.12 Nuclear Fusion &amp; Fission / 核聚变与核裂变</h2>
+<section id="nuclear-fission-核裂变" class="level3">
+<h3 class="anchored" data-anchor-id="nuclear-fission-核裂变">Nuclear fission / 核裂变</h3>
+<p><strong>Fission</strong> is the splitting of a heavy nucleus into two smaller nuclei, usually with the release of several neutrons and energy.</p>
+<p>Very heavy nuclei lie on the falling right-hand side of the binding energy per nucleon graph. Splitting them into medium-mass nuclei can move the products closer to the iron peak, increasing total binding energy and releasing energy.</p>
+<p>Fission of uranium is used in nuclear power plants. A fission reaction can produce neutrons that trigger further fissions, creating a <strong>chain reaction</strong>. The energy output must be controlled in a reactor.</p>
+</section>
+<section id="nuclear-fusion-核聚变" class="level3">
+<h3 class="anchored" data-anchor-id="nuclear-fusion-核聚变">Nuclear fusion / 核聚变</h3>
+<p><strong>Fusion</strong> is the combining of two small nuclei to form a larger nucleus, releasing energy.</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/nuclear-fusion-fission/fusion-reaction.png" class="img-fluid" alt="Original independently extracted diagram showing deuterium and tritium fusing into helium, a neutron and released energy"></p>
+<p>The common laboratory fusion reaction is:</p>
+<p><span class="math display">\[
+{}^2_1\mathrm{H}+{}^3_1\mathrm{H}
+\rightarrow{}^4_2\mathrm{He}+{}^1_0\mathrm{n}+\text{energy}.
+\]</span></p>
+<p>The products have a smaller total mass than the reactants. The mass difference becomes released energy, and the products have greater binding energy per nucleon.</p>
+</div>
+</section>
+<section id="conditions-for-fusion-核聚变条件" class="level3">
+<h3 class="anchored" data-anchor-id="conditions-for-fusion-核聚变条件">Conditions for fusion / 核聚变条件</h3>
+<p>Two positively charged nuclei repel each other through the electrostatic force. To fuse, they must get sufficiently close for the strong nuclear force to act. This requires:</p>
+<ul>
+<li>very high kinetic energy, so the nuclei can overcome electrostatic repulsion;</li>
+<li>temperature of roughly <span class="math inline">\(100\times10^6\ \mathrm{K}\)</span> in a fusion environment;</li>
+<li>very high density, so collisions are frequent enough;</li>
+<li>sufficient confinement time for fusion reactions to occur.</li>
+</ul>
+<p>Fusion occurs naturally in the cores of stars. In stars, the proton-proton chain converts hydrogen into helium and releases energy that supports the star.</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/nuclear-fusion-fission/proton-proton-chain.png" class="img-fluid" alt="Original independently extracted diagram showing the stages of the proton-proton chain and formation of helium-4"></p>
+<p>The proton-proton chain includes proton conversion into a neutron through beta-plus decay, formation of deuterium and Helium-3, then the fusion of two Helium-3 nuclei to form Helium-4 and two protons.</p>
+</div>
+</section>
+<section id="fusion-versus-fission-聚变与裂变比较" class="level3">
+<h3 class="anchored" data-anchor-id="fusion-versus-fission-聚变与裂变比较">Fusion versus fission / 聚变与裂变比较</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Feature</th>
+<th>Fusion</th>
+<th>Fission</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Starting nuclei</td>
+<td>Light nuclei</td>
+<td>Very heavy nucleus</td>
+</tr>
+<tr class="even">
+<td>Main process</td>
+<td>Nuclei combine</td>
+<td>Nucleus splits</td>
+</tr>
+<tr class="odd">
+<td>Movement on graph</td>
+<td>Towards the iron peak from low <span class="math inline">\(A\)</span></td>
+<td>Towards the iron peak from high <span class="math inline">\(A\)</span></td>
+</tr>
+<tr class="even">
+<td>Main difficulty</td>
+<td>Electrostatic repulsion and confinement</td>
+<td>Controlling chain reaction and radioactive products</td>
+</tr>
+<tr class="odd">
+<td>Example</td>
+<td>Hydrogen isotopes forming helium</td>
+<td>Uranium fission in a reactor</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="worked-example-2-例题-2-why-does-a-nuclear-reaction-release-energy" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-2-例题-2-why-does-a-nuclear-reaction-release-energy">Worked example 2 / 例题 2 · Why does a nuclear reaction release energy?</h3>
+<p>A reaction changes reactants into products with a greater total binding energy. Explain why energy is released.</p>
+<p><strong>Solution / 解</strong></p>
+<p>The products are more strongly bound. Their total mass is lower than the total mass of the reactants, so the mass defect is positive:</p>
+<p><span class="math display">\[
+\Delta m=m_{\mathrm{reactants}}-m_{\mathrm{products}}&gt;0.
+\]</span></p>
+<p>The missing mass is converted into released energy according to</p>
+<p><span class="math display">\[
+\Delta E=\Delta mc^2.
+\]</span></p>
+<p><strong>Answer / 答案：</strong> energy is released because the products have lower mass-energy and greater total binding energy.</p>
+</section>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="check-1-检查-1-mass-defect" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-1-检查-1-mass-defect">Check 1 / 检查 1 · Mass defect</h3>
+<p>What does mass defect mean?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+It is the difference between the measured mass of a nucleus and the sum of the masses of its separated constituent nucleons.
+</details>
+</section>
+<section id="check-2-检查-2-binding-energy" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-2-检查-2-binding-energy">Check 2 / 检查 2 · Binding energy</h3>
+<p>What is the equation linking binding energy and mass defect?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[E_b=\Delta mc^2.\]</span>
+</details>
+</section>
+<section id="check-3-检查-3-stability" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-3-检查-3-stability">Check 3 / 检查 3 · Stability</h3>
+<p>Which region of the binding energy per nucleon graph contains the most stable nuclei?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+The peak near Iron-56, where binding energy per nucleon is greatest.
+</details>
+</section>
+<section id="check-4-检查-4-fusion-and-fission" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-4-检查-4-fusion-and-fission">Check 4 / 检查 4 · Fusion and fission</h3>
+<p>Why can both fusion and fission release energy?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Both can move nuclei towards the iron peak, increasing total binding energy and converting mass defect into released energy.
+</details>
+</section>
+</section>
+<section id="exam-checklist-考试清单" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试清单">Exam checklist / 考试清单</h2>
+<ul>
+<li><span class="math inline">\(\Delta m=Zm_p+(A-Z)m_n-m_{\mathrm{nucleus}}\)</span>。</li>
+<li>Binding energy is the energy required to separate a nucleus completely.</li>
+<li><span class="math inline">\(E_b=\Delta mc^2\)</span>；use kg and m/s for a result in J.</li>
+<li><span class="math inline">\(1\ \mathrm{u}=1.66\times10^{-27}\ \mathrm{kg}\)</span> and <span class="math inline">\(1\ \mathrm{u}\,c^2=931.5\ \mathrm{MeV}\)</span>。</li>
+<li>Binding energy per nucleon <span class="math inline">\(=E_b/A\)</span>；a larger value means greater nuclear stability.</li>
+<li>Fusion joins light nuclei; fission splits a heavy nucleus.</li>
+<li>Explain energy release using both the binding energy graph and mass-energy equivalence.</li>
+<li>For fusion, mention high kinetic energy, very high temperature, high density and electrostatic repulsion.</li>
+</ul>
+</section>
+<section id="source-note-来源说明" class="level2">
+<h2 class="anchored" data-anchor-id="source-note-来源说明">Source note / 来源说明</h2>
+<p>本页面基于：</p>
+<p><code>Edexcel-ALevel-Note/Edexcel-ALevel-Note/5. Thermodynamics, Radiation, Oscillations - Cosmology.pdf</code></p>
+<p>对应其中 <strong>Nuclear Fusion &amp; Fission 5.9-5.12</strong>（第 36-46 页）。页面中的 6 张插图均来自这些页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./kinetic-theory.html" class="pagination-link" aria-label="5.2 Kinetic Theory &amp; Ideal Gas">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">5.2 Kinetic Theory &amp; Ideal Gas</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./radioactivity-decay.html" class="pagination-link" aria-label="5.4 Radioactivity Decay">
+        <span class="nav-page-text">5.4 Radioactivity Decay</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

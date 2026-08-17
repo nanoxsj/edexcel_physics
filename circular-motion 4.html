@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4.2 Circular Motion – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./electric-field.html" rel="next">
+<link href="./momentum-and-impulse.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./circular-motion.html">4.2 Circular Motion</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-big-picture-核心思路" id="toc-the-big-picture-核心思路" class="nav-link" data-scroll-target="#the-big-picture-核心思路">The big picture / 核心思路</a></li>
+  </ul></li>
+  <li><a href="#radians-and-angular-displacement-弧度与角位移" id="toc-radians-and-angular-displacement-弧度与角位移" class="nav-link" data-scroll-target="#radians-and-angular-displacement-弧度与角位移">4.7 Radians and angular displacement / 弧度与角位移</a>
+  <ul class="collapse">
+  <li><a href="#radian-definition-弧度定义" id="toc-radian-definition-弧度定义" class="nav-link" data-scroll-target="#radian-definition-弧度定义">Radian definition / 弧度定义</a></li>
+  <li><a href="#calculator-mode-计算器模式" id="toc-calculator-mode-计算器模式" class="nav-link" data-scroll-target="#calculator-mode-计算器模式">Calculator mode / 计算器模式</a></li>
+  <li><a href="#worked-example-1-例题-1-converting-an-angle" id="toc-worked-example-1-例题-1-converting-an-angle" class="nav-link" data-scroll-target="#worked-example-1-例题-1-converting-an-angle">Worked example 1 / 例题 1 · Converting an angle</a></li>
+  </ul></li>
+  <li><a href="#angular-velocity-角速度" id="toc-angular-velocity-角速度" class="nav-link" data-scroll-target="#angular-velocity-角速度">4.8 Angular velocity / 角速度</a>
+  <ul class="collapse">
+  <li><a href="#definition-and-equations-定义与公式" id="toc-definition-and-equations-定义与公式" class="nav-link" data-scroll-target="#definition-and-equations-定义与公式">Definition and equations / 定义与公式</a></li>
+  <li><a href="#worked-example-2-例题-2-bird-in-a-horizontal-circle" id="toc-worked-example-2-例题-2-bird-in-a-horizontal-circle" class="nav-link" data-scroll-target="#worked-example-2-例题-2-bird-in-a-horizontal-circle">Worked example 2 / 例题 2 · Bird in a horizontal circle</a></li>
+  </ul></li>
+  <li><a href="#centripetal-acceleration-向心加速度" id="toc-centripetal-acceleration-向心加速度" class="nav-link" data-scroll-target="#centripetal-acceleration-向心加速度">4.9 Centripetal acceleration / 向心加速度</a>
+  <ul class="collapse">
+  <li><a href="#why-is-there-acceleration-为什么会有加速度" id="toc-why-is-there-acceleration-为什么会有加速度" class="nav-link" data-scroll-target="#why-is-there-acceleration-为什么会有加速度">Why is there acceleration? / 为什么会有加速度？</a></li>
+  <li><a href="#derivation-result-推导结果" id="toc-derivation-result-推导结果" class="nav-link" data-scroll-target="#derivation-result-推导结果">Derivation result / 推导结果</a></li>
+  <li><a href="#worked-example-3-例题-3-scaling-centripetal-acceleration" id="toc-worked-example-3-例题-3-scaling-centripetal-acceleration" class="nav-link" data-scroll-target="#worked-example-3-例题-3-scaling-centripetal-acceleration">Worked example 3 / 例题 3 · Scaling centripetal acceleration</a></li>
+  </ul></li>
+  <li><a href="#maintaining-circular-motion-维持圆周运动" id="toc-maintaining-circular-motion-维持圆周运动" class="nav-link" data-scroll-target="#maintaining-circular-motion-维持圆周运动">4.10 Maintaining circular motion / 维持圆周运动</a>
+  <ul class="collapse">
+  <li><a href="#centripetal-force-向心力" id="toc-centripetal-force-向心力" class="nav-link" data-scroll-target="#centripetal-force-向心力">Centripetal force / 向心力</a></li>
+  <li><a href="#typical-force-situations-典型情境" id="toc-typical-force-situations-典型情境" class="nav-link" data-scroll-target="#typical-force-situations-典型情境">Typical force situations / 典型情境</a></li>
+  <li><a href="#worked-example-4-例题-4-minimum-speed-at-the-top-of-a-vertical-circle" id="toc-worked-example-4-例题-4-minimum-speed-at-the-top-of-a-vertical-circle" class="nav-link" data-scroll-target="#worked-example-4-例题-4-minimum-speed-at-the-top-of-a-vertical-circle">Worked example 4 / 例题 4 · Minimum speed at the top of a vertical circle</a></li>
+  </ul></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#check-1-检查-1-radians" id="toc-check-1-检查-1-radians" class="nav-link" data-scroll-target="#check-1-检查-1-radians">Check 1 / 检查 1 · Radians</a></li>
+  <li><a href="#check-2-检查-2-angular-speed" id="toc-check-2-检查-2-angular-speed" class="nav-link" data-scroll-target="#check-2-检查-2-angular-speed">Check 2 / 检查 2 · Angular speed</a></li>
+  <li><a href="#check-3-检查-3-centripetal-force" id="toc-check-3-检查-3-centripetal-force" class="nav-link" data-scroll-target="#check-3-检查-3-centripetal-force">Check 3 / 检查 3 · Centripetal force</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试清单" id="toc-exam-checklist-考试清单" class="nav-link" data-scroll-target="#exam-checklist-考试清单">Exam checklist / 考试清单</a></li>
+  <li><a href="#source-note-来源说明" id="toc-source-note-来源说明" class="nav-link" data-scroll-target="#source-note-来源说明">Source note / 来源说明</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">4.2 Circular Motion</h1>
+<p class="subtitle lead">Radians, angular velocity, centripetal acceleration and centripetal force / 弧度、角速度、向心加速度与向心力</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>定义 <strong>radian</strong>，并在 degrees 与 radians 之间转换；</li>
+<li>使用 <span class="math inline">\(\theta=\dfrac{s}{r}\)</span> 描述 angular displacement；</li>
+<li>使用 <span class="math inline">\(\omega=\dfrac{\Delta\theta}{\Delta t}=\dfrac{2\pi}{T}=2\pi f\)</span>；</li>
+<li>联系 angular speed、linear speed、period 和 frequency：<span class="math inline">\(v=r\omega\)</span>；</li>
+<li>推导并使用 <strong>centripetal acceleration</strong>：<span class="math inline">\(a_c=\dfrac{v^2}{r}=r\omega^2\)</span>；</li>
+<li>解释 <strong>centripetal force</strong> 是指向圆心的 resultant force，而不是一种新的 force；</li>
+<li>对 horizontal circle、orbital motion 和 vertical circle 写出正确的 force equation。</li>
+</ul>
+<section id="the-big-picture-核心思路" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-big-picture-核心思路">The big picture / 核心思路</h3>
+<p>在 <strong>uniform circular motion</strong> 中，object 的 speed 可以保持 constant，但 velocity 的 direction 不断改变，因此 object 一直在 accelerating。这个 acceleration 指向 circle 的 centre，称为 <strong>centripetal acceleration</strong>。</p>
+<p>根据 Newton’s Second Law，必须有指向 centre 的 resultant force 才能维持圆周运动。这个 resultant force 叫 <strong>centripetal force</strong>；它可能由 friction、tension、gravity、electric force 或 magnetic force 提供。</p>
+<p><span class="tag">Radian</span> <span class="tag">Angular velocity</span> <span class="tag">Centripetal acceleration</span> <span class="tag">Centripetal force</span> <span class="tag">Uniform circular motion</span></p>
+</section>
+</section>
+<section id="radians-and-angular-displacement-弧度与角位移" class="level2">
+<h2 class="anchored" data-anchor-id="radians-and-angular-displacement-弧度与角位移">4.7 Radians and angular displacement / 弧度与角位移</h2>
+<section id="radian-definition-弧度定义" class="level3 formula-panel">
+<h3 class="anchored" data-anchor-id="radian-definition-弧度定义">Radian definition / 弧度定义</h3>
+<p>One <strong>radian</strong> 是由一段 length 等于 circle radius 的 arc 在 centre subtend 的 angle。</p>
+<p>如果 arc length 为 <span class="math inline">\(s\)</span>，circle radius 为 <span class="math inline">\(r\)</span>，angular displacement 为 <span class="math inline">\(\theta\)</span>，则</p>
+<p><span class="math display">\[\theta=\frac{s}{r}.\]</span></p>
+<p>因为完整圆周的 circumference 是 <span class="math inline">\(2\pi r\)</span>，所以一整圈为</p>
+<p><span class="math display">\[\theta=\frac{2\pi r}{r}=2\pi\ \mathrm{rad}=360^\circ.\]</span></p>
+<p>常用 conversion：</p>
+<p><span class="math display">\[\theta_{\mathrm{rad}}=\theta_{\mathrm{deg}}\frac{\pi}{180},\qquad
+\theta_{\mathrm{deg}}=\theta_{\mathrm{rad}}\frac{180}{\pi}.\]</span></p>
+</section>
+<div class="knowledge-figure">
+<p><img src="assets/notes/circular-motion/radian-conversions.png" class="img-fluid" alt="Original independently extracted table of common degree and radian conversions"></p>
+<p>常见 <strong>degree-radian conversions</strong>。考试中看到 <span class="math inline">\(\pi\)</span>、<span class="math inline">\(\pi/2\)</span>、<span class="math inline">\(2\pi\)</span> 等 exact values 时，优先保留 exact form，再在最后一步取 decimal。</p>
+</div>
+<div class="knowledge-figure">
+<p><img src="assets/notes/circular-motion/angular-displacement.png" class="img-fluid" alt="Original independently extracted diagram showing angular displacement, arc length and radius"></p>
+<p>图中显示 <span class="math inline">\(s=r\theta\)</span>：当 <span class="math inline">\(\theta=1\ \mathrm{rad}\)</span> 时，arc length <span class="math inline">\(s\)</span> 等于 radius <span class="math inline">\(r\)</span>。</p>
+</div>
+<section id="calculator-mode-计算器模式" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="calculator-mode-计算器模式">Calculator mode / 计算器模式</h3>
+<p>使用 <span class="math inline">\(\sin\)</span>、<span class="math inline">\(\cos\)</span>、<span class="math inline">\(\tan\)</span> 前，确认 calculator 处于正确的 <strong>Deg</strong> 或 <strong>Rad</strong> mode。含有 <span class="math inline">\(\pi\)</span> 的 circular motion calculation 通常使用 radians；mode 错误会导致整道题的 numerical answer 错误。</p>
+</section>
+<section id="worked-example-1-例题-1-converting-an-angle" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-1-例题-1-converting-an-angle">Worked example 1 / 例题 1 · Converting an angle</h3>
+<p>将 <span class="math inline">\(240^\circ\)</span> 转换为 radians。</p>
+<p><strong>Solution / 解</strong></p>
+<p><span class="math display">\[\theta=240\frac{\pi}{180}=\frac{4\pi}{3}\ \mathrm{rad}=4.19\ \mathrm{rad}\quad(3\ \mathrm{s.f.}).\]</span></p>
+<p><strong>Answer / 答案：</strong> <span class="math inline">\(\dfrac{4\pi}{3}\ \mathrm{rad}\)</span>。</p>
+</section>
+</section>
+<section id="angular-velocity-角速度" class="level2">
+<h2 class="anchored" data-anchor-id="angular-velocity-角速度">4.8 Angular velocity / 角速度</h2>
+<section id="definition-and-equations-定义与公式" class="level3 formula-panel">
+<h3 class="anchored" data-anchor-id="definition-and-equations-定义与公式">Definition and equations / 定义与公式</h3>
+<p><strong>Angular velocity</strong> 是 angular displacement 的 rate of change：</p>
+<p><span class="math display">\[\omega=\frac{\Delta\theta}{\Delta t}.\]</span></p>
+<p>Angular velocity 是 vector quantity；其 magnitude 称为 <strong>angular speed</strong>，单位为 <span class="math inline">\(\mathrm{rad\,s^{-1}}\)</span>。</p>
+<p>对于 uniform circular motion，一个完整 revolution 的 angular displacement 是 <span class="math inline">\(2\pi\)</span>，因此</p>
+<p><span class="math display">\[\omega=\frac{2\pi}{T}=2\pi f,\]</span></p>
+<p>其中 <span class="math inline">\(T\)</span> 是 period，<span class="math inline">\(f\)</span> 是 frequency。Angular speed 与 linear speed 的关系为</p>
+<p><span class="math display">\[v=r\omega.\]</span></p>
+<p>同一个 rigid body 上各点的 angular speed 相同，但距离 centre 越远，linear speed <span class="math inline">\(v\)</span> 越大。</p>
+</section>
+<div class="knowledge-figure">
+<p><img src="assets/notes/circular-motion/angular-velocity.png" class="img-fluid" alt="Original independently extracted diagram showing angular velocity, angular displacement, radius and linear velocity"></p>
+<p><strong>Angular velocity</strong> 描述 angle swept per second；图中同时标出 radius、angular displacement 和 linear velocity。</p>
+</div>
+<section id="worked-example-2-例题-2-bird-in-a-horizontal-circle" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-2-例题-2-bird-in-a-horizontal-circle">Worked example 2 / 例题 2 · Bird in a horizontal circle</h3>
+<p>一只 bird 在半径 <span class="math inline">\(650\ \mathrm{m}\)</span> 的 horizontal circle 中飞行，angular speed 为 <span class="math inline">\(5.25\ \mathrm{rad\,s^{-1}}\)</span>。求其 linear speed 和 frequency。</p>
+<p><strong>Solution / 解</strong></p>
+<p>Linear speed：</p>
+<p><span class="math display">\[v=r\omega=(650)(5.25)=3.41\times10^3\ \mathrm{m\,s^{-1}}.\]</span></p>
+<p>由 <span class="math inline">\(\omega=2\pi f\)</span>：</p>
+<p><span class="math display">\[f=\frac{\omega}{2\pi}=\frac{5.25}{2\pi}=0.836\ \mathrm{Hz}.\]</span></p>
+<p><strong>Answer / 答案：</strong> <span class="math inline">\(v=3.41\times10^3\ \mathrm{m\,s^{-1}}\)</span>，<span class="math inline">\(f=0.836\ \mathrm{Hz}\)</span>。</p>
+</section>
+<div class="knowledge-figure">
+<p><img src="assets/notes/circular-motion/angular-velocity-example.png" class="img-fluid" alt="Original independently extracted worked-example calculation for linear speed and angular frequency"></p>
+<p>原讲义的 worked example calculation；注意 <span class="math inline">\(v=r\omega\)</span> 中的 <span class="math inline">\(v\)</span> 是 linear speed 的 magnitude，<span class="math inline">\(\omega\)</span> 的单位是 <span class="math inline">\(\mathrm{rad\,s^{-1}}\)</span>，而 <span class="math inline">\(f\)</span> 的单位是 Hz。</p>
+</div>
+</section>
+<section id="centripetal-acceleration-向心加速度" class="level2">
+<h2 class="anchored" data-anchor-id="centripetal-acceleration-向心加速度">4.9 Centripetal acceleration / 向心加速度</h2>
+<section id="why-is-there-acceleration-为什么会有加速度" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="why-is-there-acceleration-为什么会有加速度">Why is there acceleration? / 为什么会有加速度？</h3>
+<p>在 uniform circular motion 中，speed 不变，但 velocity vector 的 direction 每时每刻都在改变。由于 acceleration 定义为 change in velocity per unit time，所以 object 一直有 acceleration。</p>
+<p>这个 acceleration 指向 circle centre，并且与 instantaneous linear velocity 垂直。它叫 <strong>centripetal acceleration</strong>，不是“速度变快”的 tangential acceleration。</p>
+</section>
+<div class="knowledge-figure">
+<p><img src="assets/notes/circular-motion/centripetal-derivation.png" class="img-fluid" alt="Original independently extracted vector diagram used to derive centripetal acceleration"></p>
+<p>推导中比较 points A 与 B 的 velocity vectors；当 angular displacement 很小时，velocity change 的方向指向 centre。</p>
+</div>
+<section id="derivation-result-推导结果" class="level3 formula-panel">
+<h3 class="anchored" data-anchor-id="derivation-result-推导结果">Derivation result / 推导结果</h3>
+<p>由 small-angle approximation <span class="math inline">\(\sin\theta\approx\theta\)</span>（其中 <span class="math inline">\(\theta\)</span> 必须用 radians），可以得到 instantaneous centripetal acceleration：</p>
+<p><span class="math display">\[a_c=\frac{v^2}{r}.\]</span></p>
+<p>使用 <span class="math inline">\(v=r\omega\)</span>，也可以写成</p>
+<p><span class="math display">\[a_c=r\omega^2.\]</span></p>
+<p>因此：</p>
+<ul>
+<li>fixed <span class="math inline">\(v\)</span> 时，<span class="math inline">\(a_c\propto1/r\)</span>；</li>
+<li>fixed <span class="math inline">\(r\)</span> 时，<span class="math inline">\(a_c\propto v^2\)</span>；</li>
+<li>fixed <span class="math inline">\(r\)</span> 时，<span class="math inline">\(a_c\propto\omega^2\)</span>。</li>
+</ul>
+<p>Acceleration direction 永远 towards the centre，通常写作 inward direction；若定义 radial outward 为 positive，centripetal acceleration 可写为 negative。</p>
+</section>
+<div class="knowledge-figure">
+<p><img src="assets/notes/circular-motion/centripetal-acceleration.png" class="img-fluid" alt="Original independently extracted diagram showing centripetal acceleration, linear speed, angular speed and radius"></p>
+<p>快速记忆：<span class="math inline">\(a_c=v^2/r=r\omega^2\)</span>。提高 angular speed 会使 centripetal acceleration 按 <span class="math inline">\(\omega^2\)</span> 增长。</p>
+</div>
+<section id="worked-example-3-例题-3-scaling-centripetal-acceleration" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-3-例题-3-scaling-centripetal-acceleration">Worked example 3 / 例题 3 · Scaling centripetal acceleration</h3>
+<p>一个 object 的 radius 和 angular speed 都分别变为原来的 twice。centripetal acceleration 变为原来的多少倍？</p>
+<p><strong>Solution / 解</strong></p>
+<p>使用 <span class="math inline">\(a_c=r\omega^2\)</span>：</p>
+<p><span class="math display">\[a'_c=(2r)(2\omega)^2=8r\omega^2=8a_c.\]</span></p>
+<p><strong>Answer / 答案：</strong> centripetal acceleration 变为 <span class="math inline">\(8\)</span> times。</p>
+</section>
+</section>
+<section id="maintaining-circular-motion-维持圆周运动" class="level2">
+<h2 class="anchored" data-anchor-id="maintaining-circular-motion-维持圆周运动">4.10 Maintaining circular motion / 维持圆周运动</h2>
+<section id="centripetal-force-向心力" class="level3 formula-panel">
+<h3 class="anchored" data-anchor-id="centripetal-force-向心力">Centripetal force / 向心力</h3>
+<p>物体作 circular motion 时，velocity direction 持续改变，所以物体不处于 equilibrium，需要一个指向 centre 的 resultant force。</p>
+<p>这个 resultant force 就是 <strong>centripetal force</strong>：</p>
+<p><span class="math display">\[F_c=ma_c=\frac{mv^2}{r}=mr\omega^2=mv\omega.\]</span></p>
+<p>Centripetal force 与 centripetal acceleration direction 相同，并且永远 perpendicular to instantaneous velocity。</p>
+<p>重要：<strong>centripetal force 不是一种独立的 force</strong>。它只是所有真实 forces 的 resultant inward component。题目必须根据 situation 判断由哪一种 force 提供。</p>
+</section>
+<div class="knowledge-figure">
+<p><img src="assets/notes/circular-motion/centripetal-force-examples.png" class="img-fluid" alt="Original independently extracted table of situations and the forces that provide centripetal force"></p>
+<p>常见 examples：car 在 roundabout 上由 tyre-road <strong>friction</strong> 提供；ball on a rope 由 <strong>tension</strong> 提供；Earth orbiting the Sun 由 <strong>gravitational force</strong> 提供。</p>
+</div>
+<div class="knowledge-figure">
+<p><img src="assets/notes/circular-motion/centripetal-force.png" class="img-fluid" alt="Original independently extracted diagram showing centripetal force, centripetal acceleration, angular speed, linear speed and radius"></p>
+<p>写 force equation 时，要把所有实际 forces 画在 free-body diagram 上，再令它们的 inward resultant 等于 <span class="math inline">\(F_c\)</span>。</p>
+</div>
+<section id="typical-force-situations-典型情境" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="typical-force-situations-典型情境">Typical force situations / 典型情境</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th>Source of centripetal force</th>
+<th>Useful equation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Car on a flat roundabout</td>
+<td>friction between tyres and road</td>
+<td><span class="math inline">\(F_{\mathrm{friction}}=mv^2/r\)</span></td>
+</tr>
+<tr class="even">
+<td>Ball on a horizontal string</td>
+<td>tension in string</td>
+<td><span class="math inline">\(T=mv^2/r\)</span></td>
+</tr>
+<tr class="odd">
+<td>Satellite orbiting a planet</td>
+<td>gravitational force</td>
+<td><span class="math inline">\(GMm/r^2=mv^2/r\)</span></td>
+</tr>
+<tr class="even">
+<td>Charged particle in a magnetic field</td>
+<td>magnetic force</td>
+<td>magnetic force is perpendicular to <span class="math inline">\(v\)</span></td>
+</tr>
+<tr class="odd">
+<td>Object in a vertical circle</td>
+<td>combination of weight and tension</td>
+<td>inward resultant <span class="math inline">\(=mv^2/r\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>同一个 real force 也可能在不同题目中扮演不同作用；例如 gravity 可以提供 centripetal force，也可以改变 object 的 potential energy。</p>
+</section>
+<section id="worked-example-4-例题-4-minimum-speed-at-the-top-of-a-vertical-circle" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-4-例题-4-minimum-speed-at-the-top-of-a-vertical-circle">Worked example 4 / 例题 4 · Minimum speed at the top of a vertical circle</h3>
+<p>一个 bucket of water 质量为 <span class="math inline">\(8.0\ \mathrm{kg}\)</span>，由 length <span class="math inline">\(0.50\ \mathrm{m}\)</span> 的 string 连接，在 vertical circle 中运动。求 bucket 在 circle top 不使 water spill out 所需的 minimum speed。</p>
+<p><strong>Solution / 解</strong></p>
+<p>在 minimum speed 情况，string tension <span class="math inline">\(T=0\)</span>；此时唯一指向 centre 的 force 是 weight <span class="math inline">\(mg\)</span>：</p>
+<p><span class="math display">\[mg=\frac{mv^2}{r}.\]</span></p>
+<p>Cancel <span class="math inline">\(m\)</span> 并 rearrange：</p>
+<p><span class="math display">\[v=\sqrt{gr}=\sqrt{(9.81)(0.50)}=2.21\ \mathrm{m\,s^{-1}}.\]</span></p>
+<p><strong>Answer / 答案：</strong> top of the circle 的 minimum speed 是 <span class="math inline">\(2.21\ \mathrm{m\,s^{-1}}\)</span>。</p>
+</section>
+<div class="knowledge-figure">
+<p><img src="assets/notes/circular-motion/centripetal-free-body.png" class="img-fluid" alt="Original independently extracted free-body diagram for a bucket at the top of a vertical circle"></p>
+<p>在 top position，inward direction 是 downward；free-body diagram 中的 <span class="math inline">\(mg\)</span> 与 <span class="math inline">\(T\)</span> 都必须按 downward radial direction 处理。Minimum speed 时 <span class="math inline">\(T=0\)</span>。</p>
+</div>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="check-1-检查-1-radians" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-1-检查-1-radians">Check 1 / 检查 1 · Radians</h3>
+<p>为什么 circular motion calculation 中通常要求 angular displacement 使用 radians，而不能直接使用 degrees？</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+因为 <span class="math inline">\(\theta=s/r\)</span> 只有在 <span class="math inline">\(\theta\)</span> 使用 radians 时成立；同时 <span class="math inline">\(\omega=2\pi f\)</span> 与 <span class="math inline">\(v=r\omega\)</span> 也把 angular measure 定义为 radians。
+</details>
+</section>
+<section id="check-2-检查-2-angular-speed" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-2-检查-2-angular-speed">Check 2 / 检查 2 · Angular speed</h3>
+<p>一个 wheel 的 frequency 是 <span class="math inline">\(4.0\ \mathrm{Hz}\)</span>，radius 是 <span class="math inline">\(0.25\ \mathrm{m}\)</span>。求 angular speed 和 linear speed。</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<p><span class="math display">\[\omega=2\pi f=8\pi=25.1\ \mathrm{rad\,s^{-1}},\]</span></p>
+<span class="math display">\[v=r\omega=(0.25)(25.1)=6.28\ \mathrm{m\,s^{-1}}.\]</span>
+</details>
+</section>
+<section id="check-3-检查-3-centripetal-force" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-3-检查-3-centripetal-force">Check 3 / 检查 3 · Centripetal force</h3>
+<p>一个 <span class="math inline">\(2.0\ \mathrm{kg}\)</span> object 以 <span class="math inline">\(5.0\ \mathrm{m\,s^{-1}}\)</span> 在 radius <span class="math inline">\(4.0\ \mathrm{m}\)</span> 的 circle 中运动。求 centripetal acceleration 和 centripetal force。</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<p><span class="math display">\[a_c=\frac{v^2}{r}=\frac{25}{4.0}=6.25\ \mathrm{m\,s^{-2}},\]</span></p>
+<span class="math display">\[F_c=ma_c=(2.0)(6.25)=12.5\ \mathrm{N}.\]</span>
+</details>
+</section>
+</section>
+<section id="exam-checklist-考试清单" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试清单">Exam checklist / 考试清单</h2>
+<ul>
+<li>含有 <span class="math inline">\(s=r\theta\)</span>、<span class="math inline">\(v=r\omega\)</span>、<span class="math inline">\(\omega=2\pi f\)</span> 时，angle 使用 radians。</li>
+<li>Distinguish angular velocity <span class="math inline">\(\omega\)</span> from angular speed：前者是 vector，后者是 magnitude。</li>
+<li>Uniform circular motion 中 speed constant，但 velocity 仍然改变，因此有 centripetal acceleration。</li>
+<li><span class="math inline">\(a_c=v^2/r=r\omega^2\)</span>；centripetal acceleration 指向 centre。</li>
+<li>Centripetal force 是 inward resultant，不是一种新的 force。</li>
+<li>先画 free-body diagram，再令 inward resultant 等于 <span class="math inline">\(mv^2/r\)</span>。</li>
+<li>Vertical circle 的 top/bottom positions 要先判断 inward direction，再决定每个 force 的 sign。</li>
+</ul>
+</section>
+<section id="source-note-来源说明" class="level2">
+<h2 class="anchored" data-anchor-id="source-note-来源说明">Source note / 来源说明</h2>
+<div class="source-card">
+<p>本页面基于本地 Edexcel revision note 的 <strong>Circular Motion 4.7-4.11</strong> 部分：</p>
+<p><code>Edexcel-ALevel-Note/Edexcel-ALevel-Note/4. Further Mechanics, Fields - Particles.pdf</code></p>
+<p>页面中的 9 张插图均来自该 PDF 第 25-41 页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。</p>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./momentum-and-impulse.html" class="pagination-link" aria-label="4.1 Momentum &amp; Impulse">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">4.1 Momentum &amp; Impulse</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./electric-field.html" class="pagination-link" aria-label="4.3 Electric Field">
+        <span class="nav-page-text">4.3 Electric Field</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

@@ -940,6 +940,36 @@
     ]
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Edexcel Physics Study Hub",
+    "section": "",
+    "text": "Edexcel International A Level · Physics Study\n\n\n\n一条清晰的 Edexcel International A Level Physics 学习路径：每章结合核心概念、worked examples、exam checklist，以及从原始笔记中独立提取的专业图像。正文以中文讲解，关键专业词汇保留 English。\n\nExplore Unit 4 Explore Unit 5",
+    "crumbs": [
+      "学习首页"
+    ]
+  },
+  {
+    "objectID": "index.html#unit-4-further-mechanics-fields---particles",
+    "href": "index.html#unit-4-further-mechanics-fields---particles",
+    "title": "Edexcel Physics Study Hub",
+    "section": "Unit 4 · Further Mechanics, Fields - Particles",
+    "text": "Unit 4 · Further Mechanics, Fields - Particles\n从 Momentum & Impulse 到 Particle Interaction & Conservation，覆盖 Further Mechanics、Fields 与 Particle Physics 的核心学习页面。\n\n\n4.1 Momentum & Impulse\n\nMomentum、impulse and conservation\nCollisions、energy transfer and Core Practical 9-10\n\n\n\n4.2 Circular Motion\n\nRadians、angular velocity and centripetal acceleration\nCentripetal force and circular motion models\n\n\n\n4.3 Electric Field\n\nField strength、Coulomb’s Law and point charges\nElectric potential、equipotentials and parallel plates\n\n\n\n4.4 Capacitance\n\n\\(C=Q/V\\)、stored energy and capacitor graphs\nCharging/discharging、time constant and Core Practical 11\n\n\n\n4.5 Magnetic Field\n\nFlux density、flux linkage and charged particles\nForce on conductors、Fleming’s Left-Hand Rule\n\n\n\n4.6 Exploring the Structure of Matter\n\nAtomic structure、scattering and particle detectors\nStandard Model、antimatter and pair production\n\n\n\n4.7 Particle Interaction & Conservation\n\nCharge、baryon number and lepton number\nParticle interactions、decay equations and conservation laws",
+    "crumbs": [
+      "学习首页"
+    ]
+  },
+  {
+    "objectID": "index.html#unit-5-thermodynamics-radiation-oscillations---cosmology",
+    "href": "index.html#unit-5-thermodynamics-radiation-oscillations---cosmology",
+    "title": "Edexcel Physics Study Hub",
+    "section": "Unit 5 · Thermodynamics, Radiation, Oscillations - Cosmology",
+    "text": "Unit 5 · Thermodynamics, Radiation, Oscillations - Cosmology\n从 Thermal Energy Transfer 到 Cosmology，建立 thermodynamics、radiation、oscillations、astronomy 与 cosmology 的完整学习路径。\n\n\n5.1 Thermal Energy Transfer\n\nSpecific heat capacity、latent heat and heating curves\nThermistor and latent heat Core Practicals\n\n\n\n5.2 Kinetic Theory & Ideal Gas\n\nInternal energy、absolute zero and gas laws\nIdeal gas equation、Core Practical 14 and molecular kinetic energy\n\n\n\n5.3 Nuclear Fusion & Fission\n\nMass defect、binding energy and nuclear stability\nFusion、fission and binding energy per nucleon\n\n\n\n5.4 Radioactivity Decay\n\nBackground radiation、Alpha/Beta/Gamma and decay equations\nActivity、random decay、half-life and Gamma absorption practical\n\n\n\n5.5 Simple Harmonic Motion\n\nSHM conditions、restoring force and equations\nPendulum/mass-spring periods and motion graphs\n\n\n\n5.6 Resonance\n\nNatural/driving frequency and resonance curves\nDamping、free/forced oscillations and Core Practical 16\n\n\n\n5.7 Gravitational Fields\n\nField strength、Newton’s Law and gravitational potential\nElectric/gravitational comparison and orbital motion\n\n\n\n5.8 Black Body Radiation\n\nThermal spectra and perfect black bodies\nStefan-Boltzmann Law、Wien’s Law and star colour\n\n\n\n5.9 Astronomy\n\nFlux、parallax、standard candles and the distance ladder\nHR diagram and low/high mass star life cycles\n\n\n\n5.10 Cosmology\n\nDoppler shift、redshift and Hubble’s Law\nExpanding universe and evidence for dark matter\n\n\n\n\nStudy format / 页面结构\n每个学习页面都提供 bilingual explanation、formula panels、worked examples、quick self-check、exam checklist 和独立图像。可使用右侧 sidebar 或页面底部的 previous/next navigation 按章节顺序学习。",
+    "crumbs": [
+      "学习首页"
+    ]
+  },
+  {
     "objectID": "circular-motion.html",
     "href": "circular-motion.html",
     "title": "4.2 Circular Motion",

@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>1.4 Work, Energy &amp; Power – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./density-upthrust-viscous-drag.html" rel="next">
+<link href="./moments.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./work-energy-power.html">1.4 Work, Energy &amp; Power</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">学习首页</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./force-and-momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Force &amp; Momentum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./moments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Moments</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-energy-power.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">1.4 Work, Energy &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./density-upthrust-viscous-drag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.5 Density, Upthrust &amp; Viscous Drag</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./stretching-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.6 Stretching Materials</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./transverse-longitudinal-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Transverse &amp; Longitudinal Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./interference-stationary-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Interference &amp; Stationary Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refraction-reflection-polarisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Refraction, Reflection &amp; Polarisation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./waves-electrons-photons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.4 Waves, Electrons &amp; Photons</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./photoelectric-atomic-spectra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./current-potential-resistance-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.6 Current, Potential Difference, Resistance &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resistance-resistivity-potential-dividers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./emf-modelling-resistance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.8 E.M.F &amp; Modelling Resistance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cosmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.10 Cosmology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Practical Skills: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Practical Skills: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Practical Skills: Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-big-picture-核心思路" id="toc-the-big-picture-核心思路" class="nav-link" data-scroll-target="#the-big-picture-核心思路">The big picture / 核心思路</a></li>
+  </ul></li>
+  <li><a href="#work-done-by-a-force-force-做功" id="toc-work-done-by-a-force-force-做功" class="nav-link" data-scroll-target="#work-done-by-a-force-force-做功">1.4.1 Work done by a force / force 做功</a>
+  <ul class="collapse">
+  <li><a href="#sign-of-work-work-的-sign" id="toc-sign-of-work-work-的-sign" class="nav-link" data-scroll-target="#sign-of-work-work-的-sign">Sign of work / work 的 sign</a></li>
+  <li><a href="#work-from-a-force-displacement-graph-force-displacement-graph-的-area" id="toc-work-from-a-force-displacement-graph-force-displacement-graph-的-area" class="nav-link" data-scroll-target="#work-from-a-force-displacement-graph-force-displacement-graph-的-area">Work from a force-displacement graph / force-displacement graph 的 area</a></li>
+  </ul></li>
+  <li><a href="#kinetic-energy-kinetic-energy" id="toc-kinetic-energy-kinetic-energy" class="nav-link" data-scroll-target="#kinetic-energy-kinetic-energy">1.4.2 Kinetic energy / kinetic energy</a>
+  <ul class="collapse">
+  <li><a href="#worked-example-例题-kinetic-energy" id="toc-worked-example-例题-kinetic-energy" class="nav-link" data-scroll-target="#worked-example-例题-kinetic-energy">Worked example / 例题 · Kinetic energy</a></li>
+  </ul></li>
+  <li><a href="#gravitational-potential-energy-gravitational-potential-energy" id="toc-gravitational-potential-energy-gravitational-potential-energy" class="nav-link" data-scroll-target="#gravitational-potential-energy-gravitational-potential-energy">1.4.3 Gravitational potential energy / gravitational potential energy</a>
+  <ul class="collapse">
+  <li><a href="#worked-example-例题-gpe-on-a-slope" id="toc-worked-example-例题-gpe-on-a-slope" class="nav-link" data-scroll-target="#worked-example-例题-gpe-on-a-slope">Worked example / 例题 · GPE on a slope</a></li>
+  </ul></li>
+  <li><a href="#conservation-of-energy-conservation-of-energy" id="toc-conservation-of-energy-conservation-of-energy" class="nav-link" data-scroll-target="#conservation-of-energy-conservation-of-energy">1.4.4 Conservation of energy / conservation of energy</a>
+  <ul class="collapse">
+  <li><a href="#energy-in-a-falling-object" id="toc-energy-in-a-falling-object" class="nav-link" data-scroll-target="#energy-in-a-falling-object">Energy in a falling object</a></li>
+  </ul></li>
+  <li><a href="#power-power" id="toc-power-power" class="nav-link" data-scroll-target="#power-power">1.4.5 Power / power</a>
+  <ul class="collapse">
+  <li><a href="#worked-example-例题-power-of-a-moving-car" id="toc-worked-example-例题-power-of-a-moving-car" class="nav-link" data-scroll-target="#worked-example-例题-power-of-a-moving-car">Worked example / 例题 · Power of a moving car</a></li>
+  </ul></li>
+  <li><a href="#efficiency-efficiency" id="toc-efficiency-efficiency" class="nav-link" data-scroll-target="#efficiency-efficiency">1.4.6 Efficiency / efficiency</a>
+  <ul class="collapse">
+  <li><a href="#improving-efficiency-提高-efficiency" id="toc-improving-efficiency-提高-efficiency" class="nav-link" data-scroll-target="#improving-efficiency-提高-efficiency">Improving efficiency / 提高 efficiency</a></li>
+  <li><a href="#worked-example-例题-efficiency" id="toc-worked-example-例题-efficiency" class="nav-link" data-scroll-target="#worked-example-例题-efficiency">Worked example / 例题 · Efficiency</a></li>
+  </ul></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#check-1-检查-1-work" id="toc-check-1-检查-1-work" class="nav-link" data-scroll-target="#check-1-检查-1-work">Check 1 / 检查 1 · Work</a></li>
+  <li><a href="#check-2-检查-2-force-displacement-graph" id="toc-check-2-检查-2-force-displacement-graph" class="nav-link" data-scroll-target="#check-2-检查-2-force-displacement-graph">Check 2 / 检查 2 · Force-displacement graph</a></li>
+  <li><a href="#check-3-检查-3-kinetic-energy" id="toc-check-3-检查-3-kinetic-energy" class="nav-link" data-scroll-target="#check-3-检查-3-kinetic-energy">Check 3 / 检查 3 · Kinetic energy</a></li>
+  <li><a href="#check-4-检查-4-gpe" id="toc-check-4-检查-4-gpe" class="nav-link" data-scroll-target="#check-4-检查-4-gpe">Check 4 / 检查 4 · GPE</a></li>
+  <li><a href="#check-5-检查-5-power" id="toc-check-5-检查-5-power" class="nav-link" data-scroll-target="#check-5-检查-5-power">Check 5 / 检查 5 · Power</a></li>
+  <li><a href="#check-6-检查-6-efficiency" id="toc-check-6-检查-6-efficiency" class="nav-link" data-scroll-target="#check-6-检查-6-efficiency">Check 6 / 检查 6 · Efficiency</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试清单" id="toc-exam-checklist-考试清单" class="nav-link" data-scroll-target="#exam-checklist-考试清单">Exam checklist / 考试清单</a>
+  <ul class="collapse">
+  <li><a href="#source-note-来源说明" id="toc-source-note-来源说明" class="nav-link" data-scroll-target="#source-note-来源说明">Source note / 来源说明</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">1.4 Work, Energy &amp; Power</h1>
+<p class="subtitle lead">Work done, kinetic and gravitational energy, conservation, power and efficiency / work done、kinetic 与 gravitational energy、conservation、power 与 efficiency</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>calculate work done by a force and interpret work from a graph;</li>
+<li>use kinetic energy and gravitational potential energy equations;</li>
+<li>apply the principle of conservation of energy;</li>
+<li>calculate power from energy transfer or work done;</li>
+<li>calculate efficiency using energy or power input/output。</li>
+</ul>
+<section id="the-big-picture-核心思路" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-big-picture-核心思路">The big picture / 核心思路</h3>
+<p>Energy analysis tracks how a force transfers energy：</p>
+<p><span class="math display">\[
+\text{force through a distance}
+\rightarrow
+\text{work done}
+\rightarrow
+\text{energy transfer}
+\rightarrow
+\text{power and efficiency}.
+\]</span></p>
+<p>Work done is energy transferred by a force；power describes how quickly the transfer occurs；efficiency compares useful output with total input。</p>
+<p><span class="tag">Work Done</span> <span class="tag">Kinetic Energy</span> <span class="tag">GPE</span> <span class="tag">Power</span> <span class="tag">Efficiency</span></p>
+</section>
+</section>
+<section id="work-done-by-a-force-force-做功" class="level2">
+<h2 class="anchored" data-anchor-id="work-done-by-a-force-force-做功">1.4.1 Work done by a force / force 做功</h2>
+<p>当 force 使 object 发生 displacement 时，force 对 object 做 work，能量从一个 store transfer 到另一个 store。</p>
+<p>如果 force 与 displacement 同方向：</p>
+<p><span class="math display">\[
+\boxed{W=Fs}
+\]</span></p>
+<p>更一般地，如果 force 与 displacement 成 angle <span class="math inline">\(\theta\)</span>：</p>
+<p><span class="math display">\[
+\boxed{W=Fs\cos\theta}
+\]</span></p>
+<p>其中 <span class="math inline">\(s\)</span> 是 displacement，<span class="math inline">\(W\)</span> 的 unit 是 joule：</p>
+<p><span class="math display">\[
+1\ \mathrm{J}=1\ \mathrm{N\,m}.
+\]</span></p>
+<section id="sign-of-work-work-的-sign" class="level3">
+<h3 class="anchored" data-anchor-id="sign-of-work-work-的-sign">Sign of work / work 的 sign</h3>
+<ul>
+<li><span class="math inline">\(0^\circ&lt;\theta&lt;90^\circ\)</span>：force transfers positive energy to motion；</li>
+<li><span class="math inline">\(\theta=90^\circ\)</span>：<span class="math inline">\(W=0\)</span>，例如 centripetal force 对 uniform circular motion 不做 work；</li>
+<li><span class="math inline">\(\theta&gt;90^\circ\)</span>：work 为 negative，force 从 object 的 motion store transfer energy away，例如 friction 或 drag。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/work-energy-power/work-force-displacement.png" class="img-fluid" alt="Original independently extracted diagram showing a force doing work as an object moves through a displacement"></p>
+<p>只有 force 在 displacement 方向上的 component 做 work。</p>
+</div>
+</section>
+<section id="work-from-a-force-displacement-graph-force-displacement-graph-的-area" class="level3">
+<h3 class="anchored" data-anchor-id="work-from-a-force-displacement-graph-force-displacement-graph-的-area">Work from a force-displacement graph / force-displacement graph 的 area</h3>
+<p>在 <span class="math inline">\(F\)</span>-against-<span class="math inline">\(s\)</span> graph 中，曲线下的 area 是 work done：</p>
+<p><span class="math display">\[
+W=\int F\,ds.
+\]</span></p>
+<p>如果 force constant，area 是 rectangle；如果 force 改变，使用 curve 下的 area。若 graph 位于 displacement axis 下方，area 对应 negative work。</p>
+</section>
+</section>
+<section id="kinetic-energy-kinetic-energy" class="level2">
+<h2 class="anchored" data-anchor-id="kinetic-energy-kinetic-energy">1.4.2 Kinetic energy / kinetic energy</h2>
+<p>运动中的 object 具有 kinetic energy：</p>
+<p><span class="math display">\[
+\boxed{E_k=\frac12mv^2}
+\]</span></p>
+<p>kinetic energy 是 scalar，unit 是 J。因为 <span class="math inline">\(v\)</span> 被 square，speed 增加会使 kinetic energy 增加得更快：speed 加倍，kinetic energy 变为四倍。</p>
+<p>Work-energy relationship：</p>
+<p><span class="math display">\[
+W_{\text{resultant}}=\Delta E_k.
+\]</span></p>
+<p>如果 resultant force 对 object 做 positive work，kinetic energy 增加；如果做 negative work，kinetic energy 减少。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/work-energy-power/kinetic-energy.png" class="img-fluid" alt="Original independently extracted diagram illustrating kinetic energy as a function of mass and speed"></p>
+</div>
+<section id="worked-example-例题-kinetic-energy" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-例题-kinetic-energy">Worked example / 例题 · Kinetic energy</h3>
+<p>一个 <span class="math inline">\(1200\ \mathrm{kg}\)</span> car 以 <span class="math inline">\(15\ \mathrm{m\,s^{-1}}\)</span> 行驶。求 kinetic energy。</p>
+<p><span class="math display">\[
+E_k=\frac12mv^2
+=\frac12(1200)(15^2)
+=1.35\times10^5\ \mathrm{J}.
+\]</span></p>
+<p><strong>Answer / 答案：</strong> <span class="math inline">\(E_k=1.35\times10^5\ \mathrm{J}\)</span>。</p>
+</section>
+</section>
+<section id="gravitational-potential-energy-gravitational-potential-energy" class="level2">
+<h2 class="anchored" data-anchor-id="gravitational-potential-energy-gravitational-potential-energy">1.4.3 Gravitational potential energy / gravitational potential energy</h2>
+<p>near Earth’s surface，object 因为 height 而具有 gravitational potential energy：</p>
+<p><span class="math display">\[
+\boxed{\Delta E_p=mg\Delta h}
+\]</span></p>
+<p>其中 <span class="math inline">\(\Delta h\)</span> 是 vertical height change。提升 object 时，外力对 object 做 positive work，GPE 增加；object 下落时，GPE 转化为 kinetic energy、thermal energy 或 sound。</p>
+<p>使用 <span class="math inline">\(\Delta h\)</span> 时：</p>
+<ul>
+<li>vertical upward displacement 为 positive；</li>
+<li>斜面上的 distance 不是 <span class="math inline">\(\Delta h\)</span>，要使用 vertical component；</li>
+<li><span class="math inline">\(g\)</span> near Earth 通常取 <span class="math inline">\(9.81\ \mathrm{N\,kg^{-1}}\)</span>。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/work-energy-power/gravitational-potential-energy.png" class="img-fluid" alt="Original independently extracted diagram showing gravitational potential energy change when an object is raised"></p>
+</div>
+<section id="worked-example-例题-gpe-on-a-slope" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-例题-gpe-on-a-slope">Worked example / 例题 · GPE on a slope</h3>
+<p>一个 <span class="math inline">\(70\ \mathrm{kg}\)</span> person 沿 slope 上升，vertical height increase 为 <span class="math inline">\(12\ \mathrm{m}\)</span>。求 GPE increase。</p>
+<p><span class="math display">\[
+\Delta E_p=mg\Delta h
+=(70)(9.81)(12)
+\approx8.24\times10^3\ \mathrm{J}.
+\]</span></p>
+<p>斜面 length 不直接出现在 GPE equation 中；只需要 vertical height change。</p>
+</section>
+</section>
+<section id="conservation-of-energy-conservation-of-energy" class="level2">
+<h2 class="anchored" data-anchor-id="conservation-of-energy-conservation-of-energy">1.4.4 Conservation of energy / conservation of energy</h2>
+<p>Energy cannot be created or destroyed；它只能在不同 energy stores 之间 transfer 或 transform：</p>
+<p><span class="math display">\[
+\text{total energy before}
+=\text{total energy after}.
+\]</span></p>
+<p>理想情况下，object 下落时：</p>
+<p><span class="math display">\[
+\Delta E_p=\Delta E_k.
+\]</span></p>
+<p>实际系统中还可能有：</p>
+<ul>
+<li>thermal energy due to friction 或 air resistance；</li>
+<li>sound；</li>
+<li>deformation；</li>
+<li>electrical energy 或其他 useful output。</li>
+</ul>
+<p>“Wasted energy” 并不是消失，而是 transfer 到不容易回收的 thermal store 或 surroundings。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/work-energy-power/energy-conservation.png" class="img-fluid" alt="Original independently extracted energy transfer diagram illustrating the principle of conservation of energy"></p>
+<p>完整的 energy analysis 要列出 input、useful output 与 dissipated energy。</p>
+</div>
+<section id="energy-in-a-falling-object" class="level3">
+<h3 class="anchored" data-anchor-id="energy-in-a-falling-object">Energy in a falling object</h3>
+<p>如果从 height <span class="math inline">\(h\)</span> 静止释放、忽略 air resistance：</p>
+<p><span class="math display">\[
+mgh=\frac12mv^2.
+\]</span></p>
+<p>mass 会 cancel，因此 final speed 与 mass 无关：</p>
+<p><span class="math display">\[
+v=\sqrt{2gh}.
+\]</span></p>
+<p>如果存在 air resistance，部分 GPE transfer 为 thermal energy，实际 final speed 小于 ideal value。</p>
+</section>
+</section>
+<section id="power-power" class="level2">
+<h2 class="anchored" data-anchor-id="power-power">1.4.5 Power / power</h2>
+<p>Power 是 energy transfer 或 work done 的 rate：</p>
+<p><span class="math display">\[
+\boxed{P=\frac{W}{t}=\frac{\Delta E}{t}}
+\]</span></p>
+<p>unit 是 watt：</p>
+<p><span class="math display">\[
+1\ \mathrm{W}=1\ \mathrm{J\,s^{-1}}.
+\]</span></p>
+<p>当 force 与 velocity 同方向并且 force constant：</p>
+<p><span class="math display">\[
+\boxed{P=Fv}
+\]</span></p>
+<p>更一般地，使用 force 与 velocity 的同向 component：</p>
+<p><span class="math display">\[
+P=Fv\cos\theta.
+\]</span></p>
+<p>Power 大表示 energy transfer 快，不一定表示 total energy transfer 大。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/work-energy-power/power.png" class="img-fluid" alt="Original independently extracted diagram linking power with energy, work and time"></p>
+</div>
+<section id="worked-example-例题-power-of-a-moving-car" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-例题-power-of-a-moving-car">Worked example / 例题 · Power of a moving car</h3>
+<p>car engine 对 car 提供 <span class="math inline">\(500\ \mathrm{N}\)</span> forward force，car 以 <span class="math inline">\(20\ \mathrm{m\,s^{-1}}\)</span> constant velocity 运动。求 useful power。</p>
+<p><span class="math display">\[
+P=Fv=(500)(20)=1.0\times10^4\ \mathrm{W}=10\ \mathrm{kW}.
+\]</span></p>
+</section>
+</section>
+<section id="efficiency-efficiency" class="level2">
+<h2 class="anchored" data-anchor-id="efficiency-efficiency">1.4.6 Efficiency / efficiency</h2>
+<p>Efficiency 衡量输入 energy 中有多少转化为 useful output：</p>
+<p><span class="math display">\[
+\boxed{\text{efficiency}
+=\frac{\text{useful energy output}}
+{\text{total energy input}}}
+\]</span></p>
+<p>百分比表示：</p>
+<p><span class="math display">\[
+\text{efficiency}(\%)
+=\frac{\text{useful output}}
+{\text{total input}}\times100\%.
+\]</span></p>
+<p>也可以用 power：</p>
+<p><span class="math display">\[
+\text{efficiency}
+=\frac{\text{useful power output}}
+{\text{total power input}}.
+\]</span></p>
+<p>对实际 device：</p>
+<p><span class="math display">\[
+0\leq\text{efficiency}\leq1
+\]</span></p>
+<p>或 <span class="math inline">\(0\%\)</span> 到 <span class="math inline">\(100\%\)</span> 之间。efficiency 为 <span class="math inline">\(100\%\)</span> 只存在于理想模型中。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/work-energy-power/efficiency.png" class="img-fluid" alt="Original independently extracted efficiency formula diagram showing useful output divided by total input"></p>
+</div>
+<section id="improving-efficiency-提高-efficiency" class="level3">
+<h3 class="anchored" data-anchor-id="improving-efficiency-提高-efficiency">Improving efficiency / 提高 efficiency</h3>
+<ul>
+<li>reduce friction with lubrication or bearings；</li>
+<li>reduce unwanted electrical resistance；</li>
+<li>improve insulation to reduce thermal energy loss；</li>
+<li>use gears or mechanisms that transfer energy more effectively；</li>
+<li>recover energy that would otherwise be dissipated。</li>
+</ul>
+</section>
+<section id="worked-example-例题-efficiency" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-例题-efficiency">Worked example / 例题 · Efficiency</h3>
+<p>一个 motor receives <span class="math inline">\(250\ \mathrm{J}\)</span> electrical energy and transfers <span class="math inline">\(180\ \mathrm{J}\)</span> to useful mechanical output。求 efficiency。</p>
+<p><span class="math display">\[
+\text{efficiency}=\frac{180}{250}\times100\%=72\%.
+\]</span></p>
+<p>其余 <span class="math inline">\(70\ \mathrm{J}\)</span> 主要 transfer 到 thermal energy 或 sound。</p>
+</section>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="check-1-检查-1-work" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-1-检查-1-work">Check 1 / 检查 1 · Work</h3>
+<p>What is the equation for work done when force and displacement are parallel?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[W=Fs.\]</span> 若 force 与 displacement 有 angle，则使用 <span class="math inline">\(W=Fs\cos\theta\)</span>。
+</details>
+</section>
+<section id="check-2-检查-2-force-displacement-graph" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-2-检查-2-force-displacement-graph">Check 2 / 检查 2 · Force-displacement graph</h3>
+<p>What does the area under an <span class="math inline">\(F\)</span>-against-<span class="math inline">\(s\)</span> graph represent?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Work done by the force。
+</details>
+</section>
+<section id="check-3-检查-3-kinetic-energy" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-3-检查-3-kinetic-energy">Check 3 / 检查 3 · Kinetic energy</h3>
+<p>What happens to kinetic energy if speed doubles?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+由于 <span class="math inline">\(E_k\propto v^2\)</span>，kinetic energy 变为 four times。
+</details>
+</section>
+<section id="check-4-检查-4-gpe" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-4-检查-4-gpe">Check 4 / 检查 4 · GPE</h3>
+<p>Which distance is used in <span class="math inline">\(\Delta E_p=mg\Delta h\)</span>?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Vertical height change，而不是沿 slope 的 distance。
+</details>
+</section>
+<section id="check-5-检查-5-power" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-5-检查-5-power">Check 5 / 检查 5 · Power</h3>
+<p>What is the difference between energy and power?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Energy 是 transfer 的总量；power 是 energy transfer per unit time。
+</details>
+</section>
+<section id="check-6-检查-6-efficiency" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-6-检查-6-efficiency">Check 6 / 检查 6 · Efficiency</h3>
+<p>Why is the efficiency of a real device less than 100%?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+部分 input energy 会 transfer 到 unwanted thermal energy、sound 或 surroundings。
+</details>
+</section>
+</section>
+<section id="exam-checklist-考试清单" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试清单">Exam checklist / 考试清单</h2>
+<ul>
+<li><span class="math inline">\(W=Fs\cos\theta\)</span>；force-displacement graph 的 area 是 work done。</li>
+<li><span class="math inline">\(E_k=\frac12mv^2\)</span>；resultant work 等于 <span class="math inline">\(\Delta E_k\)</span>。</li>
+<li>Near Earth：<span class="math inline">\(\Delta E_p=mg\Delta h\)</span>；使用 vertical height change。</li>
+<li>Conservation of energy：total energy 不变，但可能 transfer 到 thermal、sound 或 deformation stores。</li>
+<li><span class="math inline">\(P=W/t=\Delta E/t\)</span>；force 与 velocity 同方向时 <span class="math inline">\(P=Fv\)</span>。</li>
+<li>Efficiency = useful output / total input；可以使用 energy 或 power，最后按要求写 fraction 或 percentage。</li>
+<li>说明 energy pathway，而不是只写“energy lost”；能量没有消失，而是 transfer 到不 useful 的 stores。</li>
+</ul>
+<section id="source-note-来源说明" class="level3 source-card">
+<h3 class="anchored" data-anchor-id="source-note-来源说明">Source note / 来源说明</h3>
+<p>本页依据 <code>1. Mechanics - Materials.pdf</code> 中 <strong>Work, Energy &amp; Power</strong> 单元整理，覆盖 <code>1.17 Work</code> 至 <code>1.22 Efficiency</code>（PDF pp.&nbsp;80-97）。页面中的 6 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。</p>
+</section>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./moments.html" class="pagination-link" aria-label="1.3 Moments">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">1.3 Moments</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./density-upthrust-viscous-drag.html" class="pagination-link" aria-label="1.5 Density, Upthrust &amp; Viscous Drag">
+        <span class="nav-page-text">1.5 Density, Upthrust &amp; Viscous Drag</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

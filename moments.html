@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>1.3 Moments – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./work-energy-power.html" rel="next">
+<link href="./force-and-momentum.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./moments.html">1.3 Moments</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">学习首页</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./force-and-momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Force &amp; Momentum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./moments.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">1.3 Moments</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-energy-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Work, Energy &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./density-upthrust-viscous-drag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.5 Density, Upthrust &amp; Viscous Drag</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./stretching-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.6 Stretching Materials</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./transverse-longitudinal-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Transverse &amp; Longitudinal Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./interference-stationary-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Interference &amp; Stationary Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refraction-reflection-polarisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Refraction, Reflection &amp; Polarisation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./waves-electrons-photons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.4 Waves, Electrons &amp; Photons</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./photoelectric-atomic-spectra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./current-potential-resistance-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.6 Current, Potential Difference, Resistance &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resistance-resistivity-potential-dividers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./emf-modelling-resistance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.8 E.M.F &amp; Modelling Resistance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cosmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.10 Cosmology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Practical Skills: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Practical Skills: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Practical Skills: Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-big-picture-核心思路" id="toc-the-big-picture-核心思路" class="nav-link" data-scroll-target="#the-big-picture-核心思路">The big picture / 核心思路</a></li>
+  </ul></li>
+  <li><a href="#moment-of-a-force-force-的-moment" id="toc-moment-of-a-force-force-的-moment" class="nav-link" data-scroll-target="#moment-of-a-force-force-的-moment">1.3.1 Moment of a force / force 的 moment</a>
+  <ul class="collapse">
+  <li><a href="#clockwise-and-anticlockwise-moments-clockwise-与-anticlockwise" id="toc-clockwise-and-anticlockwise-moments-clockwise-与-anticlockwise" class="nav-link" data-scroll-target="#clockwise-and-anticlockwise-moments-clockwise-与-anticlockwise">Clockwise and anticlockwise moments / clockwise 与 anticlockwise</a></li>
+  <li><a href="#worked-example-例题-moment-about-a-pivot" id="toc-worked-example-例题-moment-about-a-pivot" class="nav-link" data-scroll-target="#worked-example-例题-moment-about-a-pivot">Worked example / 例题 · Moment about a pivot</a></li>
+  <li><a href="#line-of-action-line-of-action" id="toc-line-of-action-line-of-action" class="nav-link" data-scroll-target="#line-of-action-line-of-action">Line of action / line of action</a></li>
+  </ul></li>
+  <li><a href="#couples-couples" id="toc-couples-couples" class="nav-link" data-scroll-target="#couples-couples">1.3.2 Couples / couples</a></li>
+  <li><a href="#principle-of-moments-principle-of-moments" id="toc-principle-of-moments-principle-of-moments" class="nav-link" data-scroll-target="#principle-of-moments-principle-of-moments">1.3.3 Principle of moments / principle of moments</a>
+  <ul class="collapse">
+  <li><a href="#solving-equilibrium-problems-solving-equilibrium-problems" id="toc-solving-equilibrium-problems-solving-equilibrium-problems" class="nav-link" data-scroll-target="#solving-equilibrium-problems-solving-equilibrium-problems">Solving equilibrium problems / solving equilibrium problems</a></li>
+  <li><a href="#worked-example-例题-balanced-beam" id="toc-worked-example-例题-balanced-beam" class="nav-link" data-scroll-target="#worked-example-例题-balanced-beam">Worked example / 例题 · Balanced beam</a></li>
+  </ul></li>
+  <li><a href="#centre-of-gravity-centre-of-gravity" id="toc-centre-of-gravity-centre-of-gravity" class="nav-link" data-scroll-target="#centre-of-gravity-centre-of-gravity">1.3.4 Centre of gravity / centre of gravity</a>
+  <ul class="collapse">
+  <li><a href="#finding-the-centre-of-gravity-experimentally-experimental-method" id="toc-finding-the-centre-of-gravity-experimentally-experimental-method" class="nav-link" data-scroll-target="#finding-the-centre-of-gravity-experimentally-experimental-method">Finding the centre of gravity experimentally / experimental method</a></li>
+  <li><a href="#stability-and-tipping-stability-与-tipping" id="toc-stability-and-tipping-stability-与-tipping" class="nav-link" data-scroll-target="#stability-and-tipping-stability-与-tipping">Stability and tipping / stability 与 tipping</a></li>
+  </ul></li>
+  <li><a href="#equilibrium-types-equilibrium-的-types" id="toc-equilibrium-types-equilibrium-的-types" class="nav-link" data-scroll-target="#equilibrium-types-equilibrium-的-types">1.3.5 Equilibrium types / equilibrium 的 types</a>
+  <ul class="collapse">
+  <li><a href="#stable-equilibrium" id="toc-stable-equilibrium" class="nav-link" data-scroll-target="#stable-equilibrium">Stable equilibrium</a></li>
+  <li><a href="#unstable-equilibrium" id="toc-unstable-equilibrium" class="nav-link" data-scroll-target="#unstable-equilibrium">Unstable equilibrium</a></li>
+  <li><a href="#neutral-equilibrium" id="toc-neutral-equilibrium" class="nav-link" data-scroll-target="#neutral-equilibrium">Neutral equilibrium</a></li>
+  </ul></li>
+  <li><a href="#applications-and-exam-method-applications-与-exam-method" id="toc-applications-and-exam-method-applications-与-exam-method" class="nav-link" data-scroll-target="#applications-and-exam-method-applications-与-exam-method">1.3.6 Applications and exam method / applications 与 exam method</a></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#check-1-检查-1-moment-arm" id="toc-check-1-检查-1-moment-arm" class="nav-link" data-scroll-target="#check-1-检查-1-moment-arm">Check 1 / 检查 1 · Moment arm</a></li>
+  <li><a href="#check-2-检查-2-pivot" id="toc-check-2-检查-2-pivot" class="nav-link" data-scroll-target="#check-2-检查-2-pivot">Check 2 / 检查 2 · Pivot</a></li>
+  <li><a href="#check-3-检查-3-couple" id="toc-check-3-检查-3-couple" class="nav-link" data-scroll-target="#check-3-检查-3-couple">Check 3 / 检查 3 · Couple</a></li>
+  <li><a href="#check-4-检查-4-equilibrium" id="toc-check-4-检查-4-equilibrium" class="nav-link" data-scroll-target="#check-4-检查-4-equilibrium">Check 4 / 检查 4 · Equilibrium</a></li>
+  <li><a href="#check-5-检查-5-centre-of-gravity" id="toc-check-5-检查-5-centre-of-gravity" class="nav-link" data-scroll-target="#check-5-检查-5-centre-of-gravity">Check 5 / 检查 5 · Centre of gravity</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试清单" id="toc-exam-checklist-考试清单" class="nav-link" data-scroll-target="#exam-checklist-考试清单">Exam checklist / 考试清单</a>
+  <ul class="collapse">
+  <li><a href="#source-note-来源说明" id="toc-source-note-来源说明" class="nav-link" data-scroll-target="#source-note-来源说明">Source note / 来源说明</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">1.3 Moments</h1>
+<p class="subtitle lead">Turning effects, couples, equilibrium and centre of gravity / turning effects、couples、equilibrium 与 centre of gravity</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>calculate the moment of a force about a pivot;</li>
+<li>use the perpendicular distance from the pivot correctly;</li>
+<li>distinguish a single turning force from a couple;</li>
+<li>apply the principle of moments to objects in equilibrium;</li>
+<li>locate and interpret the centre of gravity;</li>
+<li>explain stable、unstable and neutral equilibrium。</li>
+</ul>
+<section id="the-big-picture-核心思路" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-big-picture-核心思路">The big picture / 核心思路</h3>
+<p>Moments 描述 force 产生 turning effect 的能力：</p>
+<p><span class="math display">\[
+\text{force}
+\rightarrow
+\text{perpendicular distance from pivot}
+\rightarrow
+\text{moment}
+\rightarrow
+\text{equilibrium or rotation}.
+\]</span></p>
+<p>同一个 force，如果 line of action 离 pivot 越远，turning effect 越大；如果 line of action 经过 pivot，moment 为 zero。</p>
+<p><span class="tag">Moment</span> <span class="tag">Pivot</span> <span class="tag">Couple</span> <span class="tag">Equilibrium</span> <span class="tag">Centre of Gravity</span></p>
+</section>
+</section>
+<section id="moment-of-a-force-force-的-moment" class="level2">
+<h2 class="anchored" data-anchor-id="moment-of-a-force-force-的-moment">1.3.1 Moment of a force / force 的 moment</h2>
+<p>一个 force 关于 pivot 的 moment 为：</p>
+<p><span class="math display">\[
+\boxed{\text{moment}=F\times d}
+\]</span></p>
+<p>其中：</p>
+<ul>
+<li><span class="math inline">\(F\)</span> 是 force，单位 N；</li>
+<li><span class="math inline">\(d\)</span> 是从 pivot 到 force <strong>line of action</strong> 的 perpendicular distance，单位 m；</li>
+<li>moment 的 unit 是 <span class="math inline">\(\mathrm{N\,m}\)</span>。</li>
+</ul>
+<p>不要使用 force 到 pivot 的斜线距离，除非该距离本身就是 perpendicular distance。正确的 <span class="math inline">\(d\)</span> 必须与 force direction 成 <span class="math inline">\(90^\circ\)</span>。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/moments/moment-arm.png" class="img-fluid" alt="Original independently extracted diagram showing the perpendicular moment arm from a pivot to the line of action of a force"></p>
+<p>moment arm 是 pivot 到 force line of action 的 perpendicular distance。</p>
+</div>
+<section id="clockwise-and-anticlockwise-moments-clockwise-与-anticlockwise" class="level3">
+<h3 class="anchored" data-anchor-id="clockwise-and-anticlockwise-moments-clockwise-与-anticlockwise">Clockwise and anticlockwise moments / clockwise 与 anticlockwise</h3>
+<p>Force 可能造成：</p>
+<ul>
+<li>clockwise rotation；</li>
+<li>anticlockwise rotation。</li>
+</ul>
+<p>解题时可以把 clockwise moment 取 positive、anticlockwise 取 negative，或反过来；关键是整个 calculation 使用一致的 sign convention。</p>
+<p>如果 force angle <span class="math inline">\(\theta\)</span> 是相对于 lever measured，moment 也可写成：</p>
+<p><span class="math display">\[
+M=Fr\sin\theta,
+\]</span></p>
+<p>其中 <span class="math inline">\(r\)</span> 是 pivot 到 force application point 的 distance。因为 <span class="math inline">\(r\sin\theta\)</span> 正好是 perpendicular distance。</p>
+</section>
+<section id="worked-example-例题-moment-about-a-pivot" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-例题-moment-about-a-pivot">Worked example / 例题 · Moment about a pivot</h3>
+<p>一个 <span class="math inline">\(25\ \mathrm{N}\)</span> force 作用在离 pivot <span class="math inline">\(0.40\ \mathrm{m}\)</span> 的位置，force 与 lever perpendicular。求 moment。</p>
+<p><span class="math display">\[
+M=Fd=(25)(0.40)=10\ \mathrm{N\,m}.
+\]</span></p>
+<p>如果该 force 造成 clockwise rotation，可写成 <span class="math inline">\(+10\ \mathrm{N\,m}\)</span>（若规定 clockwise 为 positive）。</p>
+</section>
+<section id="line-of-action-line-of-action" class="level3">
+<h3 class="anchored" data-anchor-id="line-of-action-line-of-action">Line of action / line of action</h3>
+<p>判断 moment 时，把 force arrow 沿其 direction 延长成一条 straight line，这就是 line of action：</p>
+<ul>
+<li>line of action 经过 pivot：<span class="math inline">\(d=0\)</span>，moment 为 zero；</li>
+<li>line of action 离 pivot 越远：<span class="math inline">\(d\)</span> 越大，moment 越大；</li>
+<li>force perpendicular to lever 时，在相同 <span class="math inline">\(F\)</span> 和 <span class="math inline">\(r\)</span> 下 moment 最大。</li>
+</ul>
+</section>
+</section>
+<section id="couples-couples" class="level2">
+<h2 class="anchored" data-anchor-id="couples-couples">1.3.2 Couples / couples</h2>
+<p><strong>Couple</strong> 由两个：</p>
+<ul>
+<li>equal magnitude；</li>
+<li>opposite direction；</li>
+<li>parallel；</li>
+</ul>
+<p>的 forces 构成。两个 forces 的 resultant force 为 zero，但它们产生 non-zero turning effect。</p>
+<p>couple 的 moment：</p>
+<p><span class="math display">\[
+\boxed{M=F\times s}
+\]</span></p>
+<p>其中 <span class="math inline">\(s\)</span> 是两个 force lines of action 之间的 perpendicular separation，称为 <strong>couple arm</strong>。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/moments/couple.png" class="img-fluid" alt="Original independently extracted diagram showing equal and opposite forces forming a couple"></p>
+<p>Couple 可以使 object rotate，即使 resultant force 为 zero。</p>
+</div>
+<p>常见 examples：</p>
+<ul>
+<li>turning a steering wheel；</li>
+<li>opening a tap with two opposite forces；</li>
+<li>turning a screwdriver；</li>
+<li>rotating a wheel using a pair of tangential forces。</li>
+</ul>
+<p>不要把 couple 与一对 Newton’s Third Law forces 混淆：couple 的两个 forces 都作用在 <strong>同一个 object</strong> 上，而 Third Law pair 作用在 different objects。</p>
+</section>
+<section id="principle-of-moments-principle-of-moments" class="level2">
+<h2 class="anchored" data-anchor-id="principle-of-moments-principle-of-moments">1.3.3 Principle of moments / principle of moments</h2>
+<p>当 object 处于 rotational equilibrium 时：</p>
+<p><span class="math display">\[
+\boxed{\text{sum of clockwise moments}
+=\text{sum of anticlockwise moments}}
+\]</span></p>
+<p>也可以写成带 sign 的形式：</p>
+<p><span class="math display">\[
+\sum M=0.
+\]</span></p>
+<p>完整的 equilibrium 还要求 resultant force 为 zero：</p>
+<p><span class="math display">\[
+\sum F_x=0,
+\qquad
+\sum F_y=0.
+\]</span></p>
+<p>只有满足 moments balance 而不满足 forces balance 的 object，仍可能有 translational acceleration。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/moments/principle-of-moments.png" class="img-fluid" alt="Original independently extracted beam diagram illustrating the principle of moments with clockwise and anticlockwise moments"></p>
+</div>
+<section id="solving-equilibrium-problems-solving-equilibrium-problems" class="level3">
+<h3 class="anchored" data-anchor-id="solving-equilibrium-problems-solving-equilibrium-problems">Solving equilibrium problems / solving equilibrium problems</h3>
+<ol type="1">
+<li>选定 pivot；</li>
+<li>标出所有 forces 及其 lines of action；</li>
+<li>计算每个 force 的 perpendicular distance；</li>
+<li>分别列出 clockwise 与 anticlockwise moments；</li>
+<li>使用 principle of moments 求 unknown force 或 distance；</li>
+<li>最后检查 force equilibrium 是否也满足。</li>
+</ol>
+</section>
+<section id="worked-example-例题-balanced-beam" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-例题-balanced-beam">Worked example / 例题 · Balanced beam</h3>
+<p>一根 horizontal beam 以左端为 pivot。右侧 <span class="math inline">\(0.80\ \mathrm{m}\)</span> 处有 <span class="math inline">\(30\ \mathrm{N}\)</span> downward force；左侧 <span class="math inline">\(0.40\ \mathrm{m}\)</span> 处需要放置一个 force <span class="math inline">\(F\)</span> 来平衡 beam。求 <span class="math inline">\(F\)</span>。</p>
+<p>取 clockwise 与 anticlockwise moments 相等：</p>
+<p><span class="math display">\[
+F(0.40)=30(0.80),
+\]</span></p>
+<p><span class="math display">\[
+F=60\ \mathrm{N}.
+\]</span></p>
+<p><strong>Answer / 答案：</strong> <span class="math inline">\(F=60\ \mathrm{N}\)</span>，direction 应造成 opposite rotation。</p>
+</section>
+</section>
+<section id="centre-of-gravity-centre-of-gravity" class="level2">
+<h2 class="anchored" data-anchor-id="centre-of-gravity-centre-of-gravity">1.3.4 Centre of gravity / centre of gravity</h2>
+<p><strong>Centre of gravity</strong> 是可以认为整个 weight 集中作用的 point。对于均匀、对称的 object，centre of gravity 通常位于几何中心；对于不规则 object，需要通过 experiment 或 symmetry 判断。</p>
+<p>若 object 可以在一点 support 而保持平衡，support point 的 vertical line 通常经过 centre of gravity。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/moments/centre-of-gravity.png" class="img-fluid" alt="Original independently extracted diagrams showing the centre of gravity for regular and irregular objects"></p>
+<p>object 的 weight 可视为从 centre of gravity 垂直向下作用。</p>
+</div>
+<section id="finding-the-centre-of-gravity-experimentally-experimental-method" class="level3">
+<h3 class="anchored" data-anchor-id="finding-the-centre-of-gravity-experimentally-experimental-method">Finding the centre of gravity experimentally / experimental method</h3>
+<p>对于 irregular lamina：</p>
+<ol type="1">
+<li>从一个 point 悬挂 lamina，使其静止；</li>
+<li>从 suspension point 挂一条 plumb line；</li>
+<li>沿 plumb line 在 lamina 上画 vertical line；</li>
+<li>从另一个 point 重复；</li>
+<li>两条 vertical lines 的交点就是 centre of gravity。</li>
+</ol>
+</section>
+<section id="stability-and-tipping-stability-与-tipping" class="level3">
+<h3 class="anchored" data-anchor-id="stability-and-tipping-stability-与-tipping">Stability and tipping / stability 与 tipping</h3>
+<p>object stable 的关键是 centre of gravity 的 line of action 是否落在 base area 内：</p>
+<ul>
+<li>line of action 在 base 内：object 保持 stable；</li>
+<li>line of action 到达 edge：object 处于 tipping point；</li>
+<li>line of action 超出 base：weight moment 使 object tip over。</li>
+</ul>
+<p>提高 stability 的方法：</p>
+<ul>
+<li>lower the centre of gravity；</li>
+<li>increase the width of the base；</li>
+<li>distribute mass lower and more widely。</li>
+</ul>
+</section>
+</section>
+<section id="equilibrium-types-equilibrium-的-types" class="level2">
+<h2 class="anchored" data-anchor-id="equilibrium-types-equilibrium-的-types">1.3.5 Equilibrium types / equilibrium 的 types</h2>
+<section id="stable-equilibrium" class="level3">
+<h3 class="anchored" data-anchor-id="stable-equilibrium">Stable equilibrium</h3>
+<p>Object 被 small displacement 后，weight 的 line of action 产生 restoring moment，使 object 回到原 position。例子：ball 在 bowl 的 bottom。</p>
+</section>
+<section id="unstable-equilibrium" class="level3">
+<h3 class="anchored" data-anchor-id="unstable-equilibrium">Unstable equilibrium</h3>
+<p>Small displacement 会使 centre of gravity 的 line of action 越来越偏离 base，产生 moment 使 object 远离原 position。例子：pencil 竖直站立。</p>
+</section>
+<section id="neutral-equilibrium" class="level3">
+<h3 class="anchored" data-anchor-id="neutral-equilibrium">Neutral equilibrium</h3>
+<p>Small displacement 后，centre of gravity 高度与 potential energy 近似不变，object 停在新 position。例子：在水平面上滚动的 ball。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/moments/stable-equilibrium.png" class="img-fluid" alt="Original independently extracted diagrams illustrating stable equilibrium and the effect of displacement"></p>
+<p>Stable equilibrium 产生 restoring moment。</p>
+</div>
+<div class="knowledge-figure">
+<p><img src="assets/notes/moments/unstable-equilibrium.png" class="img-fluid" alt="Original independently extracted diagrams illustrating unstable equilibrium and tipping"></p>
+<p>Unstable equilibrium 中，small displacement 会增加 tipping tendency。</p>
+</div>
+</section>
+</section>
+<section id="applications-and-exam-method-applications-与-exam-method" class="level2">
+<h2 class="anchored" data-anchor-id="applications-and-exam-method-applications-与-exam-method">1.3.6 Applications and exam method / applications 与 exam method</h2>
+<p>遇到 moment problem，可以按以下结构：</p>
+<ul>
+<li>明确 pivot；</li>
+<li>写出 force 的 magnitude、direction 和 application point；</li>
+<li>画出 perpendicular distance，而不是随意使用斜距；</li>
+<li>标记 clockwise / anticlockwise；</li>
+<li>使用 <span class="math inline">\(M=Fd\)</span> 或 <span class="math inline">\(M=Fr\sin\theta\)</span>；</li>
+<li>若是 equilibrium，使用 <span class="math inline">\(\sum M=0\)</span>，并检查 <span class="math inline">\(\sum F=0\)</span>；</li>
+<li>若是 stability，判断 centre of gravity 的 line of action 与 base 的关系。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/moments/moments-worked-example.png" class="img-fluid" alt="Original independently extracted worked example showing moments about a pivot and perpendicular distances"></p>
+</div>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="check-1-检查-1-moment-arm" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-1-检查-1-moment-arm">Check 1 / 检查 1 · Moment arm</h3>
+<p>What distance is used in <span class="math inline">\(M=Fd\)</span>?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Pivot 到 force line of action 的 <strong>perpendicular distance</strong>。
+</details>
+</section>
+<section id="check-2-检查-2-pivot" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-2-检查-2-pivot">Check 2 / 检查 2 · Pivot</h3>
+<p>What is the moment of a force whose line of action passes through the pivot?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Zero，因为 perpendicular distance <span class="math inline">\(d=0\)</span>。
+</details>
+</section>
+<section id="check-3-检查-3-couple" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-3-检查-3-couple">Check 3 / 检查 3 · Couple</h3>
+<p>What is special about a couple?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+两个 equal、opposite、parallel forces 产生 zero resultant force，但有 non-zero turning moment。
+</details>
+</section>
+<section id="check-4-检查-4-equilibrium" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-4-检查-4-equilibrium">Check 4 / 检查 4 · Equilibrium</h3>
+<p>What is the principle of moments for a body in rotational equilibrium?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Sum of clockwise moments 等于 sum of anticlockwise moments。
+</details>
+</section>
+<section id="check-5-检查-5-centre-of-gravity" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-5-检查-5-centre-of-gravity">Check 5 / 检查 5 · Centre of gravity</h3>
+<p>What happens when the line of action of weight moves outside the base?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Weight produces a tipping moment，object 会 tip over。
+</details>
+</section>
+</section>
+<section id="exam-checklist-考试清单" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试清单">Exam checklist / 考试清单</h2>
+<ul>
+<li>Moment：<span class="math inline">\(M=Fd\)</span>，<span class="math inline">\(d\)</span> 必须是 perpendicular distance from pivot to line of action。</li>
+<li>Angle form：<span class="math inline">\(M=Fr\sin\theta\)</span>；先确认 <span class="math inline">\(\theta\)</span> 是 force 与 lever 的 angle。</li>
+<li>Rotational equilibrium：clockwise moments = anticlockwise moments；完整 equilibrium 还要满足 resultant force = zero。</li>
+<li>Couple：equal and opposite parallel forces on the same object，<span class="math inline">\(M=Fs\)</span>。</li>
+<li>Centre of gravity 是 weight 可视为作用的 point；stability 取决于 weight line of action 是否落在 base 内。</li>
+<li>提高 stability：lower centre of gravity、wider base、lower mass distribution。</li>
+<li>解题始终标记 pivot、directions、perpendicular distances 与 sign convention。</li>
+</ul>
+<section id="source-note-来源说明" class="level3 source-card">
+<h3 class="anchored" data-anchor-id="source-note-来源说明">Source note / 来源说明</h3>
+<p>本页依据 <code>1. Mechanics - Materials.pdf</code> 中 <strong>Moments</strong> 单元整理，覆盖 <code>1.15 Moments</code> 与 <code>1.16 Centre of Gravity &amp; The Principle of Moments</code>（PDF pp.&nbsp;71-79）。页面中的 7 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。</p>
+</section>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./force-and-momentum.html" class="pagination-link" aria-label="1.2 Force &amp; Momentum">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">1.2 Force &amp; Momentum</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./work-energy-power.html" class="pagination-link" aria-label="1.4 Work, Energy &amp; Power">
+        <span class="nav-page-text">1.4 Work, Energy &amp; Power</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

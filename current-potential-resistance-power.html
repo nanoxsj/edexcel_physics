@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2.6 Current, Potential Difference, Resistance &amp; Power – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./resistance-resistivity-potential-dividers.html" rel="next">
+<link href="./photoelectric-atomic-spectra.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./current-potential-resistance-power.html">2.6 Current, Potential Difference, Resistance &amp; Power</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">学习首页</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./force-and-momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Force &amp; Momentum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./moments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Moments</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-energy-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Work, Energy &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./density-upthrust-viscous-drag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.5 Density, Upthrust &amp; Viscous Drag</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./stretching-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.6 Stretching Materials</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./transverse-longitudinal-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Transverse &amp; Longitudinal Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./interference-stationary-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Interference &amp; Stationary Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refraction-reflection-polarisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Refraction, Reflection &amp; Polarisation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./waves-electrons-photons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.4 Waves, Electrons &amp; Photons</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./photoelectric-atomic-spectra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./current-potential-resistance-power.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">2.6 Current, Potential Difference, Resistance &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resistance-resistivity-potential-dividers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./emf-modelling-resistance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.8 E.M.F &amp; Modelling Resistance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cosmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.10 Cosmology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Practical Skills: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Practical Skills: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Practical Skills: Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-big-picture-核心思路" id="toc-the-big-picture-核心思路" class="nav-link" data-scroll-target="#the-big-picture-核心思路">The big picture / 核心思路</a></li>
+  </ul></li>
+  <li><a href="#electric-current-and-charge-flow-electric-current-与-charge-flow" id="toc-electric-current-and-charge-flow-electric-current-与-charge-flow" class="nav-link" data-scroll-target="#electric-current-and-charge-flow-electric-current-与-charge-flow">2.6.1 Electric current and charge flow / electric current 与 charge flow</a>
+  <ul class="collapse">
+  <li><a href="#definition-定义" id="toc-definition-定义" class="nav-link" data-scroll-target="#definition-定义">Definition / 定义</a></li>
+  <li><a href="#conventional-current-and-electron-flow-conventional-current-与-electron-flow" id="toc-conventional-current-and-electron-flow-conventional-current-与-electron-flow" class="nav-link" data-scroll-target="#conventional-current-and-electron-flow-conventional-current-与-electron-flow">Conventional current and electron flow / conventional current 与 electron flow</a></li>
+  <li><a href="#worked-example-例题-charge-passing-a-point" id="toc-worked-example-例题-charge-passing-a-point" class="nav-link" data-scroll-target="#worked-example-例题-charge-passing-a-point">Worked example / 例题 · Charge passing a point</a></li>
+  </ul></li>
+  <li><a href="#potential-difference-potential-difference" id="toc-potential-difference-potential-difference" class="nav-link" data-scroll-target="#potential-difference-potential-difference">2.6.2 Potential difference / potential difference</a>
+  <ul class="collapse">
+  <li><a href="#definition-定义-1" id="toc-definition-定义-1" class="nav-link" data-scroll-target="#definition-定义-1">Definition / 定义</a></li>
+  <li><a href="#measuring-p.d.-测量-p.d." id="toc-measuring-p.d.-测量-p.d." class="nav-link" data-scroll-target="#measuring-p.d.-测量-p.d.">Measuring p.d. / 测量 p.d.</a></li>
+  <li><a href="#worked-example-例题-energy-transfer" id="toc-worked-example-例题-energy-transfer" class="nav-link" data-scroll-target="#worked-example-例题-energy-transfer">Worked example / 例题 · Energy transfer</a></li>
+  </ul></li>
+  <li><a href="#resistance-and-ohms-law-resistance-与-ohms-law" id="toc-resistance-and-ohms-law-resistance-与-ohms-law" class="nav-link" data-scroll-target="#resistance-and-ohms-law-resistance-与-ohms-law">2.6.3 Resistance and Ohm’s law / resistance 与 Ohm’s law</a>
+  <ul class="collapse">
+  <li><a href="#resistance-resistance-定义" id="toc-resistance-resistance-定义" class="nav-link" data-scroll-target="#resistance-resistance-定义">Resistance / resistance 定义</a></li>
+  <li><a href="#ohms-law-ohms-law" id="toc-ohms-law-ohms-law" class="nav-link" data-scroll-target="#ohms-law-ohms-law">Ohm’s law / Ohm’s law</a></li>
+  <li><a href="#measuring-resistance-实验测量" id="toc-measuring-resistance-实验测量" class="nav-link" data-scroll-target="#measuring-resistance-实验测量">Measuring resistance / 实验测量</a></li>
+  </ul></li>
+  <li><a href="#conservation-of-charge-and-energy-in-circuits-circuits-中的-conservation" id="toc-conservation-of-charge-and-energy-in-circuits-circuits-中的-conservation" class="nav-link" data-scroll-target="#conservation-of-charge-and-energy-in-circuits-circuits-中的-conservation">2.6.4 Conservation of charge and energy in circuits / circuits 中的 conservation</a>
+  <ul class="collapse">
+  <li><a href="#charge-conservation-at-a-junction-junction-rule" id="toc-charge-conservation-at-a-junction-junction-rule" class="nav-link" data-scroll-target="#charge-conservation-at-a-junction-junction-rule">Charge conservation at a junction / junction rule</a></li>
+  <li><a href="#energy-conservation-in-a-loop-loop-rule" id="toc-energy-conservation-in-a-loop-loop-rule" class="nav-link" data-scroll-target="#energy-conservation-in-a-loop-loop-rule">Energy conservation in a loop / loop rule</a></li>
+  </ul></li>
+  <li><a href="#series-and-parallel-resistance-series-与-parallel-resistance" id="toc-series-and-parallel-resistance-series-与-parallel-resistance" class="nav-link" data-scroll-target="#series-and-parallel-resistance-series-与-parallel-resistance">2.6.5 Series and parallel resistance / series 与 parallel resistance</a>
+  <ul class="collapse">
+  <li><a href="#series-combination-series-combination" id="toc-series-combination-series-combination" class="nav-link" data-scroll-target="#series-combination-series-combination">Series combination / series combination</a></li>
+  <li><a href="#parallel-combination-parallel-combination" id="toc-parallel-combination-parallel-combination" class="nav-link" data-scroll-target="#parallel-combination-parallel-combination">Parallel combination / parallel combination</a></li>
+  <li><a href="#worked-example-例题-equivalent-resistance" id="toc-worked-example-例题-equivalent-resistance" class="nav-link" data-scroll-target="#worked-example-例题-equivalent-resistance">Worked example / 例题 · Equivalent resistance</a></li>
+  </ul></li>
+  <li><a href="#electrical-power-and-energy-electrical-power-与-energy" id="toc-electrical-power-and-energy-electrical-power-与-energy" class="nav-link" data-scroll-target="#electrical-power-and-energy-electrical-power-与-energy">2.6.6 Electrical power and energy / electrical power 与 energy</a>
+  <ul class="collapse">
+  <li><a href="#power-equations-power-equations" id="toc-power-equations-power-equations" class="nav-link" data-scroll-target="#power-equations-power-equations">Power equations / power equations</a></li>
+  <li><a href="#worked-example-例题-power-and-energy" id="toc-worked-example-例题-power-and-energy" class="nav-link" data-scroll-target="#worked-example-例题-power-and-energy">Worked example / 例题 · Power and energy</a></li>
+  </ul></li>
+  <li><a href="#current-potential-difference-graphs-i-v-characteristics" id="toc-current-potential-difference-graphs-i-v-characteristics" class="nav-link" data-scroll-target="#current-potential-difference-graphs-i-v-characteristics">2.6.7 Current-potential difference graphs / I-V characteristics</a>
+  <ul class="collapse">
+  <li><a href="#resistor-ohmic-resistor" id="toc-resistor-ohmic-resistor" class="nav-link" data-scroll-target="#resistor-ohmic-resistor">Resistor / ohmic resistor</a></li>
+  <li><a href="#filament-lamp-filament-lamp" id="toc-filament-lamp-filament-lamp" class="nav-link" data-scroll-target="#filament-lamp-filament-lamp">Filament lamp / filament lamp</a></li>
+  <li><a href="#semiconductor-diode-semiconductor-diode" id="toc-semiconductor-diode-semiconductor-diode" class="nav-link" data-scroll-target="#semiconductor-diode-semiconductor-diode">Semiconductor diode / semiconductor diode</a></li>
+  </ul></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#check-1-检查-1-current" id="toc-check-1-检查-1-current" class="nav-link" data-scroll-target="#check-1-检查-1-current">Check 1 / 检查 1 · Current</a></li>
+  <li><a href="#check-2-检查-2-potential-difference" id="toc-check-2-检查-2-potential-difference" class="nav-link" data-scroll-target="#check-2-检查-2-potential-difference">Check 2 / 检查 2 · Potential difference</a></li>
+  <li><a href="#check-3-检查-3-resistance" id="toc-check-3-检查-3-resistance" class="nav-link" data-scroll-target="#check-3-检查-3-resistance">Check 3 / 检查 3 · Resistance</a></li>
+  <li><a href="#check-4-检查-4-junction-rule" id="toc-check-4-检查-4-junction-rule" class="nav-link" data-scroll-target="#check-4-检查-4-junction-rule">Check 4 / 检查 4 · Junction rule</a></li>
+  <li><a href="#check-5-检查-5-power" id="toc-check-5-检查-5-power" class="nav-link" data-scroll-target="#check-5-检查-5-power">Check 5 / 检查 5 · Power</a></li>
+  <li><a href="#check-6-检查-6-i-v-graph" id="toc-check-6-检查-6-i-v-graph" class="nav-link" data-scroll-target="#check-6-检查-6-i-v-graph">Check 6 / 检查 6 · I-V graph</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试清单" id="toc-exam-checklist-考试清单" class="nav-link" data-scroll-target="#exam-checklist-考试清单">Exam checklist / 考试清单</a></li>
+  <li><a href="#source-note-资料说明" id="toc-source-note-资料说明" class="nav-link" data-scroll-target="#source-note-资料说明">Source note / 资料说明</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">2.6 Current, Potential Difference, Resistance &amp; Power</h1>
+<p class="subtitle lead">Charge flow, circuit rules, resistance, electrical power and I-V characteristics / charge flow、circuit rules、resistance、electrical power 与 I-V characteristics</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>define electric current and use <span class="math inline">\(I=\Delta Q/\Delta t\)</span>;</li>
+<li>explain conventional current and electron flow;</li>
+<li>define potential difference as work done per unit charge;</li>
+<li>use <span class="math inline">\(R=V/I\)</span> and identify when Ohm’s law applies;</li>
+<li>apply charge and energy conservation rules to circuits;</li>
+<li>calculate equivalent resistance in series and parallel;</li>
+<li>use electrical power equations and interpret I-V characteristics。</li>
+</ul>
+<section id="the-big-picture-核心思路" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-big-picture-核心思路">The big picture / 核心思路</h3>
+<p>Circuit questions 可以按 energy 和 charge 两条主线处理：</p>
+<p><span class="math display">\[
+\text{charge flow}
+\rightarrow
+\text{current}
+\rightarrow
+\text{potential difference}
+\rightarrow
+\text{resistance}
+\rightarrow
+\text{power and energy transfer}
+\]</span></p>
+<p>节点处 charge conserved；闭合 loop 中 energy conserved。先识别 circuit structure，再选择合适的 equation。</p>
+<p><span class="tag">Current</span> <span class="tag">Potential difference</span> <span class="tag">Resistance</span> <span class="tag">Power</span> <span class="tag">I-V characteristics</span></p>
+</section>
+</section>
+<section id="electric-current-and-charge-flow-electric-current-与-charge-flow" class="level2">
+<h2 class="anchored" data-anchor-id="electric-current-and-charge-flow-electric-current-与-charge-flow">2.6.1 Electric current and charge flow / electric current 与 charge flow</h2>
+<section id="definition-定义" class="level3">
+<h3 class="anchored" data-anchor-id="definition-定义">Definition / 定义</h3>
+<p>Electric current 是 charge flow rate：</p>
+<p><span class="math display">\[
+\boxed{I=\frac{\Delta Q}{\Delta t}}
+\]</span></p>
+<p>其中 <span class="math inline">\(I\)</span> 的 unit 是 ampere（A），<span class="math inline">\(Q\)</span> 是 charge（C），<span class="math inline">\(t\)</span> 是 time（s）。</p>
+<p><span class="math display">\[
+1\ \mathrm{A}=1\ \mathrm{C\,s^{-1}}.
+\]</span></p>
+<p>若 current 恒定，<span class="math inline">\(Q=It\)</span>；若 current 随时间变化，<span class="math inline">\(Q\)</span> 是 <span class="math inline">\(I-t\)</span> graph 下的 area。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/current-potential-resistance-power/current-charge.png" class="img-fluid" alt="Original independently extracted diagram showing the relationship between charge, current and time"></p>
+</div>
+</section>
+<section id="conventional-current-and-electron-flow-conventional-current-与-electron-flow" class="level3">
+<h3 class="anchored" data-anchor-id="conventional-current-and-electron-flow-conventional-current-与-electron-flow">Conventional current and electron flow / conventional current 与 electron flow</h3>
+<p>在 metal conductor 中，mobile charge carriers 是 electrons：</p>
+<ul>
+<li><strong>electron flow</strong> 从 negative terminal 向 positive terminal；</li>
+<li><strong>conventional current</strong> 定义为 positive charge flow direction，因此从 positive terminal 向 negative terminal。</li>
+</ul>
+<p>Circuit diagrams 和 circuit equations 默认使用 conventional current。Electron flow 的方向与 conventional current 相反，但 current 的 magnitude 使用同一个 <span class="math inline">\(I\)</span>。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/current-potential-resistance-power/current-flow.png" class="img-fluid" alt="Original independently extracted diagram showing charge flow through a conductor"></p>
+<p>不要把 conventional current direction 与 electron drift direction 混淆。</p>
+</div>
+</section>
+<section id="worked-example-例题-charge-passing-a-point" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-charge-passing-a-point">Worked example / 例题 · Charge passing a point</h3>
+<p>一个 component 中的 current 是 <span class="math inline">\(0.25\ \mathrm{A}\)</span>，持续 <span class="math inline">\(3.0\ \mathrm{min}\)</span>。通过 component 的 charge 为：</p>
+<p><span class="math display">\[
+Q=It=(0.25)(3.0\times60)=45\ \mathrm{C}.
+\]</span></p>
+</section>
+</section>
+<section id="potential-difference-potential-difference" class="level2">
+<h2 class="anchored" data-anchor-id="potential-difference-potential-difference">2.6.2 Potential difference / potential difference</h2>
+<section id="definition-定义-1" class="level3">
+<h3 class="anchored" data-anchor-id="definition-定义-1">Definition / 定义</h3>
+<p>Potential difference（p.d.）是每 unit charge 在 component 中 transfer 的 energy：</p>
+<p><span class="math display">\[
+\boxed{V=\frac{W}{Q}}
+\]</span></p>
+<p>其中 <span class="math inline">\(V\)</span> 的 unit 是 volt（V），<span class="math inline">\(W\)</span> 是 work done/energy transferred（J），<span class="math inline">\(Q\)</span> 是 charge（C）。</p>
+<p><span class="math display">\[
+1\ \mathrm{V}=1\ \mathrm{J\,C^{-1}}.
+\]</span></p>
+<p>如果 charge <span class="math inline">\(Q\)</span> 通过 potential difference <span class="math inline">\(V\)</span>：</p>
+<p><span class="math display">\[
+\boxed{W=QV}.
+\]</span></p>
+<p>Potential difference 是 energy transfer per coulomb，不是 current；current 是 charge flow per second。</p>
+</section>
+<section id="measuring-p.d.-测量-p.d." class="level3">
+<h3 class="anchored" data-anchor-id="measuring-p.d.-测量-p.d.">Measuring p.d. / 测量 p.d.</h3>
+<p>Voltmeter 必须与被测 component <strong>in parallel</strong> 连接，测量 component 两端的 energy transfer per coulomb。Ideal voltmeter 的 resistance 很大，因此通过 voltmeter 的 current 很小。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/current-potential-resistance-power/voltage-measurement.png" class="img-fluid" alt="Original independently extracted circuit showing voltmeters connected in parallel across components"></p>
+<p>Voltmeter 跨接 component；若把它 series 连接，circuit 的 current 会受到不合理影响。</p>
+</div>
+</section>
+<section id="worked-example-例题-energy-transfer" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-energy-transfer">Worked example / 例题 · Energy transfer</h3>
+<p>一个 <span class="math inline">\(6.0\ \mathrm{V}\)</span> motor 在其中传递 <span class="math inline">\(20\ \mathrm{C}\)</span> charge。Energy transferred 为：</p>
+<p><span class="math display">\[
+W=QV=(20)(6.0)=120\ \mathrm{J}.
+\]</span></p>
+</section>
+</section>
+<section id="resistance-and-ohms-law-resistance-与-ohms-law" class="level2">
+<h2 class="anchored" data-anchor-id="resistance-and-ohms-law-resistance-与-ohms-law">2.6.3 Resistance and Ohm’s law / resistance 与 Ohm’s law</h2>
+<section id="resistance-resistance-定义" class="level3">
+<h3 class="anchored" data-anchor-id="resistance-resistance-定义">Resistance / resistance 定义</h3>
+<p>Resistance 是 potential difference 与 current 的 ratio：</p>
+<p><span class="math display">\[
+\boxed{R=\frac{V}{I}}.
+\]</span></p>
+<p>Unit 是 ohm（<span class="math inline">\(\Omega\)</span>）：</p>
+<p><span class="math display">\[
+1\ \Omega=1\ \mathrm{V\,A^{-1}}.
+\]</span></p>
+<p>Resistance 越大，在同一个 p.d. 下 current 越小。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/current-potential-resistance-power/resistance-measurement.png" class="img-fluid" alt="Original independently extracted circuit showing an ammeter in series and a voltmeter across a component"></p>
+<p>测量 resistance 时，ammeter series、voltmeter parallel，并使用 <span class="math inline">\(R=V/I\)</span>。</p>
+</div>
+</section>
+<section id="ohms-law-ohms-law" class="level3">
+<h3 class="anchored" data-anchor-id="ohms-law-ohms-law">Ohm’s law / Ohm’s law</h3>
+<p>在 temperature 和其他 physical conditions 保持 constant 时，若 current 与 p.d. 成正比，则 component obeys <strong>Ohm’s law</strong>：</p>
+<p><span class="math display">\[
+V\propto I
+\qquad\text{and}\qquad
+R=\text{constant}.
+\]</span></p>
+<p>对 ohmic conductor，<span class="math inline">\(I-V\)</span> graph 是 straight line through the origin。若 component 发热，temperature 改变，resistance 可能不再 constant。</p>
+</section>
+<section id="measuring-resistance-实验测量" class="level3">
+<h3 class="anchored" data-anchor-id="measuring-resistance-实验测量">Measuring resistance / 实验测量</h3>
+<p>可调 power supply、ammeter、voltmeter、component 和 variable resistor 组成 circuit：</p>
+<ol type="1">
+<li>从 low p.d. 开始，记录多个 <span class="math inline">\(V\)</span> 与 <span class="math inline">\(I\)</span> readings；</li>
+<li>逐渐增加 p.d.，避免 component 过热；</li>
+<li>对每个 p.d. 记录 current，必要时正负方向都测量；</li>
+<li>画 <span class="math inline">\(I\)</span> against <span class="math inline">\(V\)</span> 或 <span class="math inline">\(V\)</span> against <span class="math inline">\(I\)</span> graph，并由 gradient 判断 resistance；</li>
+<li>若 <span class="math inline">\(I\)</span> against <span class="math inline">\(V\)</span>，gradient 是 <span class="math inline">\(1/R\)</span>；若 <span class="math inline">\(V\)</span> against <span class="math inline">\(I\)</span>，gradient 是 <span class="math inline">\(R\)</span>。</li>
+</ol>
+</section>
+</section>
+<section id="conservation-of-charge-and-energy-in-circuits-circuits-中的-conservation" class="level2">
+<h2 class="anchored" data-anchor-id="conservation-of-charge-and-energy-in-circuits-circuits-中的-conservation">2.6.4 Conservation of charge and energy in circuits / circuits 中的 conservation</h2>
+<section id="charge-conservation-at-a-junction-junction-rule" class="level3">
+<h3 class="anchored" data-anchor-id="charge-conservation-at-a-junction-junction-rule">Charge conservation at a junction / junction rule</h3>
+<p>Charge 不能在 junction 中凭空产生或消失，因此：</p>
+<p><span class="math display">\[
+\boxed{\sum I_{\text{in}}=\sum I_{\text{out}}}.
+\]</span></p>
+<p>这就是 <strong>Kirchhoff’s first law</strong>。在 series circuit 中 current everywhere same；在 parallel circuit 中 total current 等于 branches currents 的 sum。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/current-potential-resistance-power/charge-conservation.png" class="img-fluid" alt="Original independently extracted circuit diagram illustrating charge conservation at a junction"></p>
+</div>
+</section>
+<section id="energy-conservation-in-a-loop-loop-rule" class="level3">
+<h3 class="anchored" data-anchor-id="energy-conservation-in-a-loop-loop-rule">Energy conservation in a loop / loop rule</h3>
+<p>在一个 complete loop 中，supply 提供的 energy per coulomb 等于 components 消耗的 energy per coulomb：</p>
+<p><span class="math display">\[
+\boxed{\sum \text{p.d. rises}=\sum \text{p.d. drops}}.
+\]</span></p>
+<p>这就是 <strong>Kirchhoff’s second law</strong>。对 series components：</p>
+<p><span class="math display">\[
+V_{\text{supply}}=V_1+V_2+\cdots.
+\]</span></p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/current-potential-resistance-power/energy-conservation.png" class="img-fluid" alt="Original independently extracted circuit diagram illustrating energy conservation and voltage drops in a loop"></p>
+</div>
+<p>在 parallel branches 中，每一 branch 两端连接相同 pair of nodes，因此：</p>
+<p><span class="math display">\[
+V_{\text{branch 1}}=V_{\text{branch 2}}=V_{\text{supply}}.
+\]</span></p>
+</section>
+</section>
+<section id="series-and-parallel-resistance-series-与-parallel-resistance" class="level2">
+<h2 class="anchored" data-anchor-id="series-and-parallel-resistance-series-与-parallel-resistance">2.6.5 Series and parallel resistance / series 与 parallel resistance</h2>
+<section id="series-combination-series-combination" class="level3">
+<h3 class="anchored" data-anchor-id="series-combination-series-combination">Series combination / series combination</h3>
+<p>Series circuit 中同一 current 通过每个 resistor，equivalent resistance 为：</p>
+<p><span class="math display">\[
+\boxed{R_{\text{total}}=R_1+R_2+\cdots}.
+\]</span></p>
+<p>加上 resistor 会增加 total resistance；在 fixed supply p.d. 下，total current 减小。</p>
+</section>
+<section id="parallel-combination-parallel-combination" class="level3">
+<h3 class="anchored" data-anchor-id="parallel-combination-parallel-combination">Parallel combination / parallel combination</h3>
+<p>Parallel circuit 中每个 branch 的 p.d. 相同，current 分流：</p>
+<p><span class="math display">\[
+\boxed{\frac{1}{R_{\text{total}}}=\frac{1}{R_1}+\frac{1}{R_2}+\cdots}.
+\]</span></p>
+<p>对于两个 resistors：</p>
+<p><span class="math display">\[
+\boxed{R_{\text{total}}=\frac{R_1R_2}{R_1+R_2}}.
+\]</span></p>
+<p>Parallel equivalent resistance 小于最小的 individual resistance。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/current-potential-resistance-power/series-circuit.png" class="img-fluid" alt="Original independently extracted circuit showing voltage measurements in two series loops"></p>
+</div>
+<div class="knowledge-figure">
+<p><img src="assets/notes/current-potential-resistance-power/parallel-circuit.png" class="img-fluid" alt="Original independently extracted diagram showing a parallel resistor arrangement"></p>
+</div>
+</section>
+<section id="worked-example-例题-equivalent-resistance" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-equivalent-resistance">Worked example / 例题 · Equivalent resistance</h3>
+<p>两个 resistors <span class="math inline">\(6.0\ \Omega\)</span> 与 <span class="math inline">\(3.0\ \Omega\)</span> parallel：</p>
+<p><span class="math display">\[
+R=\frac{(6.0)(3.0)}{6.0+3.0}=2.0\ \Omega.
+\]</span></p>
+<p>若 supply p.d. 是 <span class="math inline">\(12\ \mathrm{V}\)</span>：</p>
+<p><span class="math display">\[
+I_{\text{total}}=\frac{V}{R}=\frac{12}{2.0}=6.0\ \mathrm{A}.
+\]</span></p>
+</section>
+</section>
+<section id="electrical-power-and-energy-electrical-power-与-energy" class="level2">
+<h2 class="anchored" data-anchor-id="electrical-power-and-energy-electrical-power-与-energy">2.6.6 Electrical power and energy / electrical power 与 energy</h2>
+<section id="power-equations-power-equations" class="level3">
+<h3 class="anchored" data-anchor-id="power-equations-power-equations">Power equations / power equations</h3>
+<p>Electrical power 是 energy transfer rate：</p>
+<p><span class="math display">\[
+P=\frac{W}{t}.
+\]</span></p>
+<p>因为 <span class="math inline">\(W=QV\)</span> 且 <span class="math inline">\(I=Q/t\)</span>：</p>
+<p><span class="math display">\[
+\boxed{P=VI}.
+\]</span></p>
+<p>结合 <span class="math inline">\(V=IR\)</span> 可得：</p>
+<p><span class="math display">\[
+\boxed{P=I^2R}
+\qquad\text{and}\qquad
+\boxed{P=\frac{V^2}{R}}.
+\]</span></p>
+<p>Electrical energy transferred over time <span class="math inline">\(t\)</span>：</p>
+<p><span class="math display">\[
+\boxed{W=Pt=VIt}.
+\]</span></p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/current-potential-resistance-power/power-equations.png" class="img-fluid" alt="Original independently extracted equations for electrical power in terms of current, resistance and potential difference"></p>
+</div>
+</section>
+<section id="worked-example-例题-power-and-energy" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-power-and-energy">Worked example / 例题 · Power and energy</h3>
+<p>一个 <span class="math inline">\(12\ \mathrm{V}\)</span> heater 的 current 是 <span class="math inline">\(4.0\ \mathrm{A}\)</span>。求 power 和运行 <span class="math inline">\(5.0\ \mathrm{min}\)</span> 的 energy transfer：</p>
+<p><span class="math display">\[
+P=VI=(12)(4.0)=48\ \mathrm{W}.
+\]</span></p>
+<p><span class="math display">\[
+W=Pt=(48)(5.0\times60)=1.44\times10^4\ \mathrm{J}.
+\]</span></p>
+</section>
+</section>
+<section id="current-potential-difference-graphs-i-v-characteristics" class="level2">
+<h2 class="anchored" data-anchor-id="current-potential-difference-graphs-i-v-characteristics">2.6.7 Current-potential difference graphs / I-V characteristics</h2>
+<section id="resistor-ohmic-resistor" class="level3">
+<h3 class="anchored" data-anchor-id="resistor-ohmic-resistor">Resistor / ohmic resistor</h3>
+<p>Ideal fixed resistor 在 constant temperature 下的 <span class="math inline">\(I-V\)</span> graph 是 straight line through origin，positive 和 negative p.d. 下 behaviour 对称。Graph 的 gradient 为 <span class="math inline">\(1/R\)</span>，所以 resistance 越小，<span class="math inline">\(I\)</span> against <span class="math inline">\(V\)</span> graph 越 steep。</p>
+</section>
+<section id="filament-lamp-filament-lamp" class="level3">
+<h3 class="anchored" data-anchor-id="filament-lamp-filament-lamp">Filament lamp / filament lamp</h3>
+<p>Filament lamp 的 current 增加时 filament temperature 升高，metal ions 的 vibration 增强，resistance 增加。因此 <span class="math inline">\(I-V\)</span> graph 是 curved，gradient 逐渐减小；它是 non-ohmic device。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/current-potential-resistance-power/iv-filament.png" class="img-fluid" alt="Original independently extracted I-V graph for a filament lamp"></p>
+</div>
+</section>
+<section id="semiconductor-diode-semiconductor-diode" class="level3">
+<h3 class="anchored" data-anchor-id="semiconductor-diode-semiconductor-diode">Semiconductor diode / semiconductor diode</h3>
+<p>Diode 允许 current 主要沿一个 direction 流动：</p>
+<ul>
+<li>forward bias 下，超过 turn-on region 后 current rapidly increases；</li>
+<li>reverse bias 下 current 很小，直到可能发生 breakdown；</li>
+<li>正向和反向 I-V characteristics 不对称。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/current-potential-resistance-power/iv-resistor-diode.png" class="img-fluid" alt="Original independently extracted comparison of I-V characteristics for a resistor and semiconductor diode"></p>
+<p>判断 graph 时看 gradient 是否 constant，以及 positive/negative p.d. 两侧是否对称。</p>
+</div>
+</section>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="check-1-检查-1-current" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-1-检查-1-current">Check 1 / 检查 1 · Current</h3>
+<p>What charge passes a point in <span class="math inline">\(20\ \mathrm{s}\)</span> when current is <span class="math inline">\(0.30\ \mathrm{A}\)</span>?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[Q=It=(0.30)(20)=6.0\ \mathrm{C}.\]</span>
+</details>
+</section>
+<section id="check-2-检查-2-potential-difference" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-2-检查-2-potential-difference">Check 2 / 检查 2 · Potential difference</h3>
+<p>What does a potential difference of <span class="math inline">\(1\ \mathrm{V}\)</span> mean?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Each coulomb transfers <span class="math inline">\(1\ \mathrm{J}\)</span> of energy。
+</details>
+</section>
+<section id="check-3-检查-3-resistance" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-3-检查-3-resistance">Check 3 / 检查 3 · Resistance</h3>
+<p>What is the resistance of a component with <span class="math inline">\(V=6.0\ \mathrm{V}\)</span> and <span class="math inline">\(I=0.50\ \mathrm{A}\)</span>?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[R=V/I=6.0/0.50=12\ \Omega.\]</span>
+</details>
+</section>
+<section id="check-4-检查-4-junction-rule" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-4-检查-4-junction-rule">Check 4 / 检查 4 · Junction rule</h3>
+<p>At a junction, <span class="math inline">\(2.0\ \mathrm{A}\)</span> and <span class="math inline">\(0.50\ \mathrm{A}\)</span> enter. What total current leaves?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[I_{\text{out}}=2.0+0.50=2.50\ \mathrm{A}.\]</span>
+</details>
+</section>
+<section id="check-5-检查-5-power" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-5-检查-5-power">Check 5 / 检查 5 · Power</h3>
+<p>Which equation gives the power of a <span class="math inline">\(10\ \Omega\)</span> resistor carrying <span class="math inline">\(2.0\ \mathrm{A}\)</span>?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[P=I^2R=(2.0)^2(10)=40\ \mathrm{W}.\]</span>
+</details>
+</section>
+<section id="check-6-检查-6-i-v-graph" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-6-检查-6-i-v-graph">Check 6 / 检查 6 · I-V graph</h3>
+<p>Why does a filament lamp’s I-V graph become less steep as current increases?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+The filament temperature rises，its resistance increases，so <span class="math inline">\(\Delta I/\Delta V\)</span> decreases。
+</details>
+</section>
+</section>
+<section id="exam-checklist-考试清单" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试清单">Exam checklist / 考试清单</h2>
+<ul>
+<li>Current 是 charge flow rate：<span class="math inline">\(I=Q/t\)</span>；potential difference 是 energy per charge：<span class="math inline">\(V=W/Q\)</span>。</li>
+<li>Ammeter series，voltmeter parallel；这是 circuit diagram 的高频考点。</li>
+<li>Junction 处用 charge conservation；closed loop 用 energy conservation。</li>
+<li>Series 中 current same、p.d. divides、resistance adds；parallel 中 p.d. same、current divides、reciprocal resistances add。</li>
+<li>Power 可以用 <span class="math inline">\(P=VI=I^2R=V^2/R\)</span>，先判断题目给的是哪些 quantities。</li>
+<li><span class="math inline">\(I-V\)</span> graph 的 gradient 是 conductance <span class="math inline">\(1/R\)</span>；<span class="math inline">\(V-I\)</span> graph 的 gradient 才是 resistance <span class="math inline">\(R\)</span>。</li>
+<li>Fixed resistor、filament lamp、diode 的 graph shape 不同，必须结合 physical reason 解释。</li>
+</ul>
+</section>
+<section id="source-note-资料说明" class="level2">
+<h2 class="anchored" data-anchor-id="source-note-资料说明">Source note / 资料说明</h2>
+<p>本页依据 <code>2. Waves - Electricity.pdf</code> 中 <strong>Current, Potential Difference, Resistance &amp; Power</strong>（2.32–2.39，PDF pp.103–130）整理。页面中的 diagrams 均从原始 PDF 独立提取并保存为可单独引用的 PNG；正文以中文解释，专业词汇保留 English。</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./photoelectric-atomic-spectra.html" class="pagination-link" aria-label="2.5 The Photoelectric Effect &amp; Atomic Spectra">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./resistance-resistivity-potential-dividers.html" class="pagination-link" aria-label="2.7 Resistance, Resistivity &amp; Potential Dividers">
+        <span class="nav-page-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

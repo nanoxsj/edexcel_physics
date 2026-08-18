@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2.5 The Photoelectric Effect &amp; Atomic Spectra – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./current-potential-resistance-power.html" rel="next">
+<link href="./waves-electrons-photons.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./photoelectric-atomic-spectra.html">2.5 The Photoelectric Effect &amp; Atomic Spectra</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">学习首页</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./force-and-momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Force &amp; Momentum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./moments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Moments</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-energy-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Work, Energy &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./density-upthrust-viscous-drag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.5 Density, Upthrust &amp; Viscous Drag</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./stretching-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.6 Stretching Materials</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./transverse-longitudinal-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Transverse &amp; Longitudinal Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./interference-stationary-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Interference &amp; Stationary Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refraction-reflection-polarisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Refraction, Reflection &amp; Polarisation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./waves-electrons-photons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.4 Waves, Electrons &amp; Photons</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./photoelectric-atomic-spectra.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./current-potential-resistance-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.6 Current, Potential Difference, Resistance &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resistance-resistivity-potential-dividers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./emf-modelling-resistance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.8 E.M.F &amp; Modelling Resistance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cosmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.10 Cosmology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Practical Skills: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Practical Skills: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Practical Skills: Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-big-picture-核心思路" id="toc-the-big-picture-核心思路" class="nav-link" data-scroll-target="#the-big-picture-核心思路">The big picture / 核心思路</a></li>
+  </ul></li>
+  <li><a href="#the-photoelectric-effect-photoelectric-effect" id="toc-the-photoelectric-effect-photoelectric-effect" class="nav-link" data-scroll-target="#the-photoelectric-effect-photoelectric-effect">2.5.1 The photoelectric effect / photoelectric effect</a>
+  <ul class="collapse">
+  <li><a href="#definition-定义" id="toc-definition-定义" class="nav-link" data-scroll-target="#definition-定义">Definition / 定义</a></li>
+  <li><a href="#observations-实验观察" id="toc-observations-实验观察" class="nav-link" data-scroll-target="#observations-实验观察">Observations / 实验观察</a></li>
+  <li><a href="#work-function-work-function" id="toc-work-function-work-function" class="nav-link" data-scroll-target="#work-function-work-function">Work function / work function</a></li>
+  </ul></li>
+  <li><a href="#einsteins-photoelectric-equation-einstein-photoelectric-equation" id="toc-einsteins-photoelectric-equation-einstein-photoelectric-equation" class="nav-link" data-scroll-target="#einsteins-photoelectric-equation-einstein-photoelectric-equation">2.5.2 Einstein’s photoelectric equation / Einstein photoelectric equation</a>
+  <ul class="collapse">
+  <li><a href="#energy-balance-energy-balance" id="toc-energy-balance-energy-balance" class="nav-link" data-scroll-target="#energy-balance-energy-balance">Energy balance / energy balance</a></li>
+  <li><a href="#stopping-potential-stopping-potential" id="toc-stopping-potential-stopping-potential" class="nav-link" data-scroll-target="#stopping-potential-stopping-potential">Stopping potential / stopping potential</a></li>
+  <li><a href="#effect-of-intensity-and-frequency-intensity-与-frequency-的影响" id="toc-effect-of-intensity-and-frequency-intensity-与-frequency-的影响" class="nav-link" data-scroll-target="#effect-of-intensity-and-frequency-intensity-与-frequency-的影响">Effect of intensity and frequency / intensity 与 frequency 的影响</a></li>
+  <li><a href="#worked-example-例题-maximum-kinetic-energy" id="toc-worked-example-例题-maximum-kinetic-energy" class="nav-link" data-scroll-target="#worked-example-例题-maximum-kinetic-energy">Worked example / 例题 · Maximum kinetic energy</a></li>
+  </ul></li>
+  <li><a href="#experimental-graph-and-plancks-constant-graph-与-plancks-constant" id="toc-experimental-graph-and-plancks-constant-graph-与-plancks-constant" class="nav-link" data-scroll-target="#experimental-graph-and-plancks-constant-graph-与-plancks-constant">2.5.3 Experimental graph and Planck’s constant / graph 与 Planck’s constant</a></li>
+  <li><a href="#electronvolt-and-electron-energy-electronvolt-与-electron-energy" id="toc-electronvolt-and-electron-energy-electronvolt-与-electron-energy" class="nav-link" data-scroll-target="#electronvolt-and-electron-energy-electronvolt-与-electron-energy">2.5.4 Electronvolt and electron energy / electronvolt 与 electron energy</a>
+  <ul class="collapse">
+  <li><a href="#definition-定义-1" id="toc-definition-定义-1" class="nav-link" data-scroll-target="#definition-定义-1">Definition / 定义</a></li>
+  <li><a href="#worked-example-例题-converting-energy-units" id="toc-worked-example-例题-converting-energy-units" class="nav-link" data-scroll-target="#worked-example-例题-converting-energy-units">Worked example / 例题 · Converting energy units</a></li>
+  </ul></li>
+  <li><a href="#particle-nature-of-electromagnetic-radiation-em-radiation-的-particle-nature" id="toc-particle-nature-of-electromagnetic-radiation-em-radiation-的-particle-nature" class="nav-link" data-scroll-target="#particle-nature-of-electromagnetic-radiation-em-radiation-的-particle-nature">2.5.5 Particle nature of electromagnetic radiation / EM radiation 的 particle nature</a></li>
+  <li><a href="#atomic-line-spectra-atomic-line-spectra" id="toc-atomic-line-spectra-atomic-line-spectra" class="nav-link" data-scroll-target="#atomic-line-spectra-atomic-line-spectra">2.5.6 Atomic line spectra / atomic line spectra</a>
+  <ul class="collapse">
+  <li><a href="#discrete-energy-levels-discrete-energy-levels" id="toc-discrete-energy-levels-discrete-energy-levels" class="nav-link" data-scroll-target="#discrete-energy-levels-discrete-energy-levels">Discrete energy levels / discrete energy levels</a></li>
+  <li><a href="#emission-and-absorption-spectra-emission-与-absorption-spectra" id="toc-emission-and-absorption-spectra-emission-与-absorption-spectra" class="nav-link" data-scroll-target="#emission-and-absorption-spectra-emission-与-absorption-spectra">Emission and absorption spectra / emission 与 absorption spectra</a></li>
+  <li><a href="#identifying-elements-identifying-elements" id="toc-identifying-elements-identifying-elements" class="nav-link" data-scroll-target="#identifying-elements-identifying-elements">Identifying elements / identifying elements</a></li>
+  </ul></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#check-1-检查-1-threshold-frequency" id="toc-check-1-检查-1-threshold-frequency" class="nav-link" data-scroll-target="#check-1-检查-1-threshold-frequency">Check 1 / 检查 1 · Threshold frequency</a></li>
+  <li><a href="#check-2-检查-2-intensity" id="toc-check-2-检查-2-intensity" class="nav-link" data-scroll-target="#check-2-检查-2-intensity">Check 2 / 检查 2 · Intensity</a></li>
+  <li><a href="#check-3-检查-3-photoelectric-equation" id="toc-check-3-检查-3-photoelectric-equation" class="nav-link" data-scroll-target="#check-3-检查-3-photoelectric-equation">Check 3 / 检查 3 · Photoelectric equation</a></li>
+  <li><a href="#check-4-检查-4-electronvolt" id="toc-check-4-检查-4-electronvolt" class="nav-link" data-scroll-target="#check-4-检查-4-electronvolt">Check 4 / 检查 4 · Electronvolt</a></li>
+  <li><a href="#check-5-检查-5-atomic-transitions" id="toc-check-5-检查-5-atomic-transitions" class="nav-link" data-scroll-target="#check-5-检查-5-atomic-transitions">Check 5 / 检查 5 · Atomic transitions</a></li>
+  <li><a href="#check-6-检查-6-spectra" id="toc-check-6-检查-6-spectra" class="nav-link" data-scroll-target="#check-6-检查-6-spectra">Check 6 / 检查 6 · Spectra</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试清单" id="toc-exam-checklist-考试清单" class="nav-link" data-scroll-target="#exam-checklist-考试清单">Exam checklist / 考试清单</a></li>
+  <li><a href="#source-note-资料说明" id="toc-source-note-资料说明" class="nav-link" data-scroll-target="#source-note-资料说明">Source note / 资料说明</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">2.5 The Photoelectric Effect &amp; Atomic Spectra</h1>
+<p class="subtitle lead">Photons, work function, photoelectric equation, electronvolt and atomic line spectra / photons、work function、photoelectric equation、electronvolt 与 atomic line spectra</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>describe the <strong>photoelectric effect</strong> and identify the role of photons;</li>
+<li>explain threshold frequency、work function 和 maximum kinetic energy;</li>
+<li>use Einstein’s <strong>photoelectric equation</strong>;</li>
+<li>interpret stopping-potential graphs and determine Planck’s constant;</li>
+<li>use the electronvolt and relate electron energy to accelerating potential;</li>
+<li>explain emission and absorption line spectra using discrete atomic energy levels。</li>
+</ul>
+<section id="the-big-picture-核心思路" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-big-picture-核心思路">The big picture / 核心思路</h3>
+<p>Photoelectric effect 说明 electromagnetic radiation 的 energy 是以 photons 的 discrete packets 传递的；atomic line spectra 则说明 atoms 的 electron energy levels 是 discrete 的：</p>
+<p><span class="math display">\[
+\text{photon energy}
+\rightarrow
+\text{electron transition or ejection}
+\rightarrow
+\text{measurable spectrum / kinetic energy}
+\]</span></p>
+<p><span class="tag">Photon</span> <span class="tag">Work function</span> <span class="tag">Threshold frequency</span> <span class="tag">Electronvolt</span> <span class="tag">Atomic line spectra</span></p>
+</section>
+</section>
+<section id="the-photoelectric-effect-photoelectric-effect" class="level2">
+<h2 class="anchored" data-anchor-id="the-photoelectric-effect-photoelectric-effect">2.5.1 The photoelectric effect / photoelectric effect</h2>
+<section id="definition-定义" class="level3">
+<h3 class="anchored" data-anchor-id="definition-定义">Definition / 定义</h3>
+<p>当 electromagnetic radiation 照射在 metal surface 上，并且 radiation frequency 足够高时，metal 会发射 electrons，这种现象称为 <strong>photoelectric effect</strong>。发射出来的 electrons 称为 <strong>photoelectrons</strong>。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/photoelectric-atomic-spectra/photoelectric-effect.png" class="img-fluid" alt="Original independently extracted diagram showing photons ejecting electrons from a metal surface"></p>
+<p>一个 photon 把 energy 传给一个 electron；部分 energy 用来克服 metal 对 electron 的束缚，剩余 energy 成为 photoelectron 的 kinetic energy。</p>
+</div>
+</section>
+<section id="observations-实验观察" class="level3">
+<h3 class="anchored" data-anchor-id="observations-实验观察">Observations / 实验观察</h3>
+<p>Photoelectric effect 的关键 observations：</p>
+<ul>
+<li>对给定 metal，存在 <strong>threshold frequency <span class="math inline">\(f_0\)</span></strong>；当 <span class="math inline">\(f&lt;f_0\)</span> 时，不论 intensity 多高，都没有 electron emission；</li>
+<li>当 <span class="math inline">\(f\ge f_0\)</span> 时，emission 几乎 instantaneous，不需要积累时间；</li>
+<li>增加 light intensity（在 <span class="math inline">\(f\ge f_0\)</span> 时）会增加 photoelectrons emitted per second，因此 photoelectric current 增大；</li>
+<li>增加 frequency 会增加 maximum kinetic energy <span class="math inline">\(E_{k\max}\)</span>；</li>
+<li>不同 metals 有不同 threshold frequencies，因为它们的 electron binding 不同。</li>
+</ul>
+<p>这些 observations 不能由 classical continuous-wave model 完整解释，但可以由 photon model 解释。</p>
+</section>
+<section id="work-function-work-function" class="level3">
+<h3 class="anchored" data-anchor-id="work-function-work-function">Work function / work function</h3>
+<p>Metal surface 释放一个 electron 所需的 minimum energy 称为 <strong>work function <span class="math inline">\(\phi\)</span></strong>：</p>
+<p><span class="math display">\[
+\boxed{\phi=hf_0}.
+\]</span></p>
+<p>若 photon energy 小于 work function，electron 无法 escape；若 photon energy 大于 work function，多余 energy 变为 electron kinetic energy。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/photoelectric-atomic-spectra/photoelectric-electroscope.png" class="img-fluid" alt="Original independently extracted diagram showing a zinc plate and electroscope experiment for the photoelectric effect"></p>
+<p>实验中可用 charged electroscope 观察 photoelectrons 离开 zinc plate；要注意 metal、light frequency 和 charge polarity。</p>
+</div>
+</section>
+</section>
+<section id="einsteins-photoelectric-equation-einstein-photoelectric-equation" class="level2">
+<h2 class="anchored" data-anchor-id="einsteins-photoelectric-equation-einstein-photoelectric-equation">2.5.2 Einstein’s photoelectric equation / Einstein photoelectric equation</h2>
+<section id="energy-balance-energy-balance" class="level3">
+<h3 class="anchored" data-anchor-id="energy-balance-energy-balance">Energy balance / energy balance</h3>
+<p>一个 photon 的 energy 是 <span class="math inline">\(hf\)</span>。根据 conservation of energy：</p>
+<p><span class="math display">\[
+\boxed{hf=\phi+E_{k\max}}
+\]</span></p>
+<p>因此：</p>
+<p><span class="math display">\[
+\boxed{E_{k\max}=hf-\phi}
+\]</span></p>
+<p>又因为 <span class="math inline">\(\phi=hf_0\)</span>：</p>
+<p><span class="math display">\[
+\boxed{E_{k\max}=h(f-f_0)}.
+\]</span></p>
+<p>这些 equations 中：</p>
+<ul>
+<li><span class="math inline">\(h\)</span> 是 Planck’s constant，约为 <span class="math inline">\(6.63\times10^{-34}\ \mathrm{J\,s}\)</span>；</li>
+<li><span class="math inline">\(f\)</span> 是 incident radiation frequency；</li>
+<li><span class="math inline">\(f_0\)</span> 是 threshold frequency；</li>
+<li><span class="math inline">\(\phi\)</span> 是 work function，unit 可以是 J 或 eV；</li>
+<li><span class="math inline">\(E_{k\max}\)</span> 是 emitted photoelectron 的 maximum kinetic energy。</li>
+</ul>
+</section>
+<section id="stopping-potential-stopping-potential" class="level3">
+<h3 class="anchored" data-anchor-id="stopping-potential-stopping-potential">Stopping potential / stopping potential</h3>
+<p>在 photoelectric cell 中加一个 reverse potential difference，使 photoelectrons 被减速。刚好使 maximum-energy electrons 停止时的 potential difference 称为 <strong>stopping potential <span class="math inline">\(V_s\)</span></strong>：</p>
+<p><span class="math display">\[
+\boxed{E_{k\max}=eV_s}
+\]</span></p>
+<p>所以：</p>
+<p><span class="math display">\[
+\boxed{hf=\phi+eV_s}.
+\]</span></p>
+<p>这里 <span class="math inline">\(e=1.60\times10^{-19}\ \mathrm{C}\)</span>，并且 <span class="math inline">\(V_s\)</span> 的 numerical value 与 electron kinetic energy 的 eV value 相同。</p>
+</section>
+<section id="effect-of-intensity-and-frequency-intensity-与-frequency-的影响" class="level3">
+<h3 class="anchored" data-anchor-id="effect-of-intensity-and-frequency-intensity-与-frequency-的影响">Effect of intensity and frequency / intensity 与 frequency 的影响</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 36%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Change</th>
+<th style="text-align: right;">Photoelectric current</th>
+<th style="text-align: right;"><span class="math inline">\(E_{k\max}\)</span> / stopping potential</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Increase intensity, same <span class="math inline">\(f\ge f_0\)</span></td>
+<td style="text-align: right;">increases</td>
+<td style="text-align: right;">unchanged</td>
+</tr>
+<tr class="even">
+<td>Increase frequency, same intensity</td>
+<td style="text-align: right;">may change photon rate depending on source</td>
+<td style="text-align: right;">increases</td>
+</tr>
+<tr class="odd">
+<td>Increase frequency above threshold</td>
+<td style="text-align: right;">generally more energetic photons</td>
+<td style="text-align: right;">increases linearly with <span class="math inline">\(f\)</span></td>
+</tr>
+<tr class="even">
+<td>Use <span class="math inline">\(f&lt;f_0\)</span></td>
+<td style="text-align: right;">zero</td>
+<td style="text-align: right;">no photoelectrons</td>
+</tr>
+</tbody>
+</table>
+<p>重要区分：<strong>intensity 主要决定 photons per second；frequency 决定每个 photon 的 energy</strong>。</p>
+</section>
+<section id="worked-example-例题-maximum-kinetic-energy" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-maximum-kinetic-energy">Worked example / 例题 · Maximum kinetic energy</h3>
+<p>某 metal 的 work function 是 <span class="math inline">\(2.20\ \mathrm{eV}\)</span>，incident light frequency 为 <span class="math inline">\(8.00\times10^{14}\ \mathrm{Hz}\)</span>。求 maximum kinetic energy 和 stopping potential。</p>
+<p>先求 photon energy：</p>
+<p><span class="math display">\[
+hf=(6.63\times10^{-34})(8.00\times10^{14})
+=5.30\times10^{-19}\ \mathrm{J}.
+\]</span></p>
+<p>将 work function 转换为 J：</p>
+<p><span class="math display">\[
+\phi=2.20(1.60\times10^{-19})=3.52\times10^{-19}\ \mathrm{J}.
+\]</span></p>
+<p>所以：</p>
+<p><span class="math display">\[
+E_{k\max}=hf-\phi
+=1.78\times10^{-19}\ \mathrm{J}.
+\]</span></p>
+<p><span class="math display">\[
+V_s=\frac{E_{k\max}}{e}
+\approx1.11\ \mathrm{V}.
+\]</span></p>
+</section>
+</section>
+<section id="experimental-graph-and-plancks-constant-graph-与-plancks-constant" class="level2">
+<h2 class="anchored" data-anchor-id="experimental-graph-and-plancks-constant-graph-与-plancks-constant">2.5.3 Experimental graph and Planck’s constant / graph 与 Planck’s constant</h2>
+<p>由</p>
+<p><span class="math display">\[
+E_{k\max}=hf-\phi
+\]</span></p>
+<p>画 <span class="math inline">\(E_{k\max}\)</span> against <span class="math inline">\(f\)</span>，应得到 straight-line graph：</p>
+<ul>
+<li>gradient 是 <span class="math inline">\(h\)</span>；</li>
+<li>vertical intercept 是 <span class="math inline">\(-\phi\)</span>；</li>
+<li>horizontal intercept 是 threshold frequency <span class="math inline">\(f_0\)</span>。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/photoelectric-atomic-spectra/stopping-potential-graph.png" class="img-fluid" alt="Original independently extracted graph of maximum kinetic energy against frequency with gradient h and threshold frequency f0"></p>
+<p>若画 <span class="math inline">\(eV_s\)</span> against <span class="math inline">\(f\)</span>，gradient 同样是 <span class="math inline">\(h\)</span>；若画 <span class="math inline">\(V_s\)</span> against <span class="math inline">\(f\)</span>，gradient 是 <span class="math inline">\(h/e\)</span>。</p>
+</div>
+<p>实验分析注意事项：</p>
+<ul>
+<li>用 multiple frequencies，覆盖较宽的 frequency range；</li>
+<li>每个 frequency 重复测量 stopping potential 并取 mean；</li>
+<li>graph 的 best-fit line 应使用 gradient，而不是单个点的 ratio；</li>
+<li>distance from the origin 不一定是 zero，因为 vertical intercept 是 <span class="math inline">\(-\phi\)</span>；</li>
+<li>graph 的 x-intercept 可用于求 <span class="math inline">\(f_0\)</span>，再用 <span class="math inline">\(\phi=hf_0\)</span> 求 work function。</li>
+</ul>
+</section>
+<section id="electronvolt-and-electron-energy-electronvolt-与-electron-energy" class="level2">
+<h2 class="anchored" data-anchor-id="electronvolt-and-electron-energy-electronvolt-与-electron-energy">2.5.4 Electronvolt and electron energy / electronvolt 与 electron energy</h2>
+<section id="definition-定义-1" class="level3">
+<h3 class="anchored" data-anchor-id="definition-定义-1">Definition / 定义</h3>
+<p>一个 electron 通过 potential difference <span class="math inline">\(1\ \mathrm{V}\)</span> 时，电场对它做的 work 定义为 <strong>one electronvolt</strong>：</p>
+<p><span class="math display">\[
+\boxed{1\ \mathrm{eV}=1.60\times10^{-19}\ \mathrm{J}}.
+\]</span></p>
+<p>带电 particle 通过 potential difference <span class="math inline">\(V\)</span> 获得的 energy change magnitude 为：</p>
+<p><span class="math display">\[
+\boxed{\Delta E=QV}.
+\]</span></p>
+<p>对一个 electron：</p>
+<p><span class="math display">\[
+\boxed{E=eV\quad\text{(in eV, the numerical value is }V\text{)}}.
+\]</span></p>
+<p>如果 electron 从 rest 被 potential difference <span class="math inline">\(V\)</span> 加速，non-relativistic approximation 下：</p>
+<p><span class="math display">\[
+eV=\frac12m_ev^2
+\qquad\Rightarrow\qquad
+\boxed{v=\sqrt{\frac{2eV}{m_e}}}.
+\]</span></p>
+</section>
+<section id="worked-example-例题-converting-energy-units" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-converting-energy-units">Worked example / 例题 · Converting energy units</h3>
+<p>一个 photon energy 是 <span class="math inline">\(4.0\ \mathrm{eV}\)</span>。转换成 joules：</p>
+<p><span class="math display">\[
+E=4.0(1.60\times10^{-19})
+=6.4\times10^{-19}\ \mathrm{J}.
+\]</span></p>
+<p>若一个 electron 被 <span class="math inline">\(250\ \mathrm{V}\)</span> 加速，则它获得 <span class="math inline">\(250\ \mathrm{eV}\)</span> 的 kinetic energy，忽略 relativistic effects。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/photoelectric-atomic-spectra/photon-energy-equation.png" class="img-fluid" alt="Original independently extracted equation relating photon energy to frequency and wavelength"></p>
+</div>
+</section>
+</section>
+<section id="particle-nature-of-electromagnetic-radiation-em-radiation-的-particle-nature" class="level2">
+<h2 class="anchored" data-anchor-id="particle-nature-of-electromagnetic-radiation-em-radiation-的-particle-nature">2.5.5 Particle nature of electromagnetic radiation / EM radiation 的 particle nature</h2>
+<p>Photoelectric effect 提供了 photons 存在的 evidence：</p>
+<ul>
+<li>radiation energy 以 discrete packets 传递，而不是 continuously distributed；</li>
+<li>一个 photon 与一个 electron interaction，能量为 <span class="math inline">\(hf\)</span>；</li>
+<li>threshold frequency 表明单个 photon energy 必须达到 minimum value；</li>
+<li>photoelectron emission 是 instantaneous，符合 single-photon interaction；</li>
+<li>intensity 改变时主要改变 photon number per second，而不是 photon energy。</li>
+</ul>
+<p>这也是 wave-particle duality 的一部分：同一 electromagnetic radiation 在 diffraction、interference 中表现为 wave，在 photoelectric effect 中表现为 photon particles。</p>
+</section>
+<section id="atomic-line-spectra-atomic-line-spectra" class="level2">
+<h2 class="anchored" data-anchor-id="atomic-line-spectra-atomic-line-spectra">2.5.6 Atomic line spectra / atomic line spectra</h2>
+<section id="discrete-energy-levels-discrete-energy-levels" class="level3">
+<h3 class="anchored" data-anchor-id="discrete-energy-levels-discrete-energy-levels">Discrete energy levels / discrete energy levels</h3>
+<p>Atom 中的 electrons 只能占据 certain allowed <strong>energy levels</strong>，不能处于任意 energy。通常用 principal quantum number <span class="math inline">\(n=1,2,3,\ldots\)</span> 表示 levels。</p>
+<ul>
+<li>electron 吸收恰好等于两个 energy levels 差值的 photon 时，可被 promoted 到 higher level；</li>
+<li>electron 从 higher level 回到 lower level 时，释放一个 photon；</li>
+<li>photon energy 等于 energy difference：</li>
+</ul>
+<p><span class="math display">\[
+\boxed{hf=\Delta E=E_{\text{higher}}-E_{\text{lower}}}.
+\]</span></p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/photoelectric-atomic-spectra/atomic-energy-levels.png" class="img-fluid" alt="Original independently extracted diagram showing electron promotion and photon release during an atomic transition"></p>
+<p>每个 transition 对应一个确定的 <span class="math inline">\(\Delta E\)</span>，所以对应一个确定的 frequency 和 wavelength。</p>
+</div>
+</section>
+<section id="emission-and-absorption-spectra-emission-与-absorption-spectra" class="level3">
+<h3 class="anchored" data-anchor-id="emission-and-absorption-spectra-emission-与-absorption-spectra">Emission and absorption spectra / emission 与 absorption spectra</h3>
+<p>热的 low-pressure gas 会发出 <strong>emission line spectrum</strong>：黑色背景上出现若干 discrete bright lines。每条 line 对应一个 allowed transition。</p>
+<p>当 continuous spectrum 通过较冷的 gas 时，gas 会吸收特定 wavelengths，形成 <strong>absorption line spectrum</strong>：连续背景上出现 dark lines。</p>
+<p>同一种 element 的 emission lines 和 absorption lines 位于相同 wavelengths，因为它们由相同 energy-level differences 决定。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/photoelectric-atomic-spectra/hydrogen-emission-spectrum.png" class="img-fluid" alt="Original independently extracted diagram showing the visible hydrogen emission spectrum and corresponding wavelengths"></p>
+<p>Hydrogen 的 visible emission lines 不是 continuous rainbow，而是对应 specific transitions 的 discrete wavelengths。</p>
+</div>
+</section>
+<section id="identifying-elements-identifying-elements" class="level3">
+<h3 class="anchored" data-anchor-id="identifying-elements-identifying-elements">Identifying elements / identifying elements</h3>
+<p>Atomic line spectrum 像元素的 fingerprint：</p>
+<ol type="1">
+<li>测量未知 gas 的 line wavelengths；</li>
+<li>与 known spectra comparison；</li>
+<li>根据 unique pattern identify element。</li>
+</ol>
+<p>这也是 astronomy 中判断 stars chemical composition 的基础：观察到的 spectral lines 可以说明恒星中存在的 elements。</p>
+</section>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="check-1-检查-1-threshold-frequency" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-1-检查-1-threshold-frequency">Check 1 / 检查 1 · Threshold frequency</h3>
+<p>What happens when incident light has frequency below the threshold frequency?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+No photoelectrons are emitted，regardless of intensity。
+</details>
+</section>
+<section id="check-2-检查-2-intensity" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-2-检查-2-intensity">Check 2 / 检查 2 · Intensity</h3>
+<p>What happens to photoelectric current and maximum kinetic energy when intensity increases at fixed frequency above threshold?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Photoelectric current increases；maximum kinetic energy and stopping potential remain unchanged。
+</details>
+</section>
+<section id="check-3-检查-3-photoelectric-equation" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-3-检查-3-photoelectric-equation">Check 3 / 检查 3 · Photoelectric equation</h3>
+<p>Write Einstein’s photoelectric equation。</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[hf=\phi+E_{k\max}.\]</span>
+</details>
+</section>
+<section id="check-4-检查-4-electronvolt" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-4-检查-4-electronvolt">Check 4 / 检查 4 · Electronvolt</h3>
+<p>Convert <span class="math inline">\(3.0\ \mathrm{eV}\)</span> into joules。</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[E=3.0(1.60\times10^{-19})=4.8\times10^{-19}\ \mathrm{J}.\]</span>
+</details>
+</section>
+<section id="check-5-检查-5-atomic-transitions" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-5-检查-5-atomic-transitions">Check 5 / 检查 5 · Atomic transitions</h3>
+<p>What determines the wavelength of a photon emitted by an atom?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+The energy difference between the two allowed electron levels：<span class="math inline">\(hf=\Delta E\)</span>。
+</details>
+</section>
+<section id="check-6-检查-6-spectra" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-6-检查-6-spectra">Check 6 / 检查 6 · Spectra</h3>
+<p>Why can an emission spectrum be used to identify an element?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Each element has a unique set of allowed energy levels and therefore a unique pattern of spectral lines。
+</details>
+</section>
+</section>
+<section id="exam-checklist-考试清单" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试清单">Exam checklist / 考试清单</h2>
+<ul>
+<li>Threshold frequency 是 no-emission boundary；不是 maximum frequency。</li>
+<li>增加 intensity 不会增加 <span class="math inline">\(E_{k\max}\)</span>；增加 frequency 才会增加 photon energy。</li>
+<li>写清楚 <span class="math inline">\(hf=\phi+E_{k\max}\)</span>，并在 eV 与 J 之间正确转换。</li>
+<li>Stopping potential 使用 <span class="math inline">\(E_{k\max}=eV_s\)</span>；<span class="math inline">\(eV_s\)</span> 的 unit 是 J。</li>
+<li><span class="math inline">\(E_{k\max}\)</span> against <span class="math inline">\(f\)</span> 的 gradient 是 <span class="math inline">\(h\)</span>，x-intercept 是 <span class="math inline">\(f_0\)</span>。</li>
+<li>Atomic line 的 wavelength 由 <span class="math inline">\(\Delta E\)</span> 决定：<span class="math inline">\(\Delta E=hf=hc/\lambda\)</span>。</li>
+<li>Emission spectrum 是 bright lines on dark background；absorption spectrum 是 dark lines on continuous background。</li>
+</ul>
+</section>
+<section id="source-note-资料说明" class="level2">
+<h2 class="anchored" data-anchor-id="source-note-资料说明">Source note / 资料说明</h2>
+<p>本页依据 <code>2. Waves - Electricity.pdf</code> 中 <strong>The Photoelectric Effect &amp; Atomic Spectra</strong>（2.27–2.31，PDF pp.88–101）整理。页面中的 diagrams 均从原始 PDF 独立提取并保存为可单独引用的 PNG；正文以中文解释，专业词汇保留 English。</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./waves-electrons-photons.html" class="pagination-link" aria-label="2.4 Waves, Electrons &amp; Photons">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">2.4 Waves, Electrons &amp; Photons</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./current-potential-resistance-power.html" class="pagination-link" aria-label="2.6 Current, Potential Difference, Resistance &amp; Power">
+        <span class="nav-page-text">2.6 Current, Potential Difference, Resistance &amp; Power</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

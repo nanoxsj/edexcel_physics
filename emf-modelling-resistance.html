@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2.8 E.M.F &amp; Modelling Resistance – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./momentum-and-impulse.html" rel="next">
+<link href="./resistance-resistivity-potential-dividers.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./emf-modelling-resistance.html">2.8 E.M.F &amp; Modelling Resistance</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">学习首页</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./force-and-momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Force &amp; Momentum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./moments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Moments</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-energy-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Work, Energy &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./density-upthrust-viscous-drag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.5 Density, Upthrust &amp; Viscous Drag</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./stretching-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.6 Stretching Materials</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./transverse-longitudinal-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Transverse &amp; Longitudinal Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./interference-stationary-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Interference &amp; Stationary Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refraction-reflection-polarisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Refraction, Reflection &amp; Polarisation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./waves-electrons-photons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.4 Waves, Electrons &amp; Photons</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./photoelectric-atomic-spectra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./current-potential-resistance-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.6 Current, Potential Difference, Resistance &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resistance-resistivity-potential-dividers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./emf-modelling-resistance.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">2.8 E.M.F &amp; Modelling Resistance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cosmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.10 Cosmology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Practical Skills: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Practical Skills: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Practical Skills: Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-big-picture-核心思路" id="toc-the-big-picture-核心思路" class="nav-link" data-scroll-target="#the-big-picture-核心思路">The big picture / 核心思路</a></li>
+  </ul></li>
+  <li><a href="#electromotive-force-electromotive-force" id="toc-electromotive-force-electromotive-force" class="nav-link" data-scroll-target="#electromotive-force-electromotive-force">2.8.1 Electromotive force / electromotive force</a>
+  <ul class="collapse">
+  <li><a href="#definition-定义" id="toc-definition-定义" class="nav-link" data-scroll-target="#definition-定义">Definition / 定义</a></li>
+  <li><a href="#ideal-and-real-sources-ideal-与-real-source" id="toc-ideal-and-real-sources-ideal-与-real-source" class="nav-link" data-scroll-target="#ideal-and-real-sources-ideal-与-real-source">Ideal and real sources / ideal 与 real source</a></li>
+  </ul></li>
+  <li><a href="#internal-resistance-and-terminal-p.d.-internal-resistance-与-terminal-p.d." id="toc-internal-resistance-and-terminal-p.d.-internal-resistance-与-terminal-p.d." class="nav-link" data-scroll-target="#internal-resistance-and-terminal-p.d.-internal-resistance-与-terminal-p.d.">2.8.2 Internal resistance and terminal p.d. / internal resistance 与 terminal p.d.</a>
+  <ul class="collapse">
+  <li><a href="#circuit-model-circuit-model" id="toc-circuit-model-circuit-model" class="nav-link" data-scroll-target="#circuit-model-circuit-model">Circuit model / circuit model</a></li>
+  <li><a href="#lost-volts-lost-volts" id="toc-lost-volts-lost-volts" class="nav-link" data-scroll-target="#lost-volts-lost-volts">Lost volts / lost volts</a></li>
+  <li><a href="#external-circuit-external-circuit" id="toc-external-circuit-external-circuit" class="nav-link" data-scroll-target="#external-circuit-external-circuit">External circuit / external circuit</a></li>
+  <li><a href="#worked-example-例题-terminal-p.d." id="toc-worked-example-例题-terminal-p.d." class="nav-link" data-scroll-target="#worked-example-例题-terminal-p.d.">Worked example / 例题 · Terminal p.d.</a></li>
+  </ul></li>
+  <li><a href="#core-practical-8-investigating-e.m.f.-and-internal-resistance-探究-e.m.f.-与-internal-resistance" id="toc-core-practical-8-investigating-e.m.f.-and-internal-resistance-探究-e.m.f.-与-internal-resistance" class="nav-link" data-scroll-target="#core-practical-8-investigating-e.m.f.-and-internal-resistance-探究-e.m.f.-与-internal-resistance">2.8.3 Core Practical 8: Investigating e.m.f. and internal resistance / 探究 e.m.f. 与 internal resistance</a>
+  <ul class="collapse">
+  <li><a href="#aim-实验目的" id="toc-aim-实验目的" class="nav-link" data-scroll-target="#aim-实验目的">Aim / 实验目的</a></li>
+  <li><a href="#apparatus-and-method-apparatus-与方法" id="toc-apparatus-and-method-apparatus-与方法" class="nav-link" data-scroll-target="#apparatus-and-method-apparatus-与方法">Apparatus and method / apparatus 与方法</a></li>
+  <li><a href="#graph-analysis-graph-分析" id="toc-graph-analysis-graph-分析" class="nav-link" data-scroll-target="#graph-analysis-graph-分析">Graph analysis / graph 分析</a></li>
+  <li><a href="#evaluation-evaluation" id="toc-evaluation-evaluation" class="nav-link" data-scroll-target="#evaluation-evaluation">Evaluation / evaluation</a></li>
+  </ul></li>
+  <li><a href="#modelling-resistance-with-temperature-temperature-对-resistance-的影响" id="toc-modelling-resistance-with-temperature-temperature-对-resistance-的影响" class="nav-link" data-scroll-target="#modelling-resistance-with-temperature-temperature-对-resistance-的影响">2.8.4 Modelling resistance with temperature / temperature 对 resistance 的影响</a>
+  <ul class="collapse">
+  <li><a href="#metal-conductors-metal-conductors" id="toc-metal-conductors-metal-conductors" class="nav-link" data-scroll-target="#metal-conductors-metal-conductors">Metal conductors / metal conductors</a></li>
+  <li><a href="#filament-lamp-filament-lamp" id="toc-filament-lamp-filament-lamp" class="nav-link" data-scroll-target="#filament-lamp-filament-lamp">Filament lamp / filament lamp</a></li>
+  </ul></li>
+  <li><a href="#thermistors-thermistors" id="toc-thermistors-thermistors" class="nav-link" data-scroll-target="#thermistors-thermistors">2.8.5 Thermistors / thermistors</a>
+  <ul class="collapse">
+  <li><a href="#ntc-thermistor-ntc-thermistor" id="toc-ntc-thermistor-ntc-thermistor" class="nav-link" data-scroll-target="#ntc-thermistor-ntc-thermistor">NTC thermistor / NTC thermistor</a></li>
+  <li><a href="#thermistor-potential-divider-thermistor-divider" id="toc-thermistor-potential-divider-thermistor-divider" class="nav-link" data-scroll-target="#thermistor-potential-divider-thermistor-divider">Thermistor potential divider / thermistor divider</a></li>
+  </ul></li>
+  <li><a href="#resistance-and-illumination-resistance-与-illumination" id="toc-resistance-and-illumination-resistance-与-illumination" class="nav-link" data-scroll-target="#resistance-and-illumination-resistance-与-illumination">2.8.6 Resistance and illumination / resistance 与 illumination</a>
+  <ul class="collapse">
+  <li><a href="#ldr-light-dependent-resistor" id="toc-ldr-light-dependent-resistor" class="nav-link" data-scroll-target="#ldr-light-dependent-resistor">LDR / light-dependent resistor</a></li>
+  <li><a href="#model-limitations-model-limitations" id="toc-model-limitations-model-limitations" class="nav-link" data-scroll-target="#model-limitations-model-limitations">Model limitations / model limitations</a></li>
+  </ul></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#check-1-检查-1-e.m.f." id="toc-check-1-检查-1-e.m.f." class="nav-link" data-scroll-target="#check-1-检查-1-e.m.f.">Check 1 / 检查 1 · E.m.f.</a></li>
+  <li><a href="#check-2-检查-2-internal-resistance" id="toc-check-2-检查-2-internal-resistance" class="nav-link" data-scroll-target="#check-2-检查-2-internal-resistance">Check 2 / 检查 2 · Internal resistance</a></li>
+  <li><a href="#check-3-检查-3-graph" id="toc-check-3-检查-3-graph" class="nav-link" data-scroll-target="#check-3-检查-3-graph">Check 3 / 检查 3 · Graph</a></li>
+  <li><a href="#check-4-检查-4-metals" id="toc-check-4-检查-4-metals" class="nav-link" data-scroll-target="#check-4-检查-4-metals">Check 4 / 检查 4 · Metals</a></li>
+  <li><a href="#check-5-检查-5-thermistor" id="toc-check-5-检查-5-thermistor" class="nav-link" data-scroll-target="#check-5-检查-5-thermistor">Check 5 / 检查 5 · Thermistor</a></li>
+  <li><a href="#check-6-检查-6-ldr" id="toc-check-6-检查-6-ldr" class="nav-link" data-scroll-target="#check-6-检查-6-ldr">Check 6 / 检查 6 · LDR</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试清单" id="toc-exam-checklist-考试清单" class="nav-link" data-scroll-target="#exam-checklist-考试清单">Exam checklist / 考试清单</a></li>
+  <li><a href="#source-note-资料说明" id="toc-source-note-资料说明" class="nav-link" data-scroll-target="#source-note-资料说明">Source note / 资料说明</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">2.8 E.M.F &amp; Modelling Resistance</h1>
+<p class="subtitle lead">Electromotive force, internal resistance, terminal p.d. and resistance models / electromotive force、internal resistance、terminal p.d. 与 resistance models</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>define <strong>electromotive force (e.m.f.)</strong> as energy supplied per unit charge;</li>
+<li>distinguish e.m.f. from terminal potential difference;</li>
+<li>model a real cell using an ideal source and internal resistance;</li>
+<li>use <span class="math inline">\(V=\varepsilon-Ir\)</span> and interpret an e.m.f. graph;</li>
+<li>plan and analyse <strong>Core Practical 8: Investigating E.M.F. &amp; Internal Resistance</strong>;</li>
+<li>explain how resistance changes with temperature and illumination。</li>
+</ul>
+<section id="the-big-picture-核心思路" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-big-picture-核心思路">The big picture / 核心思路</h3>
+<p>A real cell does not transfer all its supplied energy to the external load。Some energy is dissipated inside the cell because of <strong>internal resistance</strong>：</p>
+<p><span class="math display">\[
+\text{source e.m.f.}
+\rightarrow
+\text{internal energy loss}
+\rightarrow
+\text{terminal p.d.}
+\rightarrow
+\text{load power}
+\]</span></p>
+<p>Resistance 还可以随 temperature、illumination 和 material model 改变，因此需要把 circuit model 与 physical mechanism 联系起来。</p>
+<p><span class="tag">E.M.F.</span> <span class="tag">Internal resistance</span> <span class="tag">Terminal p.d.</span> <span class="tag">Lost volts</span> <span class="tag">Resistance models</span></p>
+</section>
+</section>
+<section id="electromotive-force-electromotive-force" class="level2">
+<h2 class="anchored" data-anchor-id="electromotive-force-electromotive-force">2.8.1 Electromotive force / electromotive force</h2>
+<section id="definition-定义" class="level3">
+<h3 class="anchored" data-anchor-id="definition-定义">Definition / 定义</h3>
+<p><strong>Electromotive force</strong>（e.m.f.，symbol <span class="math inline">\(\varepsilon\)</span>）是 source 向每 unit charge 提供的 energy：</p>
+<p><span class="math display">\[
+\boxed{\varepsilon=\frac{W}{Q}}.
+\]</span></p>
+<p>E.m.f. 的 unit 是 volt，因为 <span class="math inline">\(1\ \mathrm{V}=1\ \mathrm{J\,C^{-1}}\)</span>。它不是一种 force，而是 source 中其他 forms of energy（chemical、mechanical、light 等）转化为 electrical energy 的 energy per charge。</p>
+<p>Potential difference 也使用 <span class="math inline">\(W/Q\)</span>，但语境不同：</p>
+<ul>
+<li>e.m.f.：source <strong>supplies</strong> energy per coulomb；</li>
+<li>p.d.：component <strong>transfers or dissipates</strong> energy per coulomb。</li>
+</ul>
+</section>
+<section id="ideal-and-real-sources-ideal-与-real-source" class="level3">
+<h3 class="anchored" data-anchor-id="ideal-and-real-sources-ideal-与-real-source">Ideal and real sources / ideal 与 real source</h3>
+<p>Ideal source 有固定 e.m.f.，不会因 current 改变 terminal p.d.。Real source 有 internal resistance <span class="math inline">\(r\)</span>，当 current 流过时，部分 energy 在 source 内部转化为 thermal energy。</p>
+</section>
+</section>
+<section id="internal-resistance-and-terminal-p.d.-internal-resistance-与-terminal-p.d." class="level2">
+<h2 class="anchored" data-anchor-id="internal-resistance-and-terminal-p.d.-internal-resistance-与-terminal-p.d.">2.8.2 Internal resistance and terminal p.d. / internal resistance 与 terminal p.d.</h2>
+<section id="circuit-model-circuit-model" class="level3">
+<h3 class="anchored" data-anchor-id="circuit-model-circuit-model">Circuit model / circuit model</h3>
+<p>Real cell 可以 model 为：</p>
+<ul>
+<li>ideal source of e.m.f. <span class="math inline">\(\varepsilon\)</span>；</li>
+<li>series internal resistance <span class="math inline">\(r\)</span>；</li>
+<li>external load resistance <span class="math inline">\(R\)</span>。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/emf-modelling-resistance/internal-resistance-model.png" class="img-fluid" alt="Original independently extracted circuit model showing a source e.m.f., internal resistance and external load"></p>
+<p>Internal resistance 与 load 是 series connection，所以同一个 current <span class="math inline">\(I\)</span> 通过两者。</p>
+</div>
+</section>
+<section id="lost-volts-lost-volts" class="level3">
+<h3 class="anchored" data-anchor-id="lost-volts-lost-volts">Lost volts / lost volts</h3>
+<p>Internal resistance 上的 p.d. 是：</p>
+<p><span class="math display">\[
+V_{\text{lost}}=Ir.
+\]</span></p>
+<p>由 energy conservation，source e.m.f. 等于 external terminal p.d. 与 internal lost volts 的 sum：</p>
+<p><span class="math display">\[
+\boxed{\varepsilon=V+Ir}
+\qquad\Rightarrow\qquad
+\boxed{V=\varepsilon-Ir}.
+\]</span></p>
+<p>其中 <span class="math inline">\(V\)</span> 是 cell 的 <strong>terminal potential difference</strong>。当 cell delivers current 时：</p>
+<ul>
+<li><span class="math inline">\(I\)</span> 增大，lost volts <span class="math inline">\(Ir\)</span> 增大；</li>
+<li>terminal p.d. <span class="math inline">\(V\)</span> 减小；</li>
+<li>no-load condition <span class="math inline">\(I=0\)</span> 时，<span class="math inline">\(V=\varepsilon\)</span>。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/emf-modelling-resistance/terminal-pd-circuit.png" class="img-fluid" alt="Original independently extracted circuit showing e.m.f., internal resistance and terminal potential difference"></p>
+</div>
+</section>
+<section id="external-circuit-external-circuit" class="level3">
+<h3 class="anchored" data-anchor-id="external-circuit-external-circuit">External circuit / external circuit</h3>
+<p>若 external load 是 <span class="math inline">\(R\)</span>：</p>
+<p><span class="math display">\[
+I=\frac{\varepsilon}{R+r}
+\]</span></p>
+<p>并且：</p>
+<p><span class="math display">\[
+V=IR=\frac{\varepsilon R}{R+r}.
+\]</span></p>
+<p>当 <span class="math inline">\(R\gg r\)</span> 时，terminal p.d. 接近 e.m.f.；当 <span class="math inline">\(R\)</span> 很小，较大比例的 energy 在 internal resistance 中损失。</p>
+</section>
+<section id="worked-example-例题-terminal-p.d." class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-terminal-p.d.">Worked example / 例题 · Terminal p.d.</h3>
+<p>一个 cell 的 <span class="math inline">\(\varepsilon=1.50\ \mathrm{V}\)</span>、internal resistance <span class="math inline">\(r=2.0\ \Omega\)</span>，delivering <span class="math inline">\(I=0.30\ \mathrm{A}\)</span>。求 terminal p.d.：</p>
+<p><span class="math display">\[
+V=\varepsilon-Ir=1.50-(0.30)(2.0)=0.90\ \mathrm{V}.
+\]</span></p>
+<p>Lost volts 是 <span class="math inline">\(Ir=0.60\ \mathrm{V}\)</span>。</p>
+</section>
+</section>
+<section id="core-practical-8-investigating-e.m.f.-and-internal-resistance-探究-e.m.f.-与-internal-resistance" class="level2">
+<h2 class="anchored" data-anchor-id="core-practical-8-investigating-e.m.f.-and-internal-resistance-探究-e.m.f.-与-internal-resistance">2.8.3 Core Practical 8: Investigating e.m.f. and internal resistance / 探究 e.m.f. 与 internal resistance</h2>
+<section id="aim-实验目的" class="level3">
+<h3 class="anchored" data-anchor-id="aim-实验目的">Aim / 实验目的</h3>
+<p>测量 cell 的 e.m.f. <span class="math inline">\(\varepsilon\)</span> 和 internal resistance <span class="math inline">\(r\)</span>，并验证：</p>
+<p><span class="math display">\[
+V=\varepsilon-Ir.
+\]</span></p>
+</section>
+<section id="apparatus-and-method-apparatus-与方法" class="level3">
+<h3 class="anchored" data-anchor-id="apparatus-and-method-apparatus-与方法">Apparatus and method / apparatus 与方法</h3>
+<p>使用 cell、variable resistor、ammeter、voltmeter、switch 和 connecting wires：</p>
+<ol type="1">
+<li>将 voltmeter 跨接 cell，ammeter 和 variable resistor 与 cell series 连接。</li>
+<li>调节 variable resistor，得到一系列不同 currents <span class="math inline">\(I\)</span>。</li>
+<li>对每个 setting 记录 current 和 terminal p.d.；读数期间尽量快速，避免 cell temperature 改变。</li>
+<li>画 terminal p.d. <span class="math inline">\(V\)</span> against current <span class="math inline">\(I\)</span> graph。</li>
+</ol>
+<div class="knowledge-figure">
+<p><img src="assets/notes/emf-modelling-resistance/emf-practical-circuit.png" class="img-fluid" alt="Original independently extracted circuit for investigating e.m.f. and internal resistance"></p>
+</div>
+</section>
+<section id="graph-analysis-graph-分析" class="level3">
+<h3 class="anchored" data-anchor-id="graph-analysis-graph-分析">Graph analysis / graph 分析</h3>
+<p>由</p>
+<p><span class="math display">\[
+V=\varepsilon-Ir
+\]</span></p>
+<p>与 <span class="math inline">\(y=mx+c\)</span> 对比：</p>
+<ul>
+<li>vertical intercept <span class="math inline">\(c=\varepsilon\)</span>；</li>
+<li>gradient <span class="math inline">\(m=-r\)</span>；</li>
+<li>gradient 的 magnitude 是 internal resistance <span class="math inline">\(r\)</span>。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/emf-modelling-resistance/emf-terminal-graph.png" class="img-fluid" alt="Original independently extracted graph of terminal potential difference against current"></p>
+<p>使用 best-fit line 求 intercept 和 gradient；不要只用单个 reading。</p>
+</div>
+</section>
+<section id="evaluation-evaluation" class="level3">
+<h3 class="anchored" data-anchor-id="evaluation-evaluation">Evaluation / evaluation</h3>
+<ul>
+<li>使用多个 loads，覆盖尽可能大的 current range；</li>
+<li>每次 reading 后打开 switch，减少 cell heating 和 chemical changes；</li>
+<li>variable resistor 不要调到过小 resistance，避免过大 current；</li>
+<li>用 high-resolution meters，并检查 zero error；</li>
+<li>extrapolate 到 <span class="math inline">\(I=0\)</span> 时要说明 e.m.f. 是 graph intercept，不一定是直接测得的 point；</li>
+<li>若 graph 不接近 straight line，可能是 cell temperature 或 internal chemistry 改变，导致 <span class="math inline">\(r\)</span> 不 constant。</li>
+</ul>
+</section>
+</section>
+<section id="modelling-resistance-with-temperature-temperature-对-resistance-的影响" class="level2">
+<h2 class="anchored" data-anchor-id="modelling-resistance-with-temperature-temperature-对-resistance-的影响">2.8.4 Modelling resistance with temperature / temperature 对 resistance 的影响</h2>
+<section id="metal-conductors-metal-conductors" class="level3">
+<h3 class="anchored" data-anchor-id="metal-conductors-metal-conductors">Metal conductors / metal conductors</h3>
+<p>在 metal 中，free electrons 与 lattice ions collisions 造成 resistance。Temperature 增加时，ions vibrate more strongly，electron collisions 增多，因此 resistance 增大。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/emf-modelling-resistance/temperature-resistance-model.png" class="img-fluid" alt="Original independently extracted model showing increased metal-ion vibration and resistance at higher temperature"></p>
+</div>
+<p>在有限 temperature range 内，metal resistance 可以近似为：</p>
+<p><span class="math display">\[
+\boxed{R=R_0(1+\alpha\Delta T)}
+\]</span></p>
+<p>其中 <span class="math inline">\(R_0\)</span> 是 reference temperature 的 resistance，<span class="math inline">\(\alpha\)</span> 是 temperature coefficient of resistance，unit <span class="math inline">\(\mathrm{K^{-1}}\)</span> 或 <span class="math inline">\(^\circ\mathrm{C^{-1}}\)</span>。</p>
+</section>
+<section id="filament-lamp-filament-lamp" class="level3">
+<h3 class="anchored" data-anchor-id="filament-lamp-filament-lamp">Filament lamp / filament lamp</h3>
+<p>Filament lamp 是 <strong>non-ohmic</strong> component：current 增加，filament temperature 升高，resistance 增加，所以 <span class="math inline">\(I-V\)</span> graph 的 gradient 改变。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/emf-modelling-resistance/filament-temperature-graph.png" class="img-fluid" alt="Original independently extracted I-V characteristic for a filament lamp showing temperature dependence"></p>
+</div>
+<p>注意 filament lamp 的 instantaneous resistance 是 <span class="math inline">\(R=V/I\)</span>；graph 的 gradient 只有在 <span class="math inline">\(V-I\)</span> graph 中才等于 resistance，若是 <span class="math inline">\(I-V\)</span> graph，gradient 是 conductance 的 local value。</p>
+</section>
+</section>
+<section id="thermistors-thermistors" class="level2">
+<h2 class="anchored" data-anchor-id="thermistors-thermistors">2.8.5 Thermistors / thermistors</h2>
+<section id="ntc-thermistor-ntc-thermistor" class="level3">
+<h3 class="anchored" data-anchor-id="ntc-thermistor-ntc-thermistor">NTC thermistor / NTC thermistor</h3>
+<p>常见 thermistor 是 <strong>negative temperature coefficient (NTC)</strong> device：</p>
+<p><span class="math display">\[
+\text{temperature}\uparrow
+\Rightarrow
+R_{\text{thermistor}}\downarrow.
+\]</span></p>
+<p>Temperature 增加时，semiconductor 中可参与 conduction 的 charge carriers 增多，resistance 减小。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/emf-modelling-resistance/thermistor-temperature-model.png" class="img-fluid" alt="Original independently extracted diagram showing thermistor resistance at low and high temperatures"></p>
+</div>
+<p>Thermistor 的 <span class="math inline">\(R-T\)</span> relationship 通常不是 straight line，因此应使用 calibration graph 或题目给出的 data，而不是假定 constant <span class="math inline">\(\alpha\)</span>。</p>
+</section>
+<section id="thermistor-potential-divider-thermistor-divider" class="level3">
+<h3 class="anchored" data-anchor-id="thermistor-potential-divider-thermistor-divider">Thermistor potential divider / thermistor divider</h3>
+<p>Thermistor 与 fixed resistor 组成 potential divider 可以建立 temperature sensor：</p>
+<ol type="1">
+<li>temperature 改变；</li>
+<li>thermistor resistance 改变；</li>
+<li>divider output p.d. 改变；</li>
+<li>output 可输入 control circuit。</li>
+</ol>
+<p>将 thermistor 放在 divider 的 upper 或 lower branch，会改变 temperature 增加时 output voltage 的方向。</p>
+</section>
+</section>
+<section id="resistance-and-illumination-resistance-与-illumination" class="level2">
+<h2 class="anchored" data-anchor-id="resistance-and-illumination-resistance-与-illumination">2.8.6 Resistance and illumination / resistance 与 illumination</h2>
+<section id="ldr-light-dependent-resistor" class="level3">
+<h3 class="anchored" data-anchor-id="ldr-light-dependent-resistor">LDR / light-dependent resistor</h3>
+<p>LDR 的 resistance 随 light intensity 增大而减小：</p>
+<p><span class="math display">\[
+\text{illumination}\uparrow
+\Rightarrow
+R_{\text{LDR}}\downarrow.
+\]</span></p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/emf-modelling-resistance/ldr-illumination.png" class="img-fluid" alt="Original independently extracted diagram showing an LDR resistance decreasing when illumination increases"></p>
+</div>
+<p>LDR 常用于 automatic lights、security systems 和 light sensors。与 fixed resistor 组成 potential divider 后，output p.d. 会随 illumination 改变。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/emf-modelling-resistance/ldr-resistance-graph.png" class="img-fluid" alt="Original independently extracted graph showing LDR resistance decreasing as light intensity increases"></p>
+</div>
+</section>
+<section id="model-limitations-model-limitations" class="level3">
+<h3 class="anchored" data-anchor-id="model-limitations-model-limitations">Model limitations / model limitations</h3>
+<p>理想 equations 可以预测趋势，但实际 sensor：</p>
+<ul>
+<li>thermistor 和 LDR 的 characteristics 通常 non-linear；</li>
+<li>response 可能受 temperature、wavelength、hysteresis 和 self-heating 影响；</li>
+<li>potential-divider output 还受 voltmeter/load resistance 的 loading effect 影响；</li>
+<li>circuit design 必须根据 desired output range 选择 fixed resistor。</li>
+</ul>
+</section>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="check-1-检查-1-e.m.f." class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-1-检查-1-e.m.f.">Check 1 / 检查 1 · E.m.f.</h3>
+<p>What does an e.m.f. of <span class="math inline">\(2.0\ \mathrm{V}\)</span> mean?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+The source supplies <span class="math inline">\(2.0\ \mathrm{J}\)</span> of energy per coulomb of charge。
+</details>
+</section>
+<section id="check-2-检查-2-internal-resistance" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-2-检查-2-internal-resistance">Check 2 / 检查 2 · Internal resistance</h3>
+<p>What happens to terminal p.d. as current drawn from a real cell increases?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Terminal p.d. decreases because lost volts <span class="math inline">\(Ir\)</span> increases。
+</details>
+</section>
+<section id="check-3-检查-3-graph" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-3-检查-3-graph">Check 3 / 检查 3 · Graph</h3>
+<p>For a graph of terminal p.d. <span class="math inline">\(V\)</span> against current <span class="math inline">\(I\)</span>，what are the intercept and gradient?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Vertical intercept is <span class="math inline">\(\varepsilon\)</span>；gradient is <span class="math inline">\(-r\)</span>。
+</details>
+</section>
+<section id="check-4-检查-4-metals" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-4-检查-4-metals">Check 4 / 检查 4 · Metals</h3>
+<p>Why does a metal’s resistance increase when temperature rises?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Metal ions vibrate more strongly，so electrons undergo more collisions。
+</details>
+</section>
+<section id="check-5-检查-5-thermistor" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-5-检查-5-thermistor">Check 5 / 检查 5 · Thermistor</h3>
+<p>What is the temperature coefficient sign for a common NTC thermistor?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Negative：resistance decreases as temperature increases。
+</details>
+</section>
+<section id="check-6-检查-6-ldr" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-6-检查-6-ldr">Check 6 / 检查 6 · LDR</h3>
+<p>What happens to an LDR’s resistance when illumination increases?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Resistance decreases；the divider position determines whether output p.d. rises or falls。
+</details>
+</section>
+</section>
+<section id="exam-checklist-考试清单" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试清单">Exam checklist / 考试清单</h2>
+<ul>
+<li>E.m.f. 是 source supplied energy per coulomb；terminal p.d. 是 load receives energy per coulomb。</li>
+<li>Real cell 使用 <span class="math inline">\(V=\varepsilon-Ir\)</span>；lost volts 是 <span class="math inline">\(Ir\)</span>，不是 <span class="math inline">\(Ir^2\)</span>。</li>
+<li><span class="math inline">\(V\)</span> against <span class="math inline">\(I\)</span> graph 的 intercept 是 <span class="math inline">\(\varepsilon\)</span>，gradient 是 <span class="math inline">\(-r\)</span>。</li>
+<li>Core Practical 8 中使用 variable load 改变 current，并控制 cell heating。</li>
+<li>Metal resistance 随 temperature 增加而增加；NTC thermistor 和 LDR 的 resistance 随对应 stimulus 增加而减小。</li>
+<li>非线性 sensor 要用 calibration/data，不能直接套用 fixed resistor 的 constant-<span class="math inline">\(R\)</span> 模型。</li>
+<li>Potential-divider questions 先判断 sensor resistance trend，再代入 output-divider equation。</li>
+</ul>
+</section>
+<section id="source-note-资料说明" class="level2">
+<h2 class="anchored" data-anchor-id="source-note-资料说明">Source note / 资料说明</h2>
+<p>本页依据 <code>2. Waves - Electricity.pdf</code> 中 <strong>E.M.F. &amp; Modelling Resistance</strong>（2.46–2.51，PDF pp.157–181）整理。页面中的 diagrams 均从原始 PDF 独立提取并保存为可单独引用的 PNG；正文以中文解释，专业词汇保留 English。</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./resistance-resistivity-potential-dividers.html" class="pagination-link" aria-label="2.7 Resistance, Resistivity &amp; Potential Dividers">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./momentum-and-impulse.html" class="pagination-link" aria-label="4.1 Momentum &amp; Impulse">
+        <span class="nav-page-text">4.1 Momentum &amp; Impulse</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

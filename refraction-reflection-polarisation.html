@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2.3 Refraction, Reflection &amp; Polarisation – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./waves-electrons-photons.html" rel="next">
+<link href="./interference-stationary-waves.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./refraction-reflection-polarisation.html">2.3 Refraction, Reflection &amp; Polarisation</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">学习首页</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./force-and-momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Force &amp; Momentum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./moments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Moments</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-energy-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Work, Energy &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./density-upthrust-viscous-drag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.5 Density, Upthrust &amp; Viscous Drag</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./stretching-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.6 Stretching Materials</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./transverse-longitudinal-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Transverse &amp; Longitudinal Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./interference-stationary-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Interference &amp; Stationary Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refraction-reflection-polarisation.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">2.3 Refraction, Reflection &amp; Polarisation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./waves-electrons-photons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.4 Waves, Electrons &amp; Photons</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./photoelectric-atomic-spectra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./current-potential-resistance-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.6 Current, Potential Difference, Resistance &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resistance-resistivity-potential-dividers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./emf-modelling-resistance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.8 E.M.F &amp; Modelling Resistance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cosmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.10 Cosmology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Practical Skills: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Practical Skills: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Practical Skills: Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-big-picture-核心思路" id="toc-the-big-picture-核心思路" class="nav-link" data-scroll-target="#the-big-picture-核心思路">The big picture / 核心思路</a></li>
+  </ul></li>
+  <li><a href="#reflection-and-refraction-reflection-与-refraction" id="toc-reflection-and-refraction-reflection-与-refraction" class="nav-link" data-scroll-target="#reflection-and-refraction-reflection-与-refraction">2.3.1 Reflection and refraction / reflection 与 refraction</a>
+  <ul class="collapse">
+  <li><a href="#reflection-reflection-定律" id="toc-reflection-reflection-定律" class="nav-link" data-scroll-target="#reflection-reflection-定律">Reflection / reflection 定律</a></li>
+  <li><a href="#refraction-refraction" id="toc-refraction-refraction" class="nav-link" data-scroll-target="#refraction-refraction">Refraction / refraction</a></li>
+  </ul></li>
+  <li><a href="#refractive-index-and-snells-law-refractive-index-与-snells-law" id="toc-refractive-index-and-snells-law-refractive-index-与-snells-law" class="nav-link" data-scroll-target="#refractive-index-and-snells-law-refractive-index-与-snells-law">2.3.2 Refractive index and Snell’s law / refractive index 与 Snell’s law</a>
+  <ul class="collapse">
+  <li><a href="#absolute-refractive-index-absolute-refractive-index" id="toc-absolute-refractive-index-absolute-refractive-index" class="nav-link" data-scroll-target="#absolute-refractive-index-absolute-refractive-index">Absolute refractive index / absolute refractive index</a></li>
+  <li><a href="#worked-example-例题-finding-an-angle-of-refraction" id="toc-worked-example-例题-finding-an-angle-of-refraction" class="nav-link" data-scroll-target="#worked-example-例题-finding-an-angle-of-refraction">Worked example / 例题 · Finding an angle of refraction</a></li>
+  <li><a href="#glass-block-rectangular-block-中的-lateral-displacement" id="toc-glass-block-rectangular-block-中的-lateral-displacement" class="nav-link" data-scroll-target="#glass-block-rectangular-block-中的-lateral-displacement">Glass block / rectangular block 中的 lateral displacement</a></li>
+  </ul></li>
+  <li><a href="#critical-angle-and-total-internal-reflection-critical-angle-与-tir" id="toc-critical-angle-and-total-internal-reflection-critical-angle-与-tir" class="nav-link" data-scroll-target="#critical-angle-and-total-internal-reflection-critical-angle-与-tir">2.3.3 Critical angle and total internal reflection / critical angle 与 TIR</a>
+  <ul class="collapse">
+  <li><a href="#critical-angle-critical-angle" id="toc-critical-angle-critical-angle" class="nav-link" data-scroll-target="#critical-angle-critical-angle">Critical angle / critical angle</a></li>
+  <li><a href="#total-internal-reflection-total-internal-reflection" id="toc-total-internal-reflection-total-internal-reflection" class="nav-link" data-scroll-target="#total-internal-reflection-total-internal-reflection">Total internal reflection / total internal reflection</a></li>
+  <li><a href="#applications-applications" id="toc-applications-applications" class="nav-link" data-scroll-target="#applications-applications">Applications / applications</a></li>
+  </ul></li>
+  <li><a href="#measuring-refractive-index-测量-refractive-index" id="toc-measuring-refractive-index-测量-refractive-index" class="nav-link" data-scroll-target="#measuring-refractive-index-测量-refractive-index">2.3.4 Measuring refractive index / 测量 refractive index</a>
+  <ul class="collapse">
+  <li><a href="#core-practical-method-实验方法" id="toc-core-practical-method-实验方法" class="nav-link" data-scroll-target="#core-practical-method-实验方法">Core practical method / 实验方法</a></li>
+  <li><a href="#method-步骤" id="toc-method-步骤" class="nav-link" data-scroll-target="#method-步骤">Method / 步骤</a></li>
+  <li><a href="#analysis-数据分析" id="toc-analysis-数据分析" class="nav-link" data-scroll-target="#analysis-数据分析">Analysis / 数据分析</a></li>
+  <li><a href="#uncertainties-and-improvements-uncertainty-与改进" id="toc-uncertainties-and-improvements-uncertainty-与改进" class="nav-link" data-scroll-target="#uncertainties-and-improvements-uncertainty-与改进">Uncertainties and improvements / uncertainty 与改进</a></li>
+  </ul></li>
+  <li><a href="#plane-polarisation-plane-polarisation" id="toc-plane-polarisation-plane-polarisation" class="nav-link" data-scroll-target="#plane-polarisation-plane-polarisation">2.3.5 Plane polarisation / plane polarisation</a>
+  <ul class="collapse">
+  <li><a href="#unpolarised-and-plane-polarised-light" id="toc-unpolarised-and-plane-polarised-light" class="nav-link" data-scroll-target="#unpolarised-and-plane-polarised-light">Unpolarised and plane-polarised light</a></li>
+  <li><a href="#polariser-and-analyser-polariser-与-analyser" id="toc-polariser-and-analyser-polariser-与-analyser" class="nav-link" data-scroll-target="#polariser-and-analyser-polariser-与-analyser">Polariser and analyser / polariser 与 analyser</a></li>
+  <li><a href="#why-polarisation-matters-polarisation-的意义" id="toc-why-polarisation-matters-polarisation-的意义" class="nav-link" data-scroll-target="#why-polarisation-matters-polarisation-的意义">Why polarisation matters / polarisation 的意义</a></li>
+  </ul></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#check-1-检查-1-refraction" id="toc-check-1-检查-1-refraction" class="nav-link" data-scroll-target="#check-1-检查-1-refraction">Check 1 / 检查 1 · Refraction</a></li>
+  <li><a href="#check-2-检查-2-angles" id="toc-check-2-检查-2-angles" class="nav-link" data-scroll-target="#check-2-检查-2-angles">Check 2 / 检查 2 · Angles</a></li>
+  <li><a href="#check-3-检查-3-snells-law" id="toc-check-3-检查-3-snells-law" class="nav-link" data-scroll-target="#check-3-检查-3-snells-law">Check 3 / 检查 3 · Snell’s law</a></li>
+  <li><a href="#check-4-检查-4-tir" id="toc-check-4-检查-4-tir" class="nav-link" data-scroll-target="#check-4-检查-4-tir">Check 4 / 检查 4 · TIR</a></li>
+  <li><a href="#check-5-检查-5-critical-angle" id="toc-check-5-检查-5-critical-angle" class="nav-link" data-scroll-target="#check-5-检查-5-critical-angle">Check 5 / 检查 5 · Critical angle</a></li>
+  <li><a href="#check-6-检查-6-polarisation" id="toc-check-6-检查-6-polarisation" class="nav-link" data-scroll-target="#check-6-检查-6-polarisation">Check 6 / 检查 6 · Polarisation</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试清单" id="toc-exam-checklist-考试清单" class="nav-link" data-scroll-target="#exam-checklist-考试清单">Exam checklist / 考试清单</a></li>
+  <li><a href="#source-note-资料说明" id="toc-source-note-资料说明" class="nav-link" data-scroll-target="#source-note-资料说明">Source note / 资料说明</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">2.3 Refraction, Reflection &amp; Polarisation</h1>
+<p class="subtitle lead">Refractive index, Snell’s law, total internal reflection and plane polarisation / refractive index、Snell’s law、total internal reflection 与 plane polarisation</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>describe reflection and refraction at a boundary;</li>
+<li>use refractive index equations and <strong>Snell’s law</strong>;</li>
+<li>explain <strong>critical angle</strong> and <strong>total internal reflection</strong>;</li>
+<li>plan an investigation to determine the refractive index of a transparent block;</li>
+<li>distinguish unpolarised light from plane-polarised light;</li>
+<li>explain why polarisation is evidence that light is a transverse wave。</li>
+</ul>
+<section id="the-big-picture-核心思路" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-big-picture-核心思路">The big picture / 核心思路</h3>
+<p>Light 到达 two media 的 boundary 时，能量可以被 reflected、refracted 或部分 transmitted。判断 ray path 的关键是比较两个 media 的 <strong>refractive index</strong>：</p>
+<p><span class="math display">\[
+\text{boundary}
+\rightarrow
+\text{change in speed and wavelength}
+\rightarrow
+\text{change in direction}
+\rightarrow
+\text{reflection / refraction / TIR}
+\]</span></p>
+<p>Polarisation 则从另一个角度检验 wave model：只有 <strong>transverse wave</strong> 才能被限制到某一个 oscillation direction。</p>
+<p><span class="tag">Refraction</span> <span class="tag">Snell’s law</span> <span class="tag">Critical angle</span> <span class="tag">Total internal reflection</span> <span class="tag">Polarisation</span></p>
+</section>
+</section>
+<section id="reflection-and-refraction-reflection-与-refraction" class="level2">
+<h2 class="anchored" data-anchor-id="reflection-and-refraction-reflection-与-refraction">2.3.1 Reflection and refraction / reflection 与 refraction</h2>
+<section id="reflection-reflection-定律" class="level3">
+<h3 class="anchored" data-anchor-id="reflection-reflection-定律">Reflection / reflection 定律</h3>
+<p>当 ray 到达 boundary 并返回原 medium 时，发生 <strong>reflection</strong>。Angles 必须从 <strong>normal</strong> 测量，而不是从 surface 测量：</p>
+<p><span class="math display">\[
+\boxed{\text{angle of incidence}=\text{angle of reflection}}
+\]</span></p>
+<p>通常记为 <span class="math inline">\(i=r\)</span>。The incident ray、reflected ray 和 normal lie in the same plane。</p>
+</section>
+<section id="refraction-refraction" class="level3">
+<h3 class="anchored" data-anchor-id="refraction-refraction">Refraction / refraction</h3>
+<p>当 light 从一个 medium 进入另一个 medium 时，wave speed 改变，传播方向一般也会改变，这称为 <strong>refraction</strong>。</p>
+<ul>
+<li>从 low refractive index medium 进入 high refractive index medium：ray bends <strong>towards the normal</strong>；</li>
+<li>从 high refractive index medium 进入 low refractive index medium：ray bends <strong>away from the normal</strong>；</li>
+<li>若 ray 沿 normal 入射，direction 不变，但 speed 和 wavelength 仍然可能改变。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/refraction-reflection-polarisation/refraction-diagram.png" class="img-fluid" alt="Original independently extracted diagram showing light bending towards or away from the normal during refraction"></p>
+<p>Angles of incidence 和 refraction 都从 normal 测量；不要从 boundary surface 量角度。</p>
+</div>
+<p>在 boundary 两侧，<strong>frequency 不变</strong>，因为它由 source 决定；但 speed 与 wavelength 会改变：</p>
+<p><span class="math display">\[
+v=f\lambda.
+\]</span></p>
+<p>因此，若 light 进入 a medium with higher refractive index：<span class="math inline">\(v\)</span> 减小、<span class="math inline">\(f\)</span> 不变、<span class="math inline">\(\lambda\)</span> 减小。</p>
+</section>
+</section>
+<section id="refractive-index-and-snells-law-refractive-index-与-snells-law" class="level2">
+<h2 class="anchored" data-anchor-id="refractive-index-and-snells-law-refractive-index-与-snells-law">2.3.2 Refractive index and Snell’s law / refractive index 与 Snell’s law</h2>
+<section id="absolute-refractive-index-absolute-refractive-index" class="level3">
+<h3 class="anchored" data-anchor-id="absolute-refractive-index-absolute-refractive-index">Absolute refractive index / absolute refractive index</h3>
+<p>某 medium 的 absolute refractive index 定义为 vacuum 中 light speed 与该 medium 中 speed 的比值：</p>
+<p><span class="math display">\[
+\boxed{n=\frac{c}{v}}
+\]</span></p>
+<p>其中 <span class="math inline">\(c=3.00\times10^8\ \mathrm{m\,s^{-1}}\)</span>。Refractive index <span class="math inline">\(n\)</span> 没有 unit。<span class="math inline">\(n\)</span> 越大，medium 中的 light speed 越小。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/refraction-reflection-polarisation/refractive-index-equation.png" class="img-fluid" alt="Original independently extracted equation defining refractive index as c divided by v"></p>
+</div>
+<p>若 ray 从 medium 1 进入 medium 2，Snell’s law 为：</p>
+<p><span class="math display">\[
+\boxed{n_1\sin\theta_1=n_2\sin\theta_2}
+\]</span></p>
+<p>其中 <span class="math inline">\(\theta_1\)</span>、<span class="math inline">\(\theta_2\)</span> 都是相对于 normal 的 angles。也可以写成：</p>
+<p><span class="math display">\[
+\frac{\sin\theta_1}{\sin\theta_2}=\frac{n_2}{n_1}=\frac{v_1}{v_2}.
+\]</span></p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/refraction-reflection-polarisation/snells-law-diagram.png" class="img-fluid" alt="Original independently extracted diagram showing Snell's law at a boundary between two materials"></p>
+<p>先确定 ray 的方向与各 medium 的 refractive index，再决定 ray bends towards 还是 away from the normal。</p>
+</div>
+</section>
+<section id="worked-example-例题-finding-an-angle-of-refraction" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-finding-an-angle-of-refraction">Worked example / 例题 · Finding an angle of refraction</h3>
+<p>Light 从 air（<span class="math inline">\(n_1=1.00\)</span>）进入 glass（<span class="math inline">\(n_2=1.50\)</span>），angle of incidence 是 <span class="math inline">\(40^\circ\)</span>。求 angle of refraction。</p>
+<p><span class="math display">\[
+n_1\sin\theta_1=n_2\sin\theta_2
+\]</span></p>
+<p><span class="math display">\[
+\sin\theta_2=\frac{1.00\sin40^\circ}{1.50}=0.4285
+\]</span></p>
+<p><span class="math display">\[
+\theta_2=\sin^{-1}(0.4285)\approx25.4^\circ.
+\]</span></p>
+<p>Angle 变小，符合 light 进入 higher refractive index medium 时 bends towards the normal。</p>
+</section>
+<section id="glass-block-rectangular-block-中的-lateral-displacement" class="level3">
+<h3 class="anchored" data-anchor-id="glass-block-rectangular-block-中的-lateral-displacement">Glass block / rectangular block 中的 lateral displacement</h3>
+<p>如果 ray 进入并离开 two parallel faces 的 rectangular glass block：</p>
+<ul>
+<li>emergent ray 与 incident ray 平行；</li>
+<li>但 emergent ray 相对于原路径发生 <strong>lateral displacement</strong>；</li>
+<li>进入与离开时 frequency 始终不变，回到 air 后 speed 和 wavelength 恢复。</li>
+</ul>
+</section>
+</section>
+<section id="critical-angle-and-total-internal-reflection-critical-angle-与-tir" class="level2">
+<h2 class="anchored" data-anchor-id="critical-angle-and-total-internal-reflection-critical-angle-与-tir">2.3.3 Critical angle and total internal reflection / critical angle 与 TIR</h2>
+<section id="critical-angle-critical-angle" class="level3">
+<h3 class="anchored" data-anchor-id="critical-angle-critical-angle">Critical angle / critical angle</h3>
+<p>当 light 从 optically denser medium（<span class="math inline">\(n_1\)</span> 较大）射向 optically less dense medium（<span class="math inline">\(n_2\)</span> 较小）时，随着 angle of incidence 增大，refracted ray 会逐渐靠近 boundary。当 refracted ray 沿 boundary 传播，即 <span class="math inline">\(\theta_2=90^\circ\)</span>，incident angle 称为 <strong>critical angle <span class="math inline">\(C\)</span></strong>。</p>
+<p>由 Snell’s law：</p>
+<p><span class="math display">\[
+n_1\sin C=n_2\sin90^\circ=n_2
+\]</span></p>
+<p>所以：</p>
+<p><span class="math display">\[
+\boxed{\sin C=\frac{n_2}{n_1}}
+\qquad(n_1&gt;n_2).
+\]</span></p>
+<p>如果 less dense medium 是 air，<span class="math inline">\(n_2\approx1\)</span>：</p>
+<p><span class="math display">\[
+\boxed{\sin C=\frac{1}{n}}.
+\]</span></p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/refraction-reflection-polarisation/critical-angle-example.png" class="img-fluid" alt="Original independently extracted diagram showing refraction in a glass cube and a critical-angle calculation"></p>
+<p>Critical angle 只适用于 light 从 higher <span class="math inline">\(n\)</span> medium 射向 lower <span class="math inline">\(n\)</span> medium；不能随意对任意 boundary 使用 <span class="math inline">\(\sin C=1/n\)</span>。</p>
+</div>
+<div class="knowledge-figure">
+<p><img src="assets/notes/refraction-reflection-polarisation/critical-angle-equation.png" class="img-fluid" alt="Original independently extracted equation relating critical angle to refractive index"></p>
+</div>
+</section>
+<section id="total-internal-reflection-total-internal-reflection" class="level3">
+<h3 class="anchored" data-anchor-id="total-internal-reflection-total-internal-reflection">Total internal reflection / total internal reflection</h3>
+<p>当以下两个条件同时满足时，发生 <strong>total internal reflection (TIR)</strong>：</p>
+<ol type="1">
+<li>light travels from a higher refractive index medium to a lower refractive index medium；</li>
+<li>angle of incidence <span class="math inline">\(i&gt;C\)</span>。</li>
+</ol>
+<p>三种情况要区分：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 57%">
+<col style="width: 42%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Incident angle</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;"><span class="math inline">\(i&lt;C\)</span></td>
+<td>refraction into the second medium，通常伴随 partial reflection</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;"><span class="math inline">\(i=C\)</span></td>
+<td>refracted ray travels along the boundary</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;"><span class="math inline">\(i&gt;C\)</span></td>
+<td>no refracted ray，全部 reflected back inside the denser medium</td>
+</tr>
+</tbody>
+</table>
+<div class="knowledge-figure">
+<p><img src="assets/notes/refraction-reflection-polarisation/critical-angle-diagram.png" class="img-fluid" alt="Original independently extracted diagram showing refraction, critical angle and total internal reflection"></p>
+</div>
+<div class="knowledge-figure">
+<p><img src="assets/notes/refraction-reflection-polarisation/total-internal-reflection.png" class="img-fluid" alt="Original independently extracted diagram showing critical angle and total internal reflection in water"></p>
+<p>在 TIR 中，reflection 仍然遵守 <span class="math inline">\(i=r\)</span>；变化的是没有 transmitted refracted ray。</p>
+</div>
+</section>
+<section id="applications-applications" class="level3">
+<h3 class="anchored" data-anchor-id="applications-applications">Applications / applications</h3>
+<p>TIR 的应用包括：</p>
+<ul>
+<li>optical fibres：light 在 glass core 内多次 TIR，用于 telecommunications 和 endoscopy；</li>
+<li>prisms：利用适当的 angles 让 light 发生 TIR，替代 mirrors；</li>
+<li>binoculars、periscopes 和其他 optical instruments。</li>
+</ul>
+</section>
+</section>
+<section id="measuring-refractive-index-测量-refractive-index" class="level2">
+<h2 class="anchored" data-anchor-id="measuring-refractive-index-测量-refractive-index">2.3.4 Measuring refractive index / 测量 refractive index</h2>
+<section id="core-practical-method-实验方法" class="level3">
+<h3 class="anchored" data-anchor-id="core-practical-method-实验方法">Core practical method / 实验方法</h3>
+<p>可以使用 ray tracing 测量透明 glass 或 Perspex block 的 refractive index。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/refraction-reflection-polarisation/refractive-index-practical.png" class="img-fluid" alt="Original independently extracted apparatus diagram for measuring refractive index of a transparent block"></p>
+<p>在 paper 上固定 block，描出 block boundary 和 incident/emergent rays，再移走 block 画出 normal 和 refracted ray。</p>
+</div>
+</section>
+<section id="method-步骤" class="level3">
+<h3 class="anchored" data-anchor-id="method-步骤">Method / 步骤</h3>
+<ol type="1">
+<li>将 transparent block 放在 paper 上，沿 block 边缘描线。</li>
+<li>画一条 incident ray，并标出 point of incidence；画 normal。</li>
+<li>用 ray box 或 narrow light beam 通过 block，沿 incident ray 和 emergent ray 标记若干 points。</li>
+<li>移走 block，连接 marks 画出 refracted ray。</li>
+<li>用 protractor 测量 <span class="math inline">\(i\)</span> 和 <span class="math inline">\(r\)</span>，不要从 block surface 测量。</li>
+<li>对多个 incident angles 重复测量，每个 angle 至少 repeat 并取 mean。</li>
+</ol>
+</section>
+<section id="analysis-数据分析" class="level3">
+<h3 class="anchored" data-anchor-id="analysis-数据分析">Analysis / 数据分析</h3>
+<p>若 light 从 air 进入 block，<span class="math inline">\(n_1\approx1\)</span>：</p>
+<p><span class="math display">\[
+n=\frac{\sin i}{\sin r}.
+\]</span></p>
+<p>可以直接对每一组 readings 计算 <span class="math inline">\(n\)</span>，再取 mean；也可以画：</p>
+<p><span class="math display">\[
+\sin i\ \text{against}\ \sin r.
+\]</span></p>
+<p>由</p>
+<p><span class="math display">\[
+\sin i=n\sin r
+\]</span></p>
+<p>可知 straight-line graph 的 gradient 是 refractive index <span class="math inline">\(n\)</span>。若把 <span class="math inline">\(\sin r\)</span> 画 against <span class="math inline">\(\sin i\)</span>，gradient 则是 <span class="math inline">\(1/n\)</span>，轴的选择必须写清楚。</p>
+</section>
+<section id="uncertainties-and-improvements-uncertainty-与改进" class="level3">
+<h3 class="anchored" data-anchor-id="uncertainties-and-improvements-uncertainty-与改进">Uncertainties and improvements / uncertainty 与改进</h3>
+<ul>
+<li>ray 的宽度使 exact path 不易确定；使用 narrow beam 并在 ray 上标记多个 points；</li>
+<li>protractor 的 resolution 限制 angle readings；尽量扩大 angle range，但避免 ray 接近 block edge；</li>
+<li>block 放回原位置会产生 alignment error；沿边缘仔细描线并固定 block；</li>
+<li>对同一 angle repeat readings，取 mean，并报告 graph gradient 的 uncertainty。</li>
+</ul>
+</section>
+</section>
+<section id="plane-polarisation-plane-polarisation" class="level2">
+<h2 class="anchored" data-anchor-id="plane-polarisation-plane-polarisation">2.3.5 Plane polarisation / plane polarisation</h2>
+<section id="unpolarised-and-plane-polarised-light" class="level3">
+<h3 class="anchored" data-anchor-id="unpolarised-and-plane-polarised-light">Unpolarised and plane-polarised light</h3>
+<p>Light 是 transverse electromagnetic wave，electric field oscillation direction 垂直于 propagation direction。</p>
+<ul>
+<li><strong>Unpolarised light</strong>：electric field 在多个 perpendicular directions 随机 oscillate；</li>
+<li><strong>Plane-polarised light</strong>：electric field 只在一个固定 transverse direction oscillate。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/refraction-reflection-polarisation/polarisation-directions.png" class="img-fluid" alt="Original independently extracted diagram comparing unpolarised and vertically or horizontally polarised light"></p>
+<p>Polarisation 只限制 oscillation direction，并不改变 wave 的 propagation direction。</p>
+</div>
+</section>
+<section id="polariser-and-analyser-polariser-与-analyser" class="level3">
+<h3 class="anchored" data-anchor-id="polariser-and-analyser-polariser-与-analyser">Polariser and analyser / polariser 与 analyser</h3>
+<p>A <strong>polariser</strong> 只允许某一 direction 的 oscillations 通过，使 unpolarised light 变为 plane-polarised light。第二个 polariser 可以作为 <strong>analyser</strong>：</p>
+<ul>
+<li>transmission axes parallel：light transmission maximum；</li>
+<li>axes perpendicular，即 analyser rotated <span class="math inline">\(90^\circ\)</span>：理想情况下 no light transmitted；</li>
+<li>intermediate angle：transmitted intensity 位于 maximum 与 zero 之间。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/refraction-reflection-polarisation/polarising-filters.png" class="img-fluid" alt="Original independently extracted diagram showing a polariser and the effect of rotating it by 90 degrees"></p>
+<p>第二个 filter 的 transmission axis 决定有多少 amplitude component 可以通过。</p>
+</div>
+</section>
+<section id="why-polarisation-matters-polarisation-的意义" class="level3">
+<h3 class="anchored" data-anchor-id="why-polarisation-matters-polarisation-的意义">Why polarisation matters / polarisation 的意义</h3>
+<p>Longitudinal waves 的 oscillations 只能沿 propagation direction，因此不能通过普通 polariser 被限制到某一个 perpendicular direction。Light 可以被 polarised，是 light 具有 transverse nature 的 evidence。</p>
+</section>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="check-1-检查-1-refraction" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-1-检查-1-refraction">Check 1 / 检查 1 · Refraction</h3>
+<p>What happens to speed, frequency and wavelength when light enters a medium with higher refractive index?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Speed decreases，frequency stays constant，wavelength decreases because <span class="math inline">\(v=f\lambda\)</span>。
+</details>
+</section>
+<section id="check-2-检查-2-angles" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-2-检查-2-angles">Check 2 / 检查 2 · Angles</h3>
+<p>From where should angles of incidence and refraction be measured?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+From the normal to the boundary，not from the surface。
+</details>
+</section>
+<section id="check-3-检查-3-snells-law" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-3-检查-3-snells-law">Check 3 / 检查 3 · Snell’s law</h3>
+<p>Write Snell’s law for a ray travelling from medium 1 to medium 2。</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[n_1\sin\theta_1=n_2\sin\theta_2.\]</span>
+</details>
+</section>
+<section id="check-4-检查-4-tir" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-4-检查-4-tir">Check 4 / 检查 4 · TIR</h3>
+<p>What two conditions are needed for total internal reflection?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Light must travel from higher <span class="math inline">\(n\)</span> to lower <span class="math inline">\(n\)</span>，and <span class="math inline">\(i&gt;C\)</span>。
+</details>
+</section>
+<section id="check-5-检查-5-critical-angle" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-5-检查-5-critical-angle">Check 5 / 检查 5 · Critical angle</h3>
+<p>For a glass-air boundary with <span class="math inline">\(n=1.50\)</span>，what is the approximate critical angle?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[C=\sin^{-1}\left(\frac{1}{1.50}\right)\approx41.8^\circ.\]</span>
+</details>
+</section>
+<section id="check-6-检查-6-polarisation" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-6-检查-6-polarisation">Check 6 / 检查 6 · Polarisation</h3>
+<p>Why does polarisation show that light is a transverse wave?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Only transverse waves have oscillations that can be restricted to one direction perpendicular to the direction of propagation。
+</details>
+</section>
+</section>
+<section id="exam-checklist-考试清单" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试清单">Exam checklist / 考试清单</h2>
+<ul>
+<li>所有 angles 都从 <strong>normal</strong> 测量，并在 diagram 上画出 normal。</li>
+<li>Refraction 改变 speed 和 wavelength，但 source frequency 不变。</li>
+<li>使用 Snell’s law 时明确 <span class="math inline">\(n_1, n_2, \theta_1, \theta_2\)</span> 的对应 medium。</li>
+<li><span class="math inline">\(\sin C=n_2/n_1\)</span> 只在 higher <span class="math inline">\(n\)</span> 到 lower <span class="math inline">\(n\)</span> 的 direction 使用。</li>
+<li>TIR 必须同时满足 direction 条件和 <span class="math inline">\(i&gt;C\)</span>；<span class="math inline">\(i=C\)</span> 只是 refracted ray 沿 boundary。</li>
+<li>Practical graph 的 gradient 要和坐标轴顺序一致：<span class="math inline">\(\sin i\)</span> against <span class="math inline">\(\sin r\)</span> 的 gradient 是 <span class="math inline">\(n\)</span>。</li>
+<li>Polariser 的 transmission axis parallel 时 transmission maximum，perpendicular 时 idealised transmission zero。</li>
+</ul>
+</section>
+<section id="source-note-资料说明" class="level2">
+<h2 class="anchored" data-anchor-id="source-note-资料说明">Source note / 资料说明</h2>
+<p>本页依据 <code>2. Waves - Electricity.pdf</code> 中 <strong>Refraction, Reflection &amp; Polarisation</strong>（PDF pp.45–58）整理。页面中的 diagrams 均从原始 PDF 独立提取并保存为可单独引用的 PNG；正文以中文解释，专业词汇保留 English。</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./interference-stationary-waves.html" class="pagination-link" aria-label="2.2 Interference &amp; Stationary Waves">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">2.2 Interference &amp; Stationary Waves</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./waves-electrons-photons.html" class="pagination-link" aria-label="2.4 Waves, Electrons &amp; Photons">
+        <span class="nav-page-text">2.4 Waves, Electrons &amp; Photons</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

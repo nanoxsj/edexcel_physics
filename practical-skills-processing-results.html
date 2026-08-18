@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3.3 Practical Skills III: Processing Results – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./momentum-and-impulse.html" rel="next">
+<link href="./practical-skills-implementation-measurements.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./practical-skills-processing-results.html">3.3 Practical Skills III: Processing Results</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">学习首页</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./force-and-momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Force &amp; Momentum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./moments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Moments</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-energy-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Work, Energy &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./density-upthrust-viscous-drag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.5 Density, Upthrust &amp; Viscous Drag</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./stretching-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.6 Stretching Materials</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./transverse-longitudinal-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Transverse &amp; Longitudinal Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./interference-stationary-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Interference &amp; Stationary Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refraction-reflection-polarisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Refraction, Reflection &amp; Polarisation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./waves-electrons-photons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.4 Waves, Electrons &amp; Photons</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./photoelectric-atomic-spectra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./current-potential-resistance-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.6 Current, Potential Difference, Resistance &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resistance-resistivity-potential-dividers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./emf-modelling-resistance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.8 E.M.F &amp; Modelling Resistance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning-i.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.1 Practical Skills I: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation-measurements.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.2 Practical Skills II: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-processing-results.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">3.3 Practical Skills III: Processing Results</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cosmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.10 Cosmology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Practical Skills: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Practical Skills: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Practical Skills: Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-processing-chain-processing-的主线" id="toc-the-processing-chain-processing-的主线" class="nav-link" data-scroll-target="#the-processing-chain-processing-的主线">The processing chain / processing 的主线</a></li>
+  </ul></li>
+  <li><a href="#calculations-using-experimental-data-用-experimental-data-做-calculations" id="toc-calculations-using-experimental-data-用-experimental-data-做-calculations" class="nav-link" data-scroll-target="#calculations-using-experimental-data-用-experimental-data-做-calculations">3.3.1 Calculations using experimental data / 用 experimental data 做 calculations</a>
+  <ul class="collapse">
+  <li><a href="#process-raw-readings-first-先处理-raw-readings" id="toc-process-raw-readings-first-先处理-raw-readings" class="nav-link" data-scroll-target="#process-raw-readings-first-先处理-raw-readings">Process raw readings first / 先处理 raw readings</a></li>
+  <li><a href="#derived-quantities-derived-quantities" id="toc-derived-quantities-derived-quantities" class="nav-link" data-scroll-target="#derived-quantities-derived-quantities">Derived quantities / derived quantities</a></li>
+  <li><a href="#worked-example-例题-average-and-resistance" id="toc-worked-example-例题-average-and-resistance" class="nav-link" data-scroll-target="#worked-example-例题-average-and-resistance">Worked example / 例题 · average and resistance</a></li>
+  </ul></li>
+  <li><a href="#plotting-graphs-plotting-graphs" id="toc-plotting-graphs-plotting-graphs" class="nav-link" data-scroll-target="#plotting-graphs-plotting-graphs">3.3.2 Plotting graphs / plotting graphs</a>
+  <ul class="collapse">
+  <li><a href="#scale-and-plotting-points-scale-与-plotting" id="toc-scale-and-plotting-points-scale-与-plotting" class="nav-link" data-scroll-target="#scale-and-plotting-points-scale-与-plotting">Scale and plotting points / scale 与 plotting</a></li>
+  <li><a href="#gradient-and-intercept-gradient-与-intercept" id="toc-gradient-and-intercept-gradient-与-intercept" class="nav-link" data-scroll-target="#gradient-and-intercept-gradient-与-intercept">Gradient and intercept / gradient 与 intercept</a></li>
+  <li><a href="#finding-uncertainty-in-a-gradient-gradient-的-uncertainty" id="toc-finding-uncertainty-in-a-gradient-gradient-的-uncertainty" class="nav-link" data-scroll-target="#finding-uncertainty-in-a-gradient-gradient-的-uncertainty">Finding uncertainty in a gradient / gradient 的 uncertainty</a></li>
+  </ul></li>
+  <li><a href="#using-units-correctly-正确使用-units" id="toc-using-units-correctly-正确使用-units" class="nav-link" data-scroll-target="#using-units-correctly-正确使用-units">3.3.3 Using units correctly / 正确使用 units</a>
+  <ul class="collapse">
+  <li><a href="#si-base-units-si-base-units" id="toc-si-base-units-si-base-units" class="nav-link" data-scroll-target="#si-base-units-si-base-units">SI base units / SI base units</a></li>
+  <li><a href="#prefixes-prefixes" id="toc-prefixes-prefixes" class="nav-link" data-scroll-target="#prefixes-prefixes">Prefixes / prefixes</a></li>
+  <li><a href="#dimensional-check-dimensional-check" id="toc-dimensional-check-dimensional-check" class="nav-link" data-scroll-target="#dimensional-check-dimensional-check">Dimensional check / dimensional check</a></li>
+  </ul></li>
+  <li><a href="#identifying-graphical-relationships-从-graph-识别-relationship" id="toc-identifying-graphical-relationships-从-graph-识别-relationship" class="nav-link" data-scroll-target="#identifying-graphical-relationships-从-graph-识别-relationship">3.3.4 Identifying graphical relationships / 从 graph 识别 relationship</a>
+  <ul class="collapse">
+  <li><a href="#linearising-a-relationship-linearising" id="toc-linearising-a-relationship-linearising" class="nav-link" data-scroll-target="#linearising-a-relationship-linearising">Linearising a relationship / linearising</a></li>
+  <li><a href="#exponential-and-decay-data-exponential-与-decay-data" id="toc-exponential-and-decay-data-exponential-与-decay-data" class="nav-link" data-scroll-target="#exponential-and-decay-data-exponential-与-decay-data">Exponential and decay data / exponential 与 decay data</a></li>
+  </ul></li>
+  <li><a href="#interpreting-graphs-interpreting-graphs" id="toc-interpreting-graphs-interpreting-graphs" class="nav-link" data-scroll-target="#interpreting-graphs-interpreting-graphs">3.3.5 Interpreting graphs / interpreting graphs</a></li>
+  <li><a href="#reducing-errors-reducing-errors" id="toc-reducing-errors-reducing-errors" class="nav-link" data-scroll-target="#reducing-errors-reducing-errors">3.3.6 Reducing errors / reducing errors</a>
+  <ul class="collapse">
+  <li><a href="#random-error-random-error" id="toc-random-error-random-error" class="nav-link" data-scroll-target="#random-error-random-error">Random error / random error</a></li>
+  <li><a href="#systematic-error-systematic-error" id="toc-systematic-error-systematic-error" class="nav-link" data-scroll-target="#systematic-error-systematic-error">Systematic error / systematic error</a></li>
+  </ul></li>
+  <li><a href="#suggesting-improvements-suggesting-improvements" id="toc-suggesting-improvements-suggesting-improvements" class="nav-link" data-scroll-target="#suggesting-improvements-suggesting-improvements">3.3.7 Suggesting improvements / suggesting improvements</a></li>
+  <li><a href="#uncertainties-uncertainties" id="toc-uncertainties-uncertainties" class="nav-link" data-scroll-target="#uncertainties-uncertainties">3.3.8 Uncertainties / uncertainties</a>
+  <ul class="collapse">
+  <li><a href="#absolute-fractional-and-percentage-uncertainty" id="toc-absolute-fractional-and-percentage-uncertainty" class="nav-link" data-scroll-target="#absolute-fractional-and-percentage-uncertainty">Absolute, fractional and percentage uncertainty</a></li>
+  <li><a href="#uncertainty-propagation-uncertainty-propagation" id="toc-uncertainty-propagation-uncertainty-propagation" class="nav-link" data-scroll-target="#uncertainty-propagation-uncertainty-propagation">Uncertainty propagation / uncertainty propagation</a></li>
+  <li><a href="#uncertainty-in-graph-derived-quantities-graph-derived-quantities-的-uncertainty" id="toc-uncertainty-in-graph-derived-quantities-graph-derived-quantities-的-uncertainty" class="nav-link" data-scroll-target="#uncertainty-in-graph-derived-quantities-graph-derived-quantities-的-uncertainty">Uncertainty in graph-derived quantities / graph-derived quantities 的 uncertainty</a></li>
+  </ul></li>
+  <li><a href="#worked-processing-example-综合-processing-例题" id="toc-worked-processing-example-综合-processing-例题" class="nav-link" data-scroll-target="#worked-processing-example-综合-processing-例题">Worked processing example / 综合 processing 例题</a>
+  <ul class="collapse">
+  <li><a href="#processing-处理步骤" id="toc-processing-处理步骤" class="nav-link" data-scroll-target="#processing-处理步骤">Processing / 处理步骤</a></li>
+  <li><a href="#interpretation-interpretation" id="toc-interpretation-interpretation" class="nav-link" data-scroll-target="#interpretation-interpretation">Interpretation / interpretation</a></li>
+  </ul></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#gradient" id="toc-gradient" class="nav-link" data-scroll-target="#gradient">1. Gradient</a></li>
+  <li><a href="#units" id="toc-units" class="nav-link" data-scroll-target="#units">2. Units</a></li>
+  <li><a href="#relationship" id="toc-relationship" class="nav-link" data-scroll-target="#relationship">3. Relationship</a></li>
+  <li><a href="#propagation" id="toc-propagation" class="nav-link" data-scroll-target="#propagation">4. Propagation</a></li>
+  <li><a href="#improvement" id="toc-improvement" class="nav-link" data-scroll-target="#improvement">5. Improvement</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试-checklist" id="toc-exam-checklist-考试-checklist" class="nav-link" data-scroll-target="#exam-checklist-考试-checklist">Exam checklist / 考试 checklist</a>
+  <ul class="collapse">
+  <li><a href="#source-note-来源说明" id="toc-source-note-来源说明" class="nav-link" data-scroll-target="#source-note-来源说明">Source note / 来源说明</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">3.3 Practical Skills III: Processing Results</h1>
+<p class="subtitle lead">Calculations, graphs, units, relationships, error reduction and uncertainty / calculations、graphs、units、errors 与 uncertainty</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>process raw readings into means, derived quantities and useful data tables;</li>
+<li>plot a graph with correct axes, scale, units, points and line of best fit;</li>
+<li>calculate and interpret a <strong>gradient</strong> and <strong>intercept</strong>;</li>
+<li>use SI base units and derived units consistently;</li>
+<li>linearise relationships using reciprocals, powers or logarithms;</li>
+<li>identify errors and suggest practical improvements;</li>
+<li>calculate absolute, fractional and percentage uncertainty, including uncertainty propagation.</li>
+</ul>
+<section id="the-processing-chain-processing-的主线" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-processing-chain-processing-的主线">The processing chain / processing 的主线</h3>
+<p>原始 data 只有经过透明、可重复的处理，才可以支持一个 physical conclusion：</p>
+<p><span class="math display">\[
+\text{raw readings}
+\rightarrow \text{mean / derived quantity}
+\rightarrow \text{graph}
+\rightarrow \text{gradient or intercept}
+\rightarrow \text{physical constant}
+\rightarrow \text{uncertainty and conclusion}.
+\]</span></p>
+<p>每一步都要保留 units、appropriate significant figures 和 calculation method。不要让 graph 或 calculator 输出制造出超过原始 apparatus precision 的“虚假精度”。</p>
+<p><span class="tag">Calculations</span> <span class="tag">Graphs</span> <span class="tag">SI units</span> <span class="tag">Gradient</span> <span class="tag">Uncertainty</span></p>
+</section>
+</section>
+<section id="calculations-using-experimental-data-用-experimental-data-做-calculations" class="level2">
+<h2 class="anchored" data-anchor-id="calculations-using-experimental-data-用-experimental-data-做-calculations">3.3.1 Calculations using experimental data / 用 experimental data 做 calculations</h2>
+<section id="process-raw-readings-first-先处理-raw-readings" class="level3">
+<h3 class="anchored" data-anchor-id="process-raw-readings-first-先处理-raw-readings">Process raw readings first / 先处理 raw readings</h3>
+<p>对每个 condition，先保留 individual readings，再计算 mean：</p>
+<p><span class="math display">\[
+\bar{x}=\frac{x_1+x_2+\cdots+x_n}{n}.
+\]</span></p>
+<p>如果实验测量 voltage 和 current，则可以由 Ohm’s law 的形式求 resistance：</p>
+<p><span class="math display">\[
+R=\frac{V}{I}.
+\]</span></p>
+<p>建议在 data table 中同时保留 <span class="math inline">\(V\)</span>、<span class="math inline">\(I\)</span>、<span class="math inline">\(\bar I\)</span> 和 <span class="math inline">\(R\)</span>，并把 units 写在 headings 中。计算时应使用 unrounded intermediate values，最后一步才按 data precision round。</p>
+</section>
+<section id="derived-quantities-derived-quantities" class="level3">
+<h3 class="anchored" data-anchor-id="derived-quantities-derived-quantities">Derived quantities / derived quantities</h3>
+<p>常见的 processing calculations 包括：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Equation</th>
+<th>Processing point</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Average time</td>
+<td><span class="math inline">\(\bar{t}=\frac{t_1+t_2+t_3}{3}\)</span></td>
+<td>先检查 anomalous reading，再决定是否重新测量。</td>
+</tr>
+<tr class="even">
+<td>Resistance</td>
+<td><span class="math inline">\(R=V/I\)</span></td>
+<td><span class="math inline">\(V\)</span> 与 <span class="math inline">\(I\)</span> 必须来自相同 operating condition。</td>
+</tr>
+<tr class="odd">
+<td>Density</td>
+<td><span class="math inline">\(\rho=m/V\)</span></td>
+<td>体积和质量的 units 必须 compatible。</td>
+</tr>
+<tr class="even">
+<td>Speed</td>
+<td><span class="math inline">\(v=s/t\)</span></td>
+<td>需要记录 distance 与 time 的 uncertainties。</td>
+</tr>
+<tr class="odd">
+<td>Young’s modulus</td>
+<td><span class="math inline">\(E=FL/(A\Delta L)\)</span></td>
+<td><span class="math inline">\(d\)</span> 的 uncertainty 会通过 <span class="math inline">\(A=\pi d^2/4\)</span> 传递。</td>
+</tr>
+<tr class="even">
+<td>Count rate</td>
+<td><span class="math inline">\(C=N/t\)</span></td>
+<td>若有 background，先按题目要求 subtract background count。</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="worked-example-例题-average-and-resistance" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-average-and-resistance">Worked example / 例题 · average and resistance</h3>
+<p>某一 wire length 下测得 current readings 为 <span class="math inline">\(1.34\ \mathrm{A}\)</span>、<span class="math inline">\(1.34\ \mathrm{A}\)</span> 和 <span class="math inline">\(1.35\ \mathrm{A}\)</span>，同时 potential difference 为 <span class="math inline">\(4.00\ \mathrm{V}\)</span>。</p>
+<p><span class="math display">\[
+\bar I=\frac{1.34+1.34+1.35}{3}=1.343\ldots\ \mathrm{A}
+\]</span></p>
+<p>用未 round 的 mean 计算：</p>
+<p><span class="math display">\[
+R=\frac{4.00}{1.343\ldots}=2.98\ \Omega\quad\text{(3 s.f.)}.
+\]</span></p>
+<p>如果 raw readings 只有 3 s.f.，不要把 final answer 写成 <span class="math inline">\(2.97845\ \Omega\)</span>。Calculator digits 不是 measurement precision。</p>
+</section>
+</section>
+<section id="plotting-graphs-plotting-graphs" class="level2">
+<h2 class="anchored" data-anchor-id="plotting-graphs-plotting-graphs">3.3.2 Plotting graphs / plotting graphs</h2>
+<p>Graph 的目的是让 relationship、trend、gradient、intercept 和 anomaly 可见。一个合格的 graph 应包括：</p>
+<ol type="1">
+<li>horizontal axis 放 independent variable，vertical axis 放 dependent variable；</li>
+<li>axes label 包含 quantity、symbol 和 unit，例如 <code>Length L / m</code>；</li>
+<li>scale 使用 equal intervals，并让 data occupy graph 的大部分区域；</li>
+<li>plot each point accurately；</li>
+<li>在 points 周围保留足够空间，必要时画 uncertainty bars；</li>
+<li>画一条代表 overall trend 的 <strong>line of best fit</strong>，不要逐点连接；</li>
+<li>标出明显 anomaly，但不能未经解释地删掉它。</li>
+</ol>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-analysis/graph-axes.png" class="img-fluid" alt="Independently extracted graph example showing correctly labelled resistance and length axes and a gradient construction"></p>
+<p>Axes 的 label 同时告诉读者 quantity、symbol 和 unit；graph 的 gradient 的 unit 由 vertical-axis unit 除以 horizontal-axis unit 得到。</p>
+</div>
+<section id="scale-and-plotting-points-scale-与-plotting" class="level3">
+<h3 class="anchored" data-anchor-id="scale-and-plotting-points-scale-与-plotting">Scale and plotting points / scale 与 plotting</h3>
+<p>合适的 scale 应：</p>
+<ul>
+<li>使用 1、2 或 5 等简单 subdivisions；</li>
+<li>让 graph 覆盖 page 的大部分，而不是把 points 压在角落；</li>
+<li>对每个 large square 保持相同 numerical interval；</li>
+<li>不要为了让 line 通过 origin 而强行改变 axis scale。</li>
+</ul>
+<p>如果 data points 有 spread，line of best fit 应使 points 大致均匀分布在 line 两侧。不要让 line 连接每一个 point，也不要因为某一个 point 偏离预期就自动把它移走。</p>
+</section>
+<section id="gradient-and-intercept-gradient-与-intercept" class="level3">
+<h3 class="anchored" data-anchor-id="gradient-and-intercept-gradient-与-intercept">Gradient and intercept / gradient 与 intercept</h3>
+<p>选取 line 上相距尽可能远的两个点，而不是只使用相邻 data points：</p>
+<p><span class="math display">\[
+\text{gradient}=\frac{\Delta y}{\Delta x}
+=\frac{y_2-y_1}{x_2-x_1}.
+\]</span></p>
+<p>如果 equation 可以写成 <span class="math inline">\(y=mx+c\)</span>，那么：</p>
+<ul>
+<li>gradient <span class="math inline">\(m\)</span> 对应 physical relationship 中的 coefficient；</li>
+<li>intercept <span class="math inline">\(c\)</span> 可能是 background、zero offset、initial value 或 physical constant；</li>
+<li>gradient 的 unit 是 <span class="math inline">\(y\)</span> 的 unit 除以 <span class="math inline">\(x\)</span> 的 unit。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-analysis/gradient-diagram.png" class="img-fluid" alt="Independently extracted graph diagram showing gradient as rise divided by run"></p>
+<p>gradient triangle 应画在 line of best fit 上，并使用较大的 rise 和 run，以降低读 graph 的 percentage error。</p>
+</div>
+</section>
+<section id="finding-uncertainty-in-a-gradient-gradient-的-uncertainty" class="level3">
+<h3 class="anchored" data-anchor-id="finding-uncertainty-in-a-gradient-gradient-的-uncertainty">Finding uncertainty in a gradient / gradient 的 uncertainty</h3>
+<p>如果题目要求估计 gradient uncertainty，可画 <strong>maximum gradient</strong> 与 <strong>minimum gradient</strong>：</p>
+<p><span class="math display">\[
+\Delta m=\frac{m_{\max}-m_{\min}}{2},
+\qquad
+\text{percentage uncertainty in }m
+=\frac{\Delta m}{m}\times100\%.
+\]</span></p>
+<p>maximum / minimum lines 必须仍然与 data 的 uncertainty bars 相容。不要把一条明显不符合数据的 line 当作 maximum gradient。</p>
+</section>
+</section>
+<section id="using-units-correctly-正确使用-units" class="level2">
+<h2 class="anchored" data-anchor-id="using-units-correctly-正确使用-units">3.3.3 Using units correctly / 正确使用 units</h2>
+<section id="si-base-units-si-base-units" class="level3">
+<h3 class="anchored" data-anchor-id="si-base-units-si-base-units">SI base units / SI base units</h3>
+<p>尽可能把 input quantities 转换为 <strong>SI base units</strong>，再代入 equation：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>SI unit</th>
+<th style="text-align: right;">Symbol</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Length</td>
+<td>metre</td>
+<td style="text-align: right;">m</td>
+</tr>
+<tr class="even">
+<td>Mass</td>
+<td>kilogram</td>
+<td style="text-align: right;">kg</td>
+</tr>
+<tr class="odd">
+<td>Time</td>
+<td>second</td>
+<td style="text-align: right;">s</td>
+</tr>
+<tr class="even">
+<td>Current</td>
+<td>ampere</td>
+<td style="text-align: right;">A</td>
+</tr>
+<tr class="odd">
+<td>Temperature</td>
+<td>kelvin</td>
+<td style="text-align: right;">K</td>
+</tr>
+<tr class="even">
+<td>Amount of substance</td>
+<td>mole</td>
+<td style="text-align: right;">mol</td>
+</tr>
+<tr class="odd">
+<td>Luminous intensity</td>
+<td>candela</td>
+<td style="text-align: right;">cd</td>
+</tr>
+</tbody>
+</table>
+<p>常见 derived units：</p>
+<p><span class="math display">\[
+\mathrm{N}=\mathrm{kg\,m\,s^{-2}},
+\qquad
+\mathrm{J}=\mathrm{kg\,m^2\,s^{-2}},
+\qquad
+\mathrm{W}=\mathrm{J\,s^{-1}},
+\]</span></p>
+<p><span class="math display">\[
+\mathrm{Pa}=\mathrm{N\,m^{-2}},
+\qquad
+\Omega=\mathrm{V\,A^{-1}}.
+\]</span></p>
+</section>
+<section id="prefixes-prefixes" class="level3">
+<h3 class="anchored" data-anchor-id="prefixes-prefixes">Prefixes / prefixes</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Prefix</th>
+<th style="text-align: right;">Symbol</th>
+<th style="text-align: right;">Factor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>kilo</td>
+<td style="text-align: right;">k</td>
+<td style="text-align: right;"><span class="math inline">\(10^3\)</span></td>
+</tr>
+<tr class="even">
+<td>mega</td>
+<td style="text-align: right;">M</td>
+<td style="text-align: right;"><span class="math inline">\(10^6\)</span></td>
+</tr>
+<tr class="odd">
+<td>milli</td>
+<td style="text-align: right;">m</td>
+<td style="text-align: right;"><span class="math inline">\(10^{-3}\)</span></td>
+</tr>
+<tr class="even">
+<td>micro</td>
+<td style="text-align: right;"><span class="math inline">\(\mu\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(10^{-6}\)</span></td>
+</tr>
+<tr class="odd">
+<td>nano</td>
+<td style="text-align: right;">n</td>
+<td style="text-align: right;"><span class="math inline">\(10^{-9}\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>例如 <span class="math inline">\(250\ \mathrm{mm}=0.250\ \mathrm{m}\)</span>，<span class="math inline">\(3.2\ \mathrm{k}\Omega=3.2\times10^3\ \Omega\)</span>。代入 equation 前要特别检查 <span class="math inline">\(\mathrm{cm^2}\)</span>、<span class="math inline">\(\mathrm{mm^2}\)</span> 和 <span class="math inline">\(\mathrm{cm^3}\)</span> 的 conversion；面积和体积的 prefix 会被平方或立方。</p>
+</section>
+<section id="dimensional-check-dimensional-check" class="level3">
+<h3 class="anchored" data-anchor-id="dimensional-check-dimensional-check">Dimensional check / dimensional check</h3>
+<p>把 equation 两边的 units 展开，可以发现 calculation 或 transcription error。例如：</p>
+<p><span class="math display">\[
+[v]=\frac{\mathrm{m}}{\mathrm{s}}=\mathrm{m\,s^{-1}},
+\qquad
+[R]=\frac{\mathrm{V}}{\mathrm{A}}=\Omega.
+\]</span></p>
+<p>如果 equation 左右两边的 dimensions 不一致，至少有一个 quantity、prefix 或 equation 被写错。</p>
+</section>
+</section>
+<section id="identifying-graphical-relationships-从-graph-识别-relationship" class="level2">
+<h2 class="anchored" data-anchor-id="identifying-graphical-relationships-从-graph-识别-relationship">3.3.4 Identifying graphical relationships / 从 graph 识别 relationship</h2>
+<p>先画原始 variables 的 graph，再观察 shape。常见 relationships 包括：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Relationship</th>
+<th>Original graph</th>
+<th>Linearising graph</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Direct proportion</td>
+<td><span class="math inline">\(y\)</span> against <span class="math inline">\(x\)</span> is a straight line through origin</td>
+<td>不需要 transform。</td>
+</tr>
+<tr class="even">
+<td>Linear with intercept</td>
+<td><span class="math inline">\(y\)</span> against <span class="math inline">\(x\)</span> is straight but not through origin</td>
+<td>gradient 为 coefficient，intercept 为 constant。</td>
+</tr>
+<tr class="odd">
+<td>Inverse proportion</td>
+<td><span class="math inline">\(y\propto1/x\)</span></td>
+<td>plot <span class="math inline">\(y\)</span> against <span class="math inline">\(1/x\)</span>。</td>
+</tr>
+<tr class="even">
+<td>Square relationship</td>
+<td><span class="math inline">\(y\propto x^2\)</span></td>
+<td>plot <span class="math inline">\(y\)</span> against <span class="math inline">\(x^2\)</span>。</td>
+</tr>
+<tr class="odd">
+<td>Square-root relationship</td>
+<td><span class="math inline">\(y\propto\sqrt{x}\)</span></td>
+<td>plot <span class="math inline">\(y\)</span> against <span class="math inline">\(\sqrt{x}\)</span>。</td>
+</tr>
+<tr class="even">
+<td>Exponential relationship</td>
+<td>curved graph</td>
+<td>plot <span class="math inline">\(\ln y\)</span> against <span class="math inline">\(x\)</span>，或按 model 选择 log transform。</td>
+</tr>
+</tbody>
+</table>
+<section id="linearising-a-relationship-linearising" class="level3">
+<h3 class="anchored" data-anchor-id="linearising-a-relationship-linearising">Linearising a relationship / linearising</h3>
+<p>如果理论 model 是：</p>
+<p><span class="math display">\[
+y=kx^2,
+\]</span></p>
+<p>则把 <span class="math inline">\(x^2\)</span> 放在 horizontal axis、<span class="math inline">\(y\)</span> 放在 vertical axis；line 的 gradient 就是 <span class="math inline">\(k\)</span>。若 model 是 <span class="math inline">\(y=k/x\)</span>，则 plot <span class="math inline">\(y\)</span> against <span class="math inline">\(1/x\)</span>。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-analysis/log-graph.png" class="img-fluid" alt="Independently extracted transformed graph illustrating how logarithmic scaling can linearise a decay relationship"></p>
+<p>Transformation 的目的不是让 graph 看起来漂亮，而是把 model 的 coefficient 变成可由 gradient 或 intercept 求出的 quantity。</p>
+</div>
+</section>
+<section id="exponential-and-decay-data-exponential-与-decay-data" class="level3">
+<h3 class="anchored" data-anchor-id="exponential-and-decay-data-exponential-与-decay-data">Exponential and decay data / exponential 与 decay data</h3>
+<p>Exponential decay 在 ordinary axes 上通常是 curve；如果取合适的 logarithm，可能变成 straight line。例如：</p>
+<p><span class="math display">\[
+N=N_0e^{-\lambda t}
+\quad\Rightarrow\quad
+\ln N=\ln N_0-\lambda t.
+\]</span></p>
+<p>plot <span class="math inline">\(\ln N\)</span> against <span class="math inline">\(t\)</span> 后，gradient 为 <span class="math inline">\(-\lambda\)</span>，intercept 为 <span class="math inline">\(\ln N_0\)</span>。使用 logarithm 前要确认 <span class="math inline">\(N\)</span> 为 positive，并在 table 中明确写出 transformed quantity 与 unit / dimension。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-analysis/linear-decay.png" class="img-fluid" alt="Independently extracted ordinary-axis graph showing percentage of nuclei remaining against number of half-lives"></p>
+<p>原始 decay curve 通过 half-life、gradient 或 logarithmic transformation 可以进一步分析；不要把 curved graph 误判为“没有 relationship”。</p>
+</div>
+</section>
+</section>
+<section id="interpreting-graphs-interpreting-graphs" class="level2">
+<h2 class="anchored" data-anchor-id="interpreting-graphs-interpreting-graphs">3.3.5 Interpreting graphs / interpreting graphs</h2>
+<p>按以下顺序解释 graph：</p>
+<ol type="1">
+<li><strong>Describe the trend</strong>：positive / negative、linear / curved、increasing gradient / decreasing gradient；</li>
+<li><strong>Use data</strong>：引用 graph 上的 points、range 或 gradient，而不是只写 “it increases”；</li>
+<li><strong>Connect to physics</strong>：说明 trend 与 equation、model 或 physical mechanism 的关系；</li>
+<li><strong>Use intercept</strong>：判断是否存在 background、zero error 或 initial condition；</li>
+<li><strong>Evaluate spread</strong>：指出 points 是否 close to line、是否有 anomaly 或大 uncertainty。</li>
+</ol>
+<p>例如，如果 <span class="math inline">\(R\)</span> against <span class="math inline">\(L\)</span> 是通过 origin 的 straight line：</p>
+<p><span class="math display">\[
+R=\frac{\rho L}{A}
+\quad\Rightarrow\quad
+\text{gradient}=\frac{\rho}{A}.
+\]</span></p>
+<p>因此 gradient 的 unit 应为 <span class="math inline">\(\Omega\ \mathrm{m^{-1}}\)</span>，乘以 area <span class="math inline">\(A\)</span> 后可求 resistivity <span class="math inline">\(\rho\)</span>。若 intercept 明显不为 zero，要检查 contact resistance、zero offset 或 model 的适用性。</p>
+</section>
+<section id="reducing-errors-reducing-errors" class="level2">
+<h2 class="anchored" data-anchor-id="reducing-errors-reducing-errors">3.3.6 Reducing errors / reducing errors</h2>
+<section id="random-error-random-error" class="level3">
+<h3 class="anchored" data-anchor-id="random-error-random-error">Random error / random error</h3>
+<p>减少 random error 的 practical actions：</p>
+<ul>
+<li>repeat readings，计算 mean；</li>
+<li>对 periodic timing 测量多个 cycles；</li>
+<li>使用更清楚的 fiducial marker 或 data logger；</li>
+<li>增加 total measured quantity，例如测量较长 distance 或较多 oscillations；</li>
+<li>选择更高 resolution 的 instrument，但仍需匹配 range。</li>
+</ul>
+</section>
+<section id="systematic-error-systematic-error" class="level3">
+<h3 class="anchored" data-anchor-id="systematic-error-systematic-error">Systematic error / systematic error</h3>
+<p>减少 systematic error 的 actions：</p>
+<ul>
+<li>start 前后进行 zero check；</li>
+<li>用 standard 或 known value 做 calibration；</li>
+<li>使用 set square、plumb line、spirit level 检查 alignment；</li>
+<li>固定 eye level 和 viewing position，避免 consistent parallax；</li>
+<li>switch off circuit 后重新接线，确保 circuit arrangement 正确；</li>
+<li>检查 temperature、background、contact resistance 等 control variables。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-analysis/precision-accuracy.png" class="img-fluid" alt="Independently extracted target diagrams comparing accuracy and precision"></p>
+<p>Precision 关注 readings 彼此接近；accuracy 关注 readings 接近 true value。重复测量可以提高 precision 的 estimate，但不能自动提高 accuracy。</p>
+</div>
+</section>
+</section>
+<section id="suggesting-improvements-suggesting-improvements" class="level2">
+<h2 class="anchored" data-anchor-id="suggesting-improvements-suggesting-improvements">3.3.7 Suggesting improvements / suggesting improvements</h2>
+<p>高质量 improvement 必须是 <strong>specific</strong>，并说明它降低哪一种 error 或改善哪一个 quantity。例如：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Observation / problem</th>
+<th>Improvement</th>
+<th>Expected effect</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Timing one oscillation</td>
+<td>time 10 complete oscillations and divide by 10</td>
+<td>减小 reaction-time 的 percentage effect。</td>
+</tr>
+<tr class="even">
+<td>Points occupy a narrow range</td>
+<td>extend independent variable over safe range</td>
+<td>更清楚地判断 gradient 或 non-linearity。</td>
+</tr>
+<tr class="odd">
+<td>Ruler reading changes with eye position</td>
+<td>use a fiducial marker / set square at fixed eye level</td>
+<td>减少 parallax error。</td>
+</tr>
+<tr class="even">
+<td>Line has non-zero intercept when it should pass origin</td>
+<td>zero the instrument and check calibration / contacts</td>
+<td>减少 systematic offset。</td>
+</tr>
+<tr class="odd">
+<td>Diameter uncertainty dominates final result</td>
+<td>use micrometer and measure several positions</td>
+<td>降低 diameter 的 percentage uncertainty，并检查 uniformity。</td>
+</tr>
+<tr class="even">
+<td>Manual readings fluctuate quickly</td>
+<td>use a data logger or digital sensor</td>
+<td>增加 sampling consistency，减少 observer timing error。</td>
+</tr>
+</tbody>
+</table>
+<p>不要写只会改变 precision 的 improvement 来解决 systematic error，也不要写 “use better equipment” 而不说明 equipment 如何更合适。</p>
+</section>
+<section id="uncertainties-uncertainties" class="level2">
+<h2 class="anchored" data-anchor-id="uncertainties-uncertainties">3.3.8 Uncertainties / uncertainties</h2>
+<section id="absolute-fractional-and-percentage-uncertainty" class="level3">
+<h3 class="anchored" data-anchor-id="absolute-fractional-and-percentage-uncertainty">Absolute, fractional and percentage uncertainty</h3>
+<p><strong>Absolute uncertainty</strong> 与 reading 使用相同 unit；<strong>fractional uncertainty</strong> 没有 unit；<strong>percentage uncertainty</strong> 是 fractional uncertainty 的百分数：</p>
+<p><span class="math display">\[
+\text{fractional uncertainty}
+=\frac{\Delta x}{x},
+\qquad
+\text{percentage uncertainty}
+=\frac{\Delta x}{x}\times100\%.
+\]</span></p>
+<p>对 analogue scale，常用 convention 是：</p>
+<p><span class="math display">\[
+\Delta x\approx\pm\frac{1}{2}(\text{smallest scale division}).
+\]</span></p>
+<p>对 digital instrument，通常按题目 convention 取 ±1 last displayed digit。对 repeated readings，若 readings 的 spread 反映 random variation，可以用：</p>
+<p><span class="math display">\[
+\Delta x\approx\pm\frac{x_{\max}-x_{\min}}{2}.
+\]</span></p>
+<p>若题目提供了明确 uncertainty，应优先使用题目数据。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-analysis/uncertainty-example.png" class="img-fluid" alt="Independently extracted analogue ammeter example showing a 1.6 mA reading, half-division absolute uncertainty and percentage uncertainty"></p>
+<p>例如 smallest division 为 <span class="math inline">\(0.2\ \mathrm{mA}\)</span>，reading 为 <span class="math inline">\(1.6\ \mathrm{mA}\)</span>，则 absolute uncertainty 可取 <span class="math inline">\(\pm0.1\ \mathrm{mA}\)</span>，percentage uncertainty 为 <span class="math inline">\(0.1/1.6\times100\%=6.25\%\)</span>。</p>
+</div>
+</section>
+<section id="uncertainty-propagation-uncertainty-propagation" class="level3">
+<h3 class="anchored" data-anchor-id="uncertainty-propagation-uncertainty-propagation">Uncertainty propagation / uncertainty propagation</h3>
+<p>对计算得到的 quantity：</p>
+<ul>
+<li><strong>addition / subtraction</strong>：absolute uncertainties add；</li>
+<li><strong>multiplication / division</strong>：percentage uncertainties add；</li>
+<li><strong>raising to a power</strong>：percentage uncertainty 乘以该 power。</li>
+</ul>
+<p>例如 <span class="math inline">\(v=s/t\)</span>：</p>
+<p><span class="math display">\[
+\frac{\Delta v}{v}
+=\frac{\Delta s}{s}+\frac{\Delta t}{t}.
+\]</span></p>
+<p>例如 <span class="math inline">\(A=\pi d^2/4\)</span>：</p>
+<p><span class="math display">\[
+\frac{\Delta A}{A}=2\frac{\Delta d}{d}.
+\]</span></p>
+<p>所以一个看似小的 diameter uncertainty，可能对 area、resistivity 或 Young’s modulus 造成较大的 percentage effect。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-analysis/percentage-uncertainty.png" class="img-fluid" alt="Independently extracted worked example showing percentage uncertainty propagation for a speed calculated from distance divided by time"></p>
+<p>先计算 fractional / percentage uncertainty，再乘回 result 得到 absolute uncertainty；最后按 appropriate significant figures 表达。</p>
+</div>
+</section>
+<section id="uncertainty-in-graph-derived-quantities-graph-derived-quantities-的-uncertainty" class="level3">
+<h3 class="anchored" data-anchor-id="uncertainty-in-graph-derived-quantities-graph-derived-quantities-的-uncertainty">Uncertainty in graph-derived quantities / graph-derived quantities 的 uncertainty</h3>
+<p>如果 physical constant 由 gradient 求出，应同时考虑：</p>
+<ul>
+<li>graph 的 point scatter 与 uncertainty bars；</li>
+<li>maximum / minimum gradient 的 spread；</li>
+<li>gradient equation 中其他 measured quantities 的 uncertainties；</li>
+<li>axes scale、units 和 transformed variables 是否正确。</li>
+</ul>
+<p>例如 <span class="math inline">\(\rho=A\times\text{gradient}\)</span>，则 resistivity 的 percentage uncertainty 要结合 area uncertainty 与 gradient uncertainty；不能只报告 calculator 给出的 digits。</p>
+</section>
+</section>
+<section id="worked-processing-example-综合-processing-例题" class="level2">
+<h2 class="anchored" data-anchor-id="worked-processing-example-综合-processing-例题">Worked processing example / 综合 processing 例题</h2>
+<p>实验研究 wire length <span class="math inline">\(L\)</span> 与 resistance <span class="math inline">\(R\)</span> 的关系。已知 wire 的 cross-sectional area <span class="math inline">\(A\)</span>，作 <span class="math inline">\(R\)</span> against <span class="math inline">\(L\)</span> graph 得到 line of best fit。</p>
+<section id="processing-处理步骤" class="level3">
+<h3 class="anchored" data-anchor-id="processing-处理步骤">Processing / 处理步骤</h3>
+<ol type="1">
+<li>对每个 length，使用 repeated current readings 计算 <span class="math inline">\(\bar I\)</span>；</li>
+<li>用 <span class="math inline">\(R=V/\bar I\)</span> 求每个 data point 的 resistance；</li>
+<li>把 <span class="math inline">\(L\)</span> 转换为 metre、<span class="math inline">\(R\)</span> 保留 <span class="math inline">\(Omega\)</span>，在 headings 中写 units；</li>
+<li>plot <span class="math inline">\(R\)</span> against <span class="math inline">\(L\)</span>，用合理 scale 和 line of best fit；</li>
+<li>用 graph 上两个远距离点求 <span class="math inline">\(G=\Delta R/\Delta L\)</span>；</li>
+<li>由 <span class="math inline">\(R=\rho L/A\)</span> 得：</li>
+</ol>
+<p><span class="math display">\[
+\rho=GA;
+\]</span></p>
+<ol start="7" type="1">
+<li>用 gradient uncertainty 和 <span class="math inline">\(A\)</span> 的 uncertainty 估计 <span class="math inline">\(\rho\)</span> 的 final uncertainty；</li>
+<li>检查 intercept、anomalies 和 line 的 spread，再作 conclusion。</li>
+</ol>
+</section>
+<section id="interpretation-interpretation" class="level3">
+<h3 class="anchored" data-anchor-id="interpretation-interpretation">Interpretation / interpretation</h3>
+<p>如果 points 接近一条通过 origin 的 straight line，说明在实验范围内 <span class="math inline">\(R\)</span> 与 <span class="math inline">\(L\)</span> 近似 directly proportional。若 intercept 显著不为 zero，可能存在 lead/contact resistance 或 zero offset；应在 evaluation 中检查，而不能直接把 intercept 当成 random scatter。</p>
+</section>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="gradient" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="gradient">1. Gradient</h3>
+<p>为什么求 gradient 时应使用 line 上相距较远的两个 points？</p>
+<div class="answer-panel">
+<p>较大的 rise 和 run 可以减少读图和 scale resolution 对 gradient 的相对影响；应使用 line of best fit 上的 points，而不一定是 raw data points。</p>
+</div>
+</section>
+<section id="units" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="units">2. Units</h3>
+<p>将 <span class="math inline">\(250\ \mathrm{mm}\)</span> 转换为 SI unit，并说明为什么面积 conversion 不能只乘 <span class="math inline">\(10^{-3}\)</span>。</p>
+<div class="answer-panel">
+<p><span class="math inline">\(250\ \mathrm{mm}=0.250\ \mathrm{m}\)</span>。面积单位是长度的 square，例如 <span class="math inline">\(1\ \mathrm{mm^2}=10^{-6}\ \mathrm{m^2}\)</span>，所以 conversion factor 要平方。</p>
+</div>
+</section>
+<section id="relationship" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="relationship">3. Relationship</h3>
+<p>若理论上 <span class="math inline">\(y\propto1/x\)</span>，应画哪个 transformed graph 来检验 relationship？</p>
+<div class="answer-panel">
+<p>画 <span class="math inline">\(y\)</span> against <span class="math inline">\(1/x\)</span>；如果得到接近通过 origin 的 straight line，则支持 <span class="math inline">\(y\propto1/x\)</span>。</p>
+</div>
+</section>
+<section id="propagation" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="propagation">4. Propagation</h3>
+<p>若 <span class="math inline">\(v=s/t\)</span>，<span class="math inline">\(s\)</span> 的 percentage uncertainty 为 2%，<span class="math inline">\(t\)</span> 的 percentage uncertainty 为 3%，<span class="math inline">\(v\)</span> 的 percentage uncertainty 约是多少？</p>
+<div class="answer-panel">
+<p>对于 quotient，percentage uncertainties add，所以约为 <span class="math inline">\(2\%+3\%=5\%\)</span>。</p>
+</div>
+</section>
+<section id="improvement" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="improvement">5. Improvement</h3>
+<p>为什么 “take more readings” 不一定能解决一个明显的 non-zero intercept？</p>
+<div class="answer-panel">
+<p>Non-zero intercept 可能来自 zero error、calibration 或 contact resistance 等 systematic error；增加 repeats 主要处理 random error，应先检查 zero、calibration、alignment 和 model。</p>
+</div>
+</section>
+</section>
+<section id="exam-checklist-考试-checklist" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试-checklist">Exam checklist / 考试 checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox">保留 raw readings，先求 mean，再计算 derived quantity。</label></li>
+<li><label><input type="checkbox">intermediate calculations 不过早 round；final answer 与 data precision 一致。</label></li>
+<li><label><input type="checkbox">graph axes 有 quantity、symbol、unit 和合理 scale。</label></li>
+<li><label><input type="checkbox">使用 line of best fit，不逐点连接；gradient 用远距离 points。</label></li>
+<li><label><input type="checkbox">graph-derived constant 的 unit 与 equation 相匹配。</label></li>
+<li><label><input type="checkbox">能用 reciprocal、power 或 log transform 检验 graphical relationship。</label></li>
+<li><label><input type="checkbox">区分 random error、systematic error、precision 与 accuracy。</label></li>
+<li><label><input type="checkbox">improvement 写出具体 apparatus / method change 及其 effect。</label></li>
+<li><label><input type="checkbox">会计算 absolute、fractional、percentage uncertainty 和 uncertainty propagation。</label></li>
+</ul>
+<section id="source-note-来源说明" class="level3 source-card">
+<h3 class="anchored" data-anchor-id="source-note-来源说明">Source note / 来源说明</h3>
+<p>本页根据 <code>3. Practical Skills in Physics I.pdf</code> 的 <strong>Practical Skills I: Processing Results（3.17–3.25）</strong> 整理，覆盖 PDF pp.43–74。页面中的 graph axes、gradient、graphical relationships、accuracy / precision 与 uncertainty 图像为从原始 note 中独立提取并整理的可单独使用图像；正文以中文解释，专业词汇保留 English。</p>
+</section>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./practical-skills-implementation-measurements.html" class="pagination-link" aria-label="3.2 Practical Skills II: Implementation &amp; Measurements">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">3.2 Practical Skills II: Implementation &amp; Measurements</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./momentum-and-impulse.html" class="pagination-link" aria-label="4.1 Momentum &amp; Impulse">
+        <span class="nav-page-text">4.1 Momentum &amp; Impulse</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

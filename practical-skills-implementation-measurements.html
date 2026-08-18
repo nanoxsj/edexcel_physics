@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3.2 Practical Skills II: Implementation &amp; Measurements – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./practical-skills-processing-results.html" rel="next">
+<link href="./practical-skills-planning-i.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./practical-skills-implementation-measurements.html">3.2 Practical Skills II: Implementation &amp; Measurements</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">学习首页</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./force-and-momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Force &amp; Momentum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./moments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Moments</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-energy-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Work, Energy &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./density-upthrust-viscous-drag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.5 Density, Upthrust &amp; Viscous Drag</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./stretching-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.6 Stretching Materials</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./transverse-longitudinal-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Transverse &amp; Longitudinal Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./interference-stationary-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Interference &amp; Stationary Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refraction-reflection-polarisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Refraction, Reflection &amp; Polarisation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./waves-electrons-photons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.4 Waves, Electrons &amp; Photons</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./photoelectric-atomic-spectra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./current-potential-resistance-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.6 Current, Potential Difference, Resistance &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resistance-resistivity-potential-dividers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./emf-modelling-resistance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.8 E.M.F &amp; Modelling Resistance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning-i.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.1 Practical Skills I: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation-measurements.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">3.2 Practical Skills II: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-processing-results.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3.3 Practical Skills III: Processing Results</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cosmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.10 Cosmology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Practical Skills: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Practical Skills: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Practical Skills: Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-implementation-chain-implementation-的主线" id="toc-the-implementation-chain-implementation-的主线" class="nav-link" data-scroll-target="#the-implementation-chain-implementation-的主线">The implementation chain / implementation 的主线</a></li>
+  </ul></li>
+  <li><a href="#number-of-readings-readings-的数量" id="toc-number-of-readings-readings-的数量" class="nav-link" data-scroll-target="#number-of-readings-readings-的数量">3.2.1 Number of readings / readings 的数量</a>
+  <ul class="collapse">
+  <li><a href="#why-repeat-readings-为什么要-repeat" id="toc-why-repeat-readings-为什么要-repeat" class="nav-link" data-scroll-target="#why-repeat-readings-为什么要-repeat">Why repeat readings? / 为什么要 repeat</a></li>
+  </ul></li>
+  <li><a href="#range-of-measurements-measurements-的-range" id="toc-range-of-measurements-measurements-的-range" class="nav-link" data-scroll-target="#range-of-measurements-measurements-的-range">3.2.2 Range of measurements / measurements 的 range</a>
+  <ul class="collapse">
+  <li><a href="#example-currentpotential-difference-currentpotential-difference-例子" id="toc-example-currentpotential-difference-currentpotential-difference-例子" class="nav-link" data-scroll-target="#example-currentpotential-difference-currentpotential-difference-例子">Example: current–potential difference / current–potential difference 例子</a></li>
+  </ul></li>
+  <li><a href="#significant-figures-and-decimal-places-significant-figures-与-decimal-places" id="toc-significant-figures-and-decimal-places-significant-figures-与-decimal-places" class="nav-link" data-scroll-target="#significant-figures-and-decimal-places-significant-figures-与-decimal-places">3.2.3 Significant figures and decimal places / significant figures 与 decimal places</a>
+  <ul class="collapse">
+  <li><a href="#examples-例子" id="toc-examples-例子" class="nav-link" data-scroll-target="#examples-例子">Examples / 例子</a></li>
+  </ul></li>
+  <li><a href="#anomalous-readings-anomalous-readings" id="toc-anomalous-readings-anomalous-readings" class="nav-link" data-scroll-target="#anomalous-readings-anomalous-readings">3.2.4 Anomalous readings / anomalous readings</a>
+  <ul class="collapse">
+  <li><a href="#a-safe-decision-process-判断步骤" id="toc-a-safe-decision-process-判断步骤" class="nav-link" data-scroll-target="#a-safe-decision-process-判断步骤">A safe decision process / 判断步骤</a></li>
+  </ul></li>
+  <li><a href="#using-a-micrometer-使用-micrometer-screw-gauge" id="toc-using-a-micrometer-使用-micrometer-screw-gauge" class="nav-link" data-scroll-target="#using-a-micrometer-使用-micrometer-screw-gauge">3.2.5 Using a micrometer / 使用 micrometer screw gauge</a>
+  <ul class="collapse">
+  <li><a href="#reading-procedure-读数步骤" id="toc-reading-procedure-读数步骤" class="nav-link" data-scroll-target="#reading-procedure-读数步骤">Reading procedure / 读数步骤</a></li>
+  </ul></li>
+  <li><a href="#evaluating-the-experimental-setup-检查-experimental-setup" id="toc-evaluating-the-experimental-setup-检查-experimental-setup" class="nav-link" data-scroll-target="#evaluating-the-experimental-setup-检查-experimental-setup">3.2.6 Evaluating the experimental setup / 检查 experimental setup</a>
+  <ul class="collapse">
+  <li><a href="#examples-of-additional-apparatus-additional-apparatus-的作用" id="toc-examples-of-additional-apparatus-additional-apparatus-的作用" class="nav-link" data-scroll-target="#examples-of-additional-apparatus-additional-apparatus-的作用">Examples of additional apparatus / additional apparatus 的作用</a></li>
+  <li><a href="#measuring-a-cylinder-diameter-测量-cylinder-diameter" id="toc-measuring-a-cylinder-diameter-测量-cylinder-diameter" class="nav-link" data-scroll-target="#measuring-a-cylinder-diameter-测量-cylinder-diameter">Measuring a cylinder diameter / 测量 cylinder diameter</a></li>
+  </ul></li>
+  <li><a href="#evaluating-results-and-suggesting-improvements-evaluation-与-improvements" id="toc-evaluating-results-and-suggesting-improvements-evaluation-与-improvements" class="nav-link" data-scroll-target="#evaluating-results-and-suggesting-improvements-evaluation-与-improvements">3.2.7 Evaluating results and suggesting improvements / evaluation 与 improvements</a>
+  <ul class="collapse">
+  <li><a href="#common-improvement-patterns-常见的-improvement" id="toc-common-improvement-patterns-常见的-improvement" class="nav-link" data-scroll-target="#common-improvement-patterns-常见的-improvement">Common improvement patterns / 常见的 improvement</a></li>
+  <li><a href="#repeatability-reproducibility-and-validity" id="toc-repeatability-reproducibility-and-validity" class="nav-link" data-scroll-target="#repeatability-reproducibility-and-validity">Repeatability, reproducibility and validity</a></li>
+  </ul></li>
+  <li><a href="#worked-implementation-example-综合-implementation-例题" id="toc-worked-implementation-example-综合-implementation-例题" class="nav-link" data-scroll-target="#worked-implementation-example-综合-implementation-例题">Worked implementation example / 综合 implementation 例题</a>
+  <ul class="collapse">
+  <li><a href="#problems-问题" id="toc-problems-问题" class="nav-link" data-scroll-target="#problems-问题">Problems / 问题</a></li>
+  <li><a href="#improved-method-改进方法" id="toc-improved-method-改进方法" class="nav-link" data-scroll-target="#improved-method-改进方法">Improved method / 改进方法</a></li>
+  </ul></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#number-of-readings" id="toc-number-of-readings" class="nav-link" data-scroll-target="#number-of-readings">1. Number of readings</a></li>
+  <li><a href="#range" id="toc-range" class="nav-link" data-scroll-target="#range">2. Range</a></li>
+  <li><a href="#significant-figures" id="toc-significant-figures" class="nav-link" data-scroll-target="#significant-figures">3. Significant figures</a></li>
+  <li><a href="#anomaly" id="toc-anomaly" class="nav-link" data-scroll-target="#anomaly">4. Anomaly</a></li>
+  <li><a href="#micrometer" id="toc-micrometer" class="nav-link" data-scroll-target="#micrometer">5. Micrometer</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试-checklist" id="toc-exam-checklist-考试-checklist" class="nav-link" data-scroll-target="#exam-checklist-考试-checklist">Exam checklist / 考试 checklist</a>
+  <ul class="collapse">
+  <li><a href="#source-note-来源说明" id="toc-source-note-来源说明" class="nav-link" data-scroll-target="#source-note-来源说明">Source note / 来源说明</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">3.2 Practical Skills II: Implementation &amp; Measurements</h1>
+<p class="subtitle lead">Number and range of readings, significant figures, anomalies, micrometer readings and experimental evaluation / readings、significant figures、anomalies 与 experiment evaluation</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>choose a suitable <strong>number</strong> and <strong>range</strong> of readings;</li>
+<li>record measurements using consistent <strong>significant figures</strong> and units;</li>
+<li>calculate a mean and identify an <strong>anomalous reading</strong>;</li>
+<li>read a <strong>micrometer screw gauge</strong>, including main-scale and thimble readings;</li>
+<li>use fiducial markers, set squares and plumb lines to improve an experimental setup;</li>
+<li>evaluate the quality of an experiment and suggest specific improvements.</li>
+</ul>
+<section id="the-implementation-chain-implementation-的主线" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-implementation-chain-implementation-的主线">The implementation chain / implementation 的主线</h3>
+<p>Implementation 阶段的目标，是把 planning 变成一组可以支持 conclusion 的 data：</p>
+<p><span class="math display">\[
+\text{check the setup}
+\rightarrow \text{take enough readings}
+\rightarrow \text{cover a useful range}
+\rightarrow \text{record consistently}
+\rightarrow \text{identify anomalies}
+\rightarrow \text{evaluate the method}.
+\]</span></p>
+<p>读数不是越多越好、数字也不是写得越多越精确。每一项 measurement 都要与 apparatus 的 resolution、实验的 model 和最终的 uncertainty 相匹配。</p>
+<p><span class="tag">Implementation</span> <span class="tag">Readings</span> <span class="tag">Range</span> <span class="tag">Significant figures</span> <span class="tag">Anomalies</span></p>
+</section>
+</section>
+<section id="number-of-readings-readings-的数量" class="level2">
+<h2 class="anchored" data-anchor-id="number-of-readings-readings-的数量">3.2.1 Number of readings / readings 的数量</h2>
+<p>一个好的 data set 不应只包含每个 condition 的一次 reading。对同一个 setting 进行 <strong>repeat readings</strong>，可以观察 random variation、计算 mean，并帮助识别 anomaly。常见的 practical convention 是每个 setting 记录 <strong>3–5 readings</strong>；最终应以题目要求、时间和 apparatus 的 precision 为准。</p>
+<p>例如测量不同 height 下的 time，可以预先设计：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Height <span class="math inline">\(h\)</span>/m</th>
+<th style="text-align: right;">Time <span class="math inline">\(t_1\)</span>/s</th>
+<th style="text-align: right;">Time <span class="math inline">\(t_2\)</span>/s</th>
+<th style="text-align: right;">Time <span class="math inline">\(t_3\)</span>/s</th>
+<th style="text-align: right;">Average time <span class="math inline">\(\bar t\)</span>/s</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0.10</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">0.15</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">0.20</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">0.25</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">0.30</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p>平均值为：</p>
+<p><span class="math display">\[
+\bar{t}=\frac{t_1+t_2+t_3}{3}.
+\]</span></p>
+<section id="why-repeat-readings-为什么要-repeat" class="level3">
+<h3 class="anchored" data-anchor-id="why-repeat-readings-为什么要-repeat">Why repeat readings? / 为什么要 repeat</h3>
+<ul>
+<li>对 stopwatch timing，reaction time 的正负 variation 可以部分抵消；</li>
+<li>通过比较 readings 的 spread，可以判断 result 是否 repeatable；</li>
+<li>如果一个 reading 与其余 readings 明显不同，可以进一步检查 apparatus 或重新测量；</li>
+<li>对 periodic motion，测量多个 complete cycles 再除以 cycle number，通常比只测一个 cycle 更可靠。</li>
+</ul>
+<p>但 repeats 不能消除 systematic error。例如 ruler 的 zero mark 偏移、仪器 calibration 错误或固定的 parallax direction，会使每一次 reading 都朝同一方向偏移。</p>
+</section>
+</section>
+<section id="range-of-measurements-measurements-的-range" class="level2">
+<h2 class="anchored" data-anchor-id="range-of-measurements-measurements-的-range">3.2.2 Range of measurements / measurements 的 range</h2>
+<p>除了 readings 的数量，还要选择合适的 <strong>range of measurements</strong>。Independent variable 的 values 应覆盖足够宽的 interval，使 relationship 的趋势清楚，而不是集中在很小的一段。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-implementation/range-comparison.png" class="img-fluid" alt="Independently extracted comparison showing why a large range of readings can reveal a change in the relationship between current and potential difference"></p>
+<p>只有在较宽的 range 内取 readings，才更有机会看出 relationship 的 change，例如 graph 是否开始弯曲或出现 non-linear behaviour。</p>
+</div>
+<p>选择 range 时应考虑：</p>
+<ul>
+<li>low value 不要小到 measurement uncertainty 占结果的比例过大；</li>
+<li>high value 不要超过 apparatus 的 safe operating limit 或使 sample permanent damage；</li>
+<li>readings 的 interval 应覆盖 data set，而不是全部挤在一个小区间；</li>
+<li>若要判断 graph 是否 linear，至少应包括足够多的 points，观察两端和中间的 trend；</li>
+<li>如果 independent variable 不能连续改变，应使用尽可能多的 realistic settings。</li>
+</ul>
+<section id="example-currentpotential-difference-currentpotential-difference-例子" class="level3">
+<h3 class="anchored" data-anchor-id="example-currentpotential-difference-currentpotential-difference-例子">Example: current–potential difference / current–potential difference 例子</h3>
+<p>若研究某个 component 的 <span class="math inline">\(I\)</span>–<span class="math inline">\(V\)</span> relationship，只在 <span class="math inline">\(0.09\ \mathrm{V}\)</span> 到 <span class="math inline">\(0.11\ \mathrm{V}\)</span> 内取 readings，可能看不出整个 device 的 behaviour。扩展 voltage range 可以发现 resistance 是否改变；但 range 不能超过 component 的 maximum current、maximum power 或 safe temperature。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-implementation/range-table.png" class="img-fluid" alt="Independently extracted data table template showing wire length, repeated current readings, average current and resistance"></p>
+<p>Data table 可以同时体现 range、repeat readings、average 和 calculated quantity；units 应放在 column heading。</p>
+</div>
+</section>
+</section>
+<section id="significant-figures-and-decimal-places-significant-figures-与-decimal-places" class="level2">
+<h2 class="anchored" data-anchor-id="significant-figures-and-decimal-places-significant-figures-与-decimal-places">3.2.3 Significant figures and decimal places / significant figures 与 decimal places</h2>
+<p><strong>Significant figures</strong> 表示 result 中有 measurement information 的 digits。记录时应遵守：</p>
+<ul>
+<li>不要写出超过 instrument resolution 所支持的 digits；</li>
+<li>同一 data set 中相同 quantity 通常使用一致的 decimal places；</li>
+<li>intermediate calculations 保留足够 digits，最后一步再 round；</li>
+<li>final answer 的 significant figures 不应暗示比原始 readings 更高的 precision；</li>
+<li>leading zeros 不算 significant figures；interior zeros 和明确的 trailing zeros 可以算。</li>
+</ul>
+<section id="examples-例子" class="level3">
+<h3 class="anchored" data-anchor-id="examples-例子">Examples / 例子</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 36%">
+<col style="width: 36%">
+<col style="width: 27%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Value</th>
+<th style="text-align: right;">Significant figures</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;"><span class="math inline">\(0.00470\)</span></td>
+<td style="text-align: right;">3 s.f.</td>
+<td>前面的 zeros 只是定位小数点；<span class="math inline">\(4,7,0\)</span> 是 significant。</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;"><span class="math inline">\(0.0400\)</span></td>
+<td style="text-align: right;">3 s.f.</td>
+<td>两个 trailing zeros 说明 measurement precision。</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;"><span class="math inline">\(5700\)</span></td>
+<td style="text-align: right;">ambiguous</td>
+<td>应写成 <span class="math inline">\(5.7\times10^3\)</span> 或题目指定的形式，避免不清楚。</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;"><span class="math inline">\(0.900\)</span></td>
+<td style="text-align: right;">3 s.f.</td>
+<td>两个 trailing zeros 表示读数记录到千分位。</td>
+</tr>
+</tbody>
+</table>
+<p>例如，如果 calculation 得到 <span class="math inline">\(1.0478\)</span>，而 input data 只支持 3 s.f.，final value 应报告为：</p>
+<p><span class="math display">\[
+1.0478\ \longrightarrow\ 1.05\quad\text{(3 s.f.)}.
+\]</span></p>
+<p><strong>Decimal places</strong> 和 significant figures 不是同一件事：<span class="math inline">\(0.12\)</span> 有 2 decimal places，也有 2 s.f.；但 <span class="math inline">\(0.0012\)</span> 有 4 decimal places，却只有 2 s.f.。</p>
+</section>
+</section>
+<section id="anomalous-readings-anomalous-readings" class="level2">
+<h2 class="anchored" data-anchor-id="anomalous-readings-anomalous-readings">3.2.4 Anomalous readings / anomalous readings</h2>
+<p>一个 <strong>anomalous reading</strong> 是明显偏离其他 readings 或 line of best fit 的 data point。它可能来自：</p>
+<ul>
+<li>reading 或 unit transcription 错误；</li>
+<li>apparatus 被碰动、未归零或 setup alignment 改变；</li>
+<li>observer 的 timing、parallax 或 scale reading 错误；</li>
+<li>sample 在实验中发生了 unexpected change。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-implementation/anomalous-reading.png" class="img-fluid" alt="Independently extracted graph showing one anomalous data point separated from the general trend"></p>
+<p>Graph 上远离 general trend 的 point 可能是 anomaly，但必须结合 original data 和 experimental record 判断，不能只因为它不符合预期就删除。</p>
+</div>
+<section id="a-safe-decision-process-判断步骤" class="level3">
+<h3 class="anchored" data-anchor-id="a-safe-decision-process-判断步骤">A safe decision process / 判断步骤</h3>
+<ol type="1">
+<li><strong>Identify</strong>：在 table 或 graph 中标记 suspected anomaly；</li>
+<li><strong>Check</strong>：检查原始 reading、unit、calculation、apparatus 和 method；</li>
+<li><strong>Repeat</strong>：若条件允许，重新测量同一个 setting；</li>
+<li><strong>Record</strong>：保留原始 data，并清楚标记重复或 discarded reading；</li>
+<li><strong>Analyse</strong>：只有在有合理 experimental evidence 时，才在 mean 或 line of best fit 中排除它。</li>
+</ol>
+<p>如果 anomaly 是真实的 physical effect，而不是 mistake，就不应删除。例如 temperature 改变导致 resistance 真正发生突变，可能正是研究对象的一部分。</p>
+</section>
+</section>
+<section id="using-a-micrometer-使用-micrometer-screw-gauge" class="level2">
+<h2 class="anchored" data-anchor-id="using-a-micrometer-使用-micrometer-screw-gauge">3.2.5 Using a micrometer / 使用 micrometer screw gauge</h2>
+<p><strong>Micrometer screw gauge</strong> 用来测量 small length、wire diameter 或 thin sheet thickness。它的 main parts 包括 <strong>anvil</strong>, <strong>spindle</strong>, <strong>sleeve</strong>, <strong>thimble</strong>, <strong>ratchet</strong> 和 <strong>C-frame</strong>。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-implementation-measurements/micrometer-components.png" class="img-fluid" alt="Independently extracted labelled diagram of a micrometer screw gauge showing anvil, spindle, sleeve, thimble, ratchet and C-frame"></p>
+<p>使用 ratchet 轻轻夹紧 object，避免用力过大使 object 变形或改变 reading。</p>
+</div>
+<section id="reading-procedure-读数步骤" class="level3">
+<h3 class="anchored" data-anchor-id="reading-procedure-读数步骤">Reading procedure / 读数步骤</h3>
+<ol type="1">
+<li>检查 jaws closed 时的 <strong>zero reading</strong>；若不是 zero，记录 zero error；</li>
+<li>使用 ratchet 让 spindle 与 object 接触，避免直接拧 thimble 过紧；</li>
+<li>先读 sleeve 上的 <strong>main scale</strong>，注意是否已经经过 half-millimetre mark；</li>
+<li>找出与 datum line 对齐的 thimble division；</li>
+<li>把 main-scale reading 与 thimble reading 相加；</li>
+<li>重复测量 wire 的不同位置和方向，检查 diameter 是否 uniform。</li>
+</ol>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-implementation-measurements/micrometer-reading.png" class="img-fluid" alt="Independently extracted micrometer reading diagram showing a 2.5 mm main-scale reading, a 0.17 mm thimble reading and a final 2.67 mm result"></p>
+<p>示例中：</p>
+<p><span class="math display">\[
+\text{reading}=2.50\ \mathrm{mm}+17(0.01\ \mathrm{mm})=2.67\ \mathrm{mm}.
+\]</span></p>
+</div>
+<p>若存在 zero error，先按题目给出的 sign convention 进行 correction。例如 instrument closed 时读数为 <span class="math inline">\(+0.03\ \mathrm{mm}\)</span>，则 corrected reading 通常为 observed reading <span class="math inline">\(-0.03\ \mathrm{mm}\)</span>；具体要以题目对 positive / negative zero error 的定义为准。</p>
+</section>
+</section>
+<section id="evaluating-the-experimental-setup-检查-experimental-setup" class="level2">
+<h2 class="anchored" data-anchor-id="evaluating-the-experimental-setup-检查-experimental-setup">3.2.6 Evaluating the experimental setup / 检查 experimental setup</h2>
+<p>开始记录 readings 前，应检查 apparatus 是否 <strong>level</strong>, <strong>vertical</strong>, <strong>perpendicular</strong> 和 securely fixed。一个小的 alignment error 可能成为 systematic error，尤其是在 measurement difference 很小的时候。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-implementation/alignment-checks.png" class="img-fluid" alt="Independently extracted diagram showing a set square and plumb line used to check a metre ruler is horizontal and the setup is vertical"></p>
+<p>用 set square 检查 right angle，用 plumb line 检查 vertical alignment，用 ruler 或 spirit level 检查 measurement direction。</p>
+</div>
+<section id="examples-of-additional-apparatus-additional-apparatus-的作用" class="level3">
+<h3 class="anchored" data-anchor-id="examples-of-additional-apparatus-additional-apparatus-的作用">Examples of additional apparatus / additional apparatus 的作用</h3>
+<section id="fiducial-marker-for-timing-用-fiducial-marker-统一-reference-point" class="level4">
+<h4 class="anchored" data-anchor-id="fiducial-marker-for-timing-用-fiducial-marker-统一-reference-point">Fiducial marker for timing / 用 fiducial marker 统一 reference point</h4>
+<p>在 pendulum 或其他 oscillation experiment 中，使用 <strong>fiducial marker</strong> 作为 bob 每次经过的 reference position：</p>
+<ul>
+<li>observer 只在 bob 通过同一个 marker 时开始或停止 stopwatch；</li>
+<li>可测量多个 complete oscillations，再用 <span class="math inline">\(T=t/N\)</span> 求 period；</li>
+<li>marker 使每次 timing 的 position definition 一致，减少 judgement variation。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-implementation-measurements/pendulum-timing.png" class="img-fluid" alt="Independently extracted diagram showing one complete pendulum oscillation and the use of a pin or marker at the centre position"></p>
+<p>如果只测一个 cycle，reaction time 在 total time 中的比例较大；测量多个 cycles 可以降低其 percentage effect。</p>
+</div>
+</section>
+<section id="set-square-for-extension-measurements-用-set-square-测量-extension" class="level4">
+<h4 class="anchored" data-anchor-id="set-square-for-extension-measurements-用-set-square-测量-extension">Set square for extension measurements / 用 set square 测量 extension</h4>
+<p>测量 spring extension 时，把 set square 与 ruler 配合使用，使读取位置始终与 ruler <strong>perpendicular</strong>。例如：</p>
+<ul>
+<li>以 spring 或 fiducial marker 作为 reference point；</li>
+<li>读未加载与加载后的 position，计算 <span class="math inline">\(x=h_2-h_1\)</span>；</li>
+<li>记录 marker 的 exact position，而不是估计 spring wire 的某个模糊位置；</li>
+<li>每次 loading 后等待 system stationary。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-implementation-measurements/spring-setup.png" class="img-fluid" alt="Independently extracted spring-extension setup showing a ruler, set square, mass and unextended and extended spring positions"></p>
+<p>通过固定 reference point 与 perpendicular reading，可以减少把 ruler 的斜向位移误认为 extension 的风险。</p>
+</div>
+</section>
+</section>
+<section id="measuring-a-cylinder-diameter-测量-cylinder-diameter" class="level3">
+<h3 class="anchored" data-anchor-id="measuring-a-cylinder-diameter-测量-cylinder-diameter">Measuring a cylinder diameter / 测量 cylinder diameter</h3>
+<p>如果用 ruler 直接测量 cylinder，视线和 object edge 可能造成 <strong>parallax error</strong>。可使用两个 set squares：</p>
+<ol type="1">
+<li>让 set squares 的 vertical edges 接触 cylinder 两侧；</li>
+<li>保持 two edges parallel，并与 ruler perpendicular；</li>
+<li>读两条 edges 在 ruler 上的位置之差。</li>
+</ol>
+<div class="knowledge-figure">
+<p><img src="assets/notes/practical-skills-implementation/cylinder-diameter.png" class="img-fluid" alt="Independently extracted diagram showing two set squares used with a ruler to measure the diameter of a cylinder"></p>
+<p>这种 method 让 ruler 的 difference 对应 cylinder 的 diameter，而不是斜向的 chord。</p>
+</div>
+</section>
+</section>
+<section id="evaluating-results-and-suggesting-improvements-evaluation-与-improvements" class="level2">
+<h2 class="anchored" data-anchor-id="evaluating-results-and-suggesting-improvements-evaluation-与-improvements">3.2.7 Evaluating results and suggesting improvements / evaluation 与 improvements</h2>
+<p>Evaluation 不能只写 “results are accurate”。应根据 data、graph 和 apparatus 说明：</p>
+<ul>
+<li>readings 是否 <strong>repeatable</strong>，spread 是否小；</li>
+<li>range 是否足以显示 relationship；</li>
+<li>是否存在 anomaly、zero error、parallax 或 alignment problem；</li>
+<li>conclusion 是否得到 graph trend 和 uncertainty 的支持；</li>
+<li>哪一项 uncertainty 对 final result 的影响最大。</li>
+</ul>
+<section id="common-improvement-patterns-常见的-improvement" class="level3">
+<h3 class="anchored" data-anchor-id="common-improvement-patterns-常见的-improvement">Common improvement patterns / 常见的 improvement</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Problem</th>
+<th>Specific improvement</th>
+<th>Why it helps</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Stopwatch reaction time large</td>
+<td>time many cycles and divide by <span class="math inline">\(N\)</span>；use data logger</td>
+<td>使 reaction time 占 total time 的比例更小。</td>
+</tr>
+<tr class="even">
+<td>Parallax when reading ruler</td>
+<td>use a fiducial marker、set square and fixed eye level</td>
+<td>统一 reading position，减少视差。</td>
+</tr>
+<tr class="odd">
+<td>Instrument zero offset</td>
+<td>perform zero check and apply correction</td>
+<td>减少固定的 systematic offset。</td>
+</tr>
+<tr class="even">
+<td>Readings too close together</td>
+<td>increase the range and use more evenly spaced values</td>
+<td>更清楚地判断 trend、gradient 或 curvature。</td>
+</tr>
+<tr class="odd">
+<td>Apparatus moves during reading</td>
+<td>clamp securely and wait until stationary</td>
+<td>减少 setup change 和 random variation。</td>
+</tr>
+<tr class="even">
+<td>Wire or spring heats up</td>
+<td>use lower power / smaller loads and allow cooling</td>
+<td>防止 temperature 改变 material behaviour。</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="repeatability-reproducibility-and-validity" class="level3">
+<h3 class="anchored" data-anchor-id="repeatability-reproducibility-and-validity">Repeatability, reproducibility and validity</h3>
+<ul>
+<li><strong>Repeatability</strong>：同一 person、同一 method、同一 apparatus 下重复 readings 的一致性；</li>
+<li><strong>Reproducibility</strong>：不同 person、不同 apparatus 或不同 laboratory 按相同 method 得到相似结果；</li>
+<li><strong>Validity</strong>：实验是否真的测量了题目要求的 physical quantity，并且 control variables 与 model 合理。</li>
+</ul>
+<p>增加 repeats 主要改善 repeatability 的 estimate；改变 method、改善 calibration 或重新控制变量，才可能解决 systematic error 和 validity 问题。</p>
+</section>
+</section>
+<section id="worked-implementation-example-综合-implementation-例题" class="level2">
+<h2 class="anchored" data-anchor-id="worked-implementation-example-综合-implementation-例题">Worked implementation example / 综合 implementation 例题</h2>
+<p>研究 spring extension 与 load 的关系时，学生只记录每个 load 的一次 height reading，而且所有 values 都集中在 <span class="math inline">\(0.10\ \mathrm{m}\)</span> 到 <span class="math inline">\(0.14\ \mathrm{m}\)</span>。</p>
+<section id="problems-问题" class="level3">
+<h3 class="anchored" data-anchor-id="problems-问题">Problems / 问题</h3>
+<ol type="1">
+<li>没有 repeat readings，无法 estimate random variation；</li>
+<li>range 太窄，可能看不出 relationship 是否在较大 extension 下改变；</li>
+<li>若 reading 写成过多 decimal places，可能超过 ruler 的 resolution；</li>
+<li>没有说明 unloaded 与 loaded positions 的 reference point；</li>
+<li>如果 ruler tilted 或 reading angle 不一致，可能引入 systematic error。</li>
+</ol>
+</section>
+<section id="improved-method-改进方法" class="level3">
+<h3 class="anchored" data-anchor-id="improved-method-改进方法">Improved method / 改进方法</h3>
+<p>使用 set square 固定 ruler perpendicular，设定多个 equally spaced loads；每个 load 测量 3 次 height，计算 mean；将 reading 写到 apparatus 支持的 decimal places；扩大但不超过 elastic limit 的 load range；最后作 <span class="math inline">\(F\)</span> against extension graph，并检查是否有 anomaly 与 changing gradient。</p>
+</section>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="number-of-readings" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="number-of-readings">1. Number of readings</h3>
+<p>为什么测量 pendulum period 时常常测量多个 oscillations？</p>
+<div class="answer-panel">
+<p>Start/stop 的 reaction time 对总时间的 percentage effect 会变小；再用 <span class="math inline">\(T=t/N\)</span> 求一个 cycle 的 period，并可对同一 setting 重复 timing。</p>
+</div>
+</section>
+<section id="range" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="range">2. Range</h3>
+<p>为什么只在很小的 independent-variable range 内取 readings 可能不好？</p>
+<div class="answer-panel">
+<p>可能看不出 graph 的 curvature、changing gradient 或 non-linear behaviour；同时 result 的 change 可能与 uncertainty 相当。</p>
+</div>
+</section>
+<section id="significant-figures" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="significant-figures">3. Significant figures</h3>
+<p>为什么 <span class="math inline">\(0.00470\)</span> 比 <span class="math inline">\(0.0047\)</span> 表达了更多 measurement information？</p>
+<div class="answer-panel">
+<p><span class="math inline">\(0.00470\)</span> 有 3 s.f.，最后的 zero 表示 measurement 记录到了相应的 decimal place；<span class="math inline">\(0.0047\)</span> 只有 2 s.f.。</p>
+</div>
+</section>
+<section id="anomaly" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="anomaly">4. Anomaly</h3>
+<p>发现一个 data point 远离 line of best fit 时，第一步应该是什么？</p>
+<div class="answer-panel">
+<p>先检查原始 reading、unit、calculation、apparatus 和 procedure；如果可能，重新测量同一个 condition，并保留原始 data 与 anomaly 说明。</p>
+</div>
+</section>
+<section id="micrometer" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="micrometer">5. Micrometer</h3>
+<p>micrometer 的 main-scale reading 是 <span class="math inline">\(3.5\ \mathrm{mm}\)</span>，thimble 对齐的是 12，且每 division 为 <span class="math inline">\(0.01\ \mathrm{mm}\)</span>。忽略 zero error，reading 是多少？</p>
+<div class="answer-panel">
+<p><span class="math display">\[3.5+12(0.01)=3.62\ \mathrm{mm}.\]</span></p>
+</div>
+</section>
+</section>
+<section id="exam-checklist-考试-checklist" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试-checklist">Exam checklist / 考试 checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox">每个 setting 有足够的 repeat readings，并计算 mean。</label></li>
+<li><label><input type="checkbox">independent variable 覆盖合理、足够宽且不超过 safe limit。</label></li>
+<li><label><input type="checkbox">data table 的 headings 有 symbol 与 unit；数字的 significant figures 一致。</label></li>
+<li><label><input type="checkbox">对 anomaly 先 check / repeat，再决定是否排除；保留 original reading。</label></li>
+<li><label><input type="checkbox">micrometer reading 包括 main scale、thimble scale 与 zero correction。</label></li>
+<li><label><input type="checkbox">使用 fiducial marker、set square、plumb line 或 clamp 说明具体改进。</label></li>
+<li><label><input type="checkbox">区分 repeatability、reproducibility、accuracy、precision 与 validity。</label></li>
+<li><label><input type="checkbox">evaluation 写出问题、具体 improvement 以及 improvement 如何降低 error。</label></li>
+</ul>
+<section id="source-note-来源说明" class="level3 source-card">
+<h3 class="anchored" data-anchor-id="source-note-来源说明">Source note / 来源说明</h3>
+<p>本页根据 <code>3. Practical Skills in Physics I.pdf</code> 的 <strong>Practical Skills I: Implementation &amp; Measurements（3.11–3.16）</strong> 整理，覆盖 PDF pp.29–42。页面中的 range、anomaly、micrometer、pendulum timing、alignment 与 spring setup 图像为从原始 note 中独立提取并整理的可单独使用图像；正文以中文解释，专业词汇保留 English。</p>
+</section>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./practical-skills-planning-i.html" class="pagination-link" aria-label="3.1 Practical Skills I: Planning">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">3.1 Practical Skills I: Planning</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./practical-skills-processing-results.html" class="pagination-link" aria-label="3.3 Practical Skills III: Processing Results">
+        <span class="nav-page-text">3.3 Practical Skills III: Processing Results</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

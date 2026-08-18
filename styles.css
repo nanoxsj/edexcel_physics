@@ -41,6 +41,7 @@ body:has(.home-hero) h2::before { content: ""; display: inline-block; width: .55
 .course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.2rem; }
 body:has(.home-hero) .unit-four { --paper: #0369a1; --paper-rgb: 3, 105, 161; }
 body:has(.home-hero) .unit-five { --paper: #6d28d9; --paper-rgb: 109, 40, 217; }
+body:has(.home-hero) .unit-six { --paper: #0f766e; --paper-rgb: 15, 118, 110; }
 body:has(.home-hero) .topic-card {
   position: relative;
   display: flex;

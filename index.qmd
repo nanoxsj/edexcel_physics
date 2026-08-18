@@ -1,6 +1,6 @@
 ---
 title: "Edexcel Physics Study Hub"
-subtitle: "International A Level · Units 1-2, 4-6"
+subtitle: "International A Level · Units 1-6"
 page-layout: full
 body-class: home-page
 ---
@@ -15,6 +15,7 @@ body-class: home-page
 <div class="home-actions">
 <a class="home-action primary" href="motion.qmd">Explore Unit 1</a>
 <a class="home-action" href="transverse-longitudinal-waves.qmd">Explore Unit 2</a>
+<a class="home-action" href="practical-skills-planning-i.qmd">Explore Unit 3</a>
 <a class="home-action" href="momentum-and-impulse.qmd">Explore Unit 4</a>
 <a class="home-action" href="thermal-energy-transfer.qmd">Explore Unit 5</a>
 <a class="home-action" href="practical-skills-planning.qmd">Explore Unit 6</a>
@@ -131,6 +132,35 @@ body-class: home-page
 
 - E.m.f.、internal resistance、lost volts and Core Practical 8
 - Resistance models、temperature effects、thermistors and LDRs
+:::
+
+:::
+
+## Unit 3 · Practical Skills in Physics I
+
+把一个 physics question 转换成可执行、可复现、可评价的 practical investigation：从 apparatus 与 variables 的选择，到 data collection、safety 与 uncertainty。
+
+::: {.course-grid .unit-three}
+
+::: {.topic-card}
+### [3.1 Practical Skills I: Planning](practical-skills-planning-i.qmd)
+
+- Identifying apparatus、range、resolution and calibration
+- Variables、fair tests、repeat readings、safety and uncertainty
+:::
+
+::: {.topic-card}
+### [3.2 Practical Skills II: Implementation & Measurements](practical-skills-implementation-measurements.qmd)
+
+- Number and range of readings、significant figures and units
+- Anomalous readings、micrometer readings and experimental evaluation
+:::
+
+::: {.topic-card}
+### [3.3 Practical Skills III: Processing Results](practical-skills-processing-results.qmd)
+
+- Calculations、graphs、SI units and graphical relationships
+- Gradient、error reduction、improvements and uncertainty propagation
 :::
 
 :::

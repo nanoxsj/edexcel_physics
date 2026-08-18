@@ -1,0 +1,370 @@
+---
+title: "3.1 Practical Skills I: Planning"
+subtitle: "Identifying apparatus, planning measurements and evaluating uncertainty / apparatus、measurement planning 与 uncertainty"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- identify suitable **apparatus** for a physical quantity;
+- compare an instrument's **range**, **resolution** and suitability;
+- explain how to **calibrate** an instrument and use a calibration curve;
+- identify **independent**, **dependent** and **control variables** in a fair test;
+- plan repeat readings, data tables, safety controls and uncertainty evaluation;
+- distinguish **random error** from **systematic error** and explain how each affects a conclusion.
+
+::: {.study-card}
+### The planning chain / planning 的主线
+
+一个高质量的 practical plan 可以写成一条可检查的 chain：
+
+$$
+\text{question}
+\rightarrow \text{apparatus}
+\rightarrow \text{variables}
+\rightarrow \text{readings}
+\rightarrow \text{uncertainty}
+\rightarrow \text{conclusion}.
+$$
+
+不要只列出器材名称。Planning answer 还应说明为什么选这个 instrument、如何改变 independent variable、如何测量 dependent variable、哪些 quantities 必须保持不变，以及怎样让 readings 足以支持 graph 或 calculation。
+
+<span class="tag">Apparatus</span>
+<span class="tag">Variables</span>
+<span class="tag">Fair test</span>
+<span class="tag">Uncertainty</span>
+<span class="tag">Safety</span>
+:::
+
+## 3.1.1 Identifying apparatus / 选择合适的 apparatus
+
+先把目标拆成需要测量的 **physical quantities**，再为每一个 quantity 选择 instrument。选择时要考虑：
+
+- quantity 的 expected value 与 instrument 的 **range** 是否匹配；
+- instrument 的 **resolution** 是否足够分辨预期的变化；
+- 读数是否容易受到 **parallax error**、reaction time、零点或环境条件影响；
+- apparatus 是否适合实验的 geometry、temperature、current 或 force。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-planning-i/apparatus-overview.png){fig-alt="Independently extracted diagram showing common physics apparatus including a micrometer, Vernier calipers, ruler, thermometer, voltmeter, ammeter, stopwatch, balance and cathode-ray oscilloscope"}
+
+常见 apparatus 与可测量的 physical quantities。专业仪器名称保留 English，避免把 apparatus 与 quantity 混淆。
+:::
+
+| Physical quantity | Suitable apparatus | Planning point |
+|---|---|---|
+| Length / distance | metre ruler、Vernier calipers、micrometer screw gauge | 大尺寸先看 range；小 diameter 通常需要更高 resolution。 |
+| Mass | top-pan balance | 确认 balance 的 range 覆盖 object 的 mass，并在测量前检查 zero。 |
+| Angle | protractor | 使 vertex 与 zero mark 对齐，避免从错误的 scale 读数。 |
+| Time interval | stopwatch、data logger、oscilloscope | 短时间 measurement 要考虑 reaction time；周期实验可测多个 cycles。 |
+| Temperature | thermometer、temperature probe | 等待 thermal equilibrium，并检查 temperature range。 |
+| Current | ammeter | ammeter 必须 **in series**，先选较大的 safe range 再逐步调整。 |
+| Potential difference | voltmeter | voltmeter 必须 **in parallel** 接在被测 component 两端。 |
+| Frequency / waveform | oscilloscope | 选择合适的 time-base、voltage scale 与 trigger setting。 |
+
+### Apparatus must fit the method / apparatus 必须服务于 method
+
+例如测量 aluminium block 的 **specific heat capacity**，不仅需要 thermometer 和 block，还需要 heater、power supply、voltmeter、ammeter、stopwatch 与 insulation。因为需要计算：
+
+$$
+E=VIt,
+\qquad
+c=\frac{E}{m\Delta T}.
+$$
+
+这里的 $V$、$I$、$t$、$m$ 与 $\Delta T$ 都对应实际的 measurement。一个只写 “heat the block and measure the temperature” 的回答，缺少把 apparatus 与 equation 连接起来的关键步骤。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-planning-i/apparatus-setup.png){fig-alt="Independently extracted apparatus setup showing a power supply, ammeter, voltmeter, heater, thermometer and aluminium block"}
+
+一个典型 thermal experiment 的 arrangement：ammeter 串联，voltmeter 并联，thermometer 与 block 保持良好 thermal contact，并使用 insulation 减少 energy loss。
+:::
+
+## 3.1.2 Range and resolution / range 与 resolution
+
+**Range** 是 instrument 可以测量的 minimum 到 maximum；**resolution** 是 instrument 可以显示或区分的最小 increment。两者回答不同问题：
+
+| Term | Meaning | Planning question |
+|---|---|---|
+| Range | 可测量的上下限 | “这个 reading 会不会超出仪器？” |
+| Resolution | 最小可分辨变化 | “这个变化会不会小到看不出来？” |
+| Accuracy | reading 接近 true value 的程度 | “有没有 calibration 或 systematic offset？” |
+| Precision | repeated readings 的一致程度 | “同一个 quantity 重复测量是否接近？” |
+
+选择 instrument 时，range 要覆盖全部 expected readings，但不要为了超大的 range 而牺牲不必要的 resolution。实际操作中先使用 **safe range**，确认信号大小后再换到更合适的 range。
+
+### Resolution is not accuracy / resolution 不等于 accuracy
+
+一个 digital thermometer 显示到 $0.01\ ^\circ\mathrm{C}$，只能说明它的 resolution 较细；如果它没有正确 calibrate，readings 仍然可能整体偏高或偏低。相反，一个 resolution 较粗但 calibration 良好的 instrument，可能在目标范围内更可靠。
+
+::: {.example-card}
+### Worked example / 例题 · instrument choice
+
+要测一根细 metal wire 的 diameter，应优先考虑 metre ruler、Vernier calipers 还是 micrometer screw gauge？
+
+**Answer / 答案：** 通常选择 **micrometer screw gauge**。wire 的 diameter 很小，ruler 的 smallest division 会带来较大的 percentage uncertainty；micrometer 的较高 resolution 更适合这种 measurement。还应在 wire 的不同位置、不同方向重复测量，以检查 wire 是否 uniform。
+:::
+
+## 3.1.3 Calibrating instruments / calibrating instrument
+
+**Calibration** 是把 instrument 的 reading 与 known standard 或 accepted value 比较，从而找出 correction、scale factor 或 non-zero offset。基本步骤为：
+
+1. 用一个或多个 known values 检查 instrument；
+2. 记录 instrument reading 与 true / standard value；
+3. 绘制 calibration graph，或建立 correction table；
+4. 用 correction 修正未知 reading，并注明 calibration 的适用范围。
+
+如果 instrument 的 reading 与 true value 不一致，问题可能是 **zero error**、scale factor error 或非线性。Calibration 可以识别这些 systematic effects，但它不能替代良好的 experimental method。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-planning-i/calibration-curve.png){fig-alt="Independently extracted calibration curve with instrument output emf plotted against temperature and an example value read from the graph"}
+
+使用 calibration curve 时，从 measured instrument reading 沿坐标轴读出对应的 physical quantity；不要把 graph 的两个轴方向读反。
+:::
+
+### Zero check / zero check
+
+在开始和结束时做 **zero check**。若 instrument 在 quantity 为 zero 时显示非零值，应记录 zero error 并作 correction，或在实验中保持同一仪器设置并在 evaluation 中说明。重复 readings 通常不能消除一个固定的 zero error。
+
+## 3.1.4 Measuring variables / 识别 variables
+
+对一个 investigation，必须明确：
+
+- **Independent variable**：由 experimenter 有意改变的 quantity；
+- **Dependent variable**：随 independent variable 改变而测量的结果；
+- **Control variable**：可能影响结果、但必须保持不变的 quantity。
+
+| Variable | Example: investigating extension of a wire | How to handle it |
+|---|---|---|
+| Independent variable | applied force $F$ | 逐步增加 load，使用多个 values。 |
+| Dependent variable | extension $\Delta L$ | 每个 load 稳定后读 extension。 |
+| Control variable | original length $L$、wire material、temperature | 使用同一根 wire，并记录或控制 temperature。 |
+
+方法必须说明 **how** to vary and measure，而不是只写变量名称。例如：
+
+> Add known masses one at a time, wait for the wire to become stationary, then measure the extension relative to a fixed fiducial marker.
+
+这句话同时说明了 independent variable、waiting condition、dependent variable 和 reference point。
+
+## 3.1.5 Control variables and fair tests / control variables 与 fair test
+
+**Fair test** 的核心是只改变一个 independent variable，同时把其他 relevant quantities 控制住。控制方式包括：
+
+- 使用相同 apparatus、相同 sample 与相同 geometry；
+- 保持 temperature、length、mass、voltage 或 cross-sectional area 不变；
+- 每一次 reading 前等待 system 达到相同的 equilibrium condition；
+- 采用相同的 measurement position、viewing angle 和 timing method。
+
+如果无法完全保持某个 quantity 不变，应测量它、记录它，或在 conclusion 中限定实验的 validity。一个好的 plan 也要覆盖足够宽的 independent-variable range，并包含足够多的 readings，才能判断 relationship 是 linear、inverse-square 还是其他 model。
+
+## 3.1.6 Repeat readings and data collection / repeat readings 与 data collection
+
+对每一个 setting，进行 **repeat readings** 可以：
+
+- 观察 random variation；
+- 发现 possible anomalous reading；
+- 计算 mean，降低随机误差对结果的影响；
+- 判断 measurement 的 spread 是否与 instrument resolution 相符。
+
+典型 data table 应包含 quantity、symbol、unit、每一次 reading 和 calculated mean。Units 应写在 column heading 中，而不是只在某一个 cell 里写一次。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-planning-i/repeat-readings.png){fig-alt="Independently extracted table showing repeated readings for different applied loads and extensions"}
+
+先记录 individual readings，再计算 mean；不要只记录已经平均后的一个数字，否则无法检查 spread 与 anomaly。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-planning-i/data-collection-table.png){fig-alt="Independently extracted data-collection table and graph illustrating variables, units and measured values"}
+
+Data table 的 headings 直接对应 graph 的 axes；这样可以减少漏写 unit、混淆 variable 或调换 axes 的错误。
+:::
+
+计算平均值时：
+
+$$
+\bar{x}=\frac{x_1+x_2+\cdots+x_n}{n}.
+$$
+
+若某个 reading 明显不符合其他 readings，先检查 apparatus、transcription 和 procedure，再决定是否把它标记为 **anomalous**。不能仅仅因为它不符合预期就删除；应保留原始 reading，并在 evaluation 中说明理由。
+
+## 3.1.7 Health and safety / health & safety
+
+Planning answer 应写出具体 **hazard**、risk 和 control measure，而不是笼统地说 “be careful”。常见例子：
+
+| Hazard | Risk | Control measure |
+|---|---|---|
+| Hot heater / heated block | Burns；附近材料过热 | 使用 heatproof mat、insulation 和 tongs；关闭 heater 后等待 cooling。 |
+| Electrical circuit | Electric shock 或 short circuit | 使用 low-voltage supply；检查 wires；改接 circuit 前 switch off。 |
+| Hanging masses | Masses 掉落或摆动撞击 | 固定 clamp stand；不要把 feet 放在 load 下；限制 maximum load。 |
+| Glassware / sharp wire | Cuts 或 breaking | 检查 apparatus；佩戴 eye protection；破损器材停止使用。 |
+| Laser / bright light | Eye damage | 不直视 beam；使用 beam stop，并限制 beam path。 |
+
+优先写 **elimination or reduction of risk**：例如在 load 下方放置 protective tray、把 apparatus securely clamp、使用 insulation 和 heatproof mat。Safety measure 也不能改变 experiment 的 independent variable 或使 measurement method 失效。
+
+## 3.1.8 Uncertainty and systematic errors / uncertainty 与 systematic errors
+
+### Random error vs systematic error
+
+**Random error** 会使 readings 在 true value 周围向上或向下波动。Repeat readings、mean、较清晰的 reference point 和更好的 measurement technique 可以减小它的影响。
+
+**Systematic error** 会让 readings 整体偏高、偏低，或以固定方式偏离 true relationship。典型来源包括 zero error、错误 calibration、parallax 的固定方向，或 apparatus 的 alignment 不正确。Repeating the same reading **不会** remove systematic error。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-planning-i/systematic-error-graph.png){fig-alt="Independently extracted graph showing measured values offset from expected values, illustrating systematic error"}
+
+Systematic error 常表现为 graph 的 intercept 或整体位置出现 offset；要检查 zero、calibration 和 method，而不是只增加 repeats。
+:::
+
+### Absolute and percentage uncertainty / absolute 与 percentage uncertainty
+
+在题目没有另行规定时，常用的 exam convention 是：
+
+- digital instrument：absolute uncertainty 常取 ±1 last displayed digit；
+- analogue scale：常取 ±half the smallest division；
+- percentage uncertainty：
+
+$$
+\text{percentage uncertainty}
+=\frac{\text{absolute uncertainty}}{\text{measured value}}\times100\%.
+$$
+
+当一个 quantity 由多个 measurements 计算得到，absolute uncertainties 通常按题目要求相加；对于 product、quotient 或 power，percentage uncertainties 通常相加。例如：
+
+$$
+A=\frac{\pi d^2}{4}
+\quad\Rightarrow\quad
+\frac{\Delta A}{A}\approx 2\frac{\Delta d}{d}.
+$$
+
+因此测量细 wire 的 diameter 时，diameter 的 uncertainty 会被平方关系放大到 area 和 Young's modulus 的结果中。
+
+### Graph evaluation / graph 的 evaluation
+
+画 graph 时：
+
+- axes 写 physical quantity、symbol 与 unit；
+- 使用合理的 scale，让 data spread 占据 graph 的大部分；
+- 标出 uncertainty bars（如果题目或数据提供 uncertainty）；
+- 画一条代表 trend 的 **line of best fit**，不要逐点连接；
+- 需要时比较 best-fit gradient 与 maximum / minimum plausible gradient。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-planning-i/graph-data-analysis.png){fig-alt="Independently extracted graph-analysis diagram showing measured data, expected values and a trend line"}
+
+Graph 不是装饰：gradient、intercept、trend 和 data spread 都可能是 conclusion 的 evidence。
+:::
+
+## 3.1.9 Wider implications and practical judgement / wider implications 与 practical judgement
+
+实验设计还应考虑 **wider implications**：
+
+- safety of the experimenter and others nearby；
+- energy consumption、waste 和 environmental impact；
+- apparatus 的 cost、availability、durability 与 maintenance；
+- 对 human、animal、environment 或 sensitive materials 的 ethical impact；
+- 是否可以用较少资源得到同样可信的 conclusion。
+
+例如，为了提高 temperature change 的 signal，可以减少 heat loss，但不能忽略 apparatus 的 maximum safe temperature；为了获得更多 data points，也不应无理由地浪费 sample 或 energy。好的 practical judgement 是在 accuracy、safety、cost 和 sustainability 之间作合理平衡。
+
+## Worked planning example / 综合 planning 例题
+
+设计一个 investigation，研究 applied force 对 metal wire extension 的影响，并用 data 求 **Young's modulus**。
+
+### Method / 方法
+
+1. 将 wire securely clamp，测量 original length $L$；
+2. 用 micrometer 在多个位置和方向测量 diameter $d$，计算 $A=\pi d^2/4$；
+3. 先加一个 small preload，使 wire straight，并把 fiducial marker 与 ruler 对齐；
+4. 逐步增加 known masses，令 applied force 为 $F=mg$；
+5. 每次等 wire stationary，读取 extension $\Delta L$，并重复 readings；
+6. 不超过 elastic limit 或 apparatus safe limit；卸载后检查 wire 是否回到原长度；
+7. 作 stress-strain graph，或作 $F$ against $\Delta L$ graph。
+
+### Analysis / 分析
+
+在 elastic、linear region：
+
+$$
+E=\frac{\text{stress}}{\text{strain}}
+=\frac{F/A}{\Delta L/L}
+=\frac{FL}{A\Delta L}.
+$$
+
+若 graph 的 vertical axis 是 $F$、horizontal axis 是 $\Delta L$，gradient $G=F/\Delta L$，因此：
+
+$$
+E=G\frac{L}{A}.
+$$
+
+答案中应同时出现 apparatus choice、control variables、repeat readings、safe loading、uncertainty 与 equation；只写公式不构成完整 planning method。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### 1. Range vs resolution
+
+一个 instrument 的 range 足够，但 resolution 不足，会出现什么问题？
+
+::: {.answer-panel}
+较小的变化可能无法被区分，导致 percentage uncertainty 较大；应选 resolution 更好的、且 range 仍然足够的 instrument。
+:::
+:::
+
+::: {.question-card}
+### 2. Variables
+
+研究 wire 的 extension 与 force 的关系时，写出一个 independent variable、dependent variable 和 control variable。
+
+::: {.answer-panel}
+Independent variable 是 applied force；dependent variable 是 extension；control variable 可以是 wire 的 original length、material、diameter 或 temperature。
+:::
+:::
+
+::: {.question-card}
+### 3. Repeats
+
+为什么 repeat readings 可以减小 random error，但不能消除 zero error？
+
+::: {.answer-panel}
+Random error 的方向会变化，mean 可以让正负偏差部分抵消；zero error 是每次都以相同方向偏移的 systematic error，重复同一个有偏的 apparatus reading 不会改变 offset。
+:::
+:::
+
+::: {.question-card}
+### 4. Calibration
+
+为什么要记录 standard value 与 instrument reading，而不只是做 zero check？
+
+::: {.answer-panel}
+Zero check 主要发现 zero offset；多个 standard values 才能发现 scale factor、non-linearity 或不同范围内的 correction，并建立 calibration curve。
+:::
+:::
+
+::: {.question-card}
+### 5. Graph
+
+一个 graph 的 data points 近似成直线，但整条 line 与 origin 有明显 offset。首先检查什么？
+
+::: {.answer-panel}
+先检查 zero error、calibration、axes/units、alignment 和 method 中的固定偏差；这更像 systematic error，而不是单纯增加 repeats 就能解决的 random error。
+:::
+:::
+
+## Exam checklist / 考试 checklist
+
+- [ ] 每个 measured quantity 都有 suitable apparatus，并解释 selection reason。
+- [ ] 写清 instrument 的 range、resolution、zero check 与 calibration。
+- [ ] 明确 independent、dependent、control variables。
+- [ ] 说明如何改变变量、何时读数、如何进行 repeats 和 mean。
+- [ ] data table 的 headings 有 symbol 与 unit；graph 的 axes 有 label 与 scale。
+- [ ] 区分 random error、systematic error、accuracy、precision 和 uncertainty。
+- [ ] 写具体 hazard 与 control measure，并检查 apparatus safe limit。
+- [ ] 用 equation 把 readings、gradient 或 calculated quantity 连接到 conclusion。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页根据 `3. Practical Skills in Physics I.pdf` 的 **Practical Skills I: Planning（3.1–3.10）** 整理，覆盖 PDF pp.2–29。页面中的 apparatus、calibration、data table 与 error graph 为从原始 note 中独立提取并整理的可单独使用图像；正文以中文解释，专业词汇保留 English。
+:::

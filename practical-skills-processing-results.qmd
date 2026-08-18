@@ -1,0 +1,484 @@
+---
+title: "3.3 Practical Skills III: Processing Results"
+subtitle: "Calculations, graphs, units, relationships, error reduction and uncertainty / calculations、graphs、units、errors 与 uncertainty"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- process raw readings into means, derived quantities and useful data tables;
+- plot a graph with correct axes, scale, units, points and line of best fit;
+- calculate and interpret a **gradient** and **intercept**;
+- use SI base units and derived units consistently;
+- linearise relationships using reciprocals, powers or logarithms;
+- identify errors and suggest practical improvements;
+- calculate absolute, fractional and percentage uncertainty, including uncertainty propagation.
+
+::: {.study-card}
+### The processing chain / processing 的主线
+
+原始 data 只有经过透明、可重复的处理，才可以支持一个 physical conclusion：
+
+$$
+\text{raw readings}
+\rightarrow \text{mean / derived quantity}
+\rightarrow \text{graph}
+\rightarrow \text{gradient or intercept}
+\rightarrow \text{physical constant}
+\rightarrow \text{uncertainty and conclusion}.
+$$
+
+每一步都要保留 units、appropriate significant figures 和 calculation method。不要让 graph 或 calculator 输出制造出超过原始 apparatus precision 的“虚假精度”。
+
+<span class="tag">Calculations</span>
+<span class="tag">Graphs</span>
+<span class="tag">SI units</span>
+<span class="tag">Gradient</span>
+<span class="tag">Uncertainty</span>
+:::
+
+## 3.3.1 Calculations using experimental data / 用 experimental data 做 calculations
+
+### Process raw readings first / 先处理 raw readings
+
+对每个 condition，先保留 individual readings，再计算 mean：
+
+$$
+\bar{x}=\frac{x_1+x_2+\cdots+x_n}{n}.
+$$
+
+如果实验测量 voltage 和 current，则可以由 Ohm's law 的形式求 resistance：
+
+$$
+R=\frac{V}{I}.
+$$
+
+建议在 data table 中同时保留 $V$、$I$、$\bar I$ 和 $R$，并把 units 写在 headings 中。计算时应使用 unrounded intermediate values，最后一步才按 data precision round。
+
+### Derived quantities / derived quantities
+
+常见的 processing calculations 包括：
+
+| Quantity | Equation | Processing point |
+|---|---|---|
+| Average time | $\bar{t}=\frac{t_1+t_2+t_3}{3}$ | 先检查 anomalous reading，再决定是否重新测量。 |
+| Resistance | $R=V/I$ | $V$ 与 $I$ 必须来自相同 operating condition。 |
+| Density | $\rho=m/V$ | 体积和质量的 units 必须 compatible。 |
+| Speed | $v=s/t$ | 需要记录 distance 与 time 的 uncertainties。 |
+| Young's modulus | $E=FL/(A\Delta L)$ | $d$ 的 uncertainty 会通过 $A=\pi d^2/4$ 传递。 |
+| Count rate | $C=N/t$ | 若有 background，先按题目要求 subtract background count。 |
+
+### Worked example / 例题 · average and resistance
+
+某一 wire length 下测得 current readings 为 $1.34\ \mathrm{A}$、$1.34\ \mathrm{A}$ 和 $1.35\ \mathrm{A}$，同时 potential difference 为 $4.00\ \mathrm{V}$。
+
+$$
+\bar I=\frac{1.34+1.34+1.35}{3}=1.343\ldots\ \mathrm{A}
+$$
+
+用未 round 的 mean 计算：
+
+$$
+R=\frac{4.00}{1.343\ldots}=2.98\ \Omega\quad\text{(3 s.f.)}.
+$$
+
+如果 raw readings 只有 3 s.f.，不要把 final answer 写成 $2.97845\ \Omega$。Calculator digits 不是 measurement precision。
+
+## 3.3.2 Plotting graphs / plotting graphs
+
+Graph 的目的是让 relationship、trend、gradient、intercept 和 anomaly 可见。一个合格的 graph 应包括：
+
+1. horizontal axis 放 independent variable，vertical axis 放 dependent variable；
+2. axes label 包含 quantity、symbol 和 unit，例如 `Length L / m`；
+3. scale 使用 equal intervals，并让 data occupy graph 的大部分区域；
+4. plot each point accurately；
+5. 在 points 周围保留足够空间，必要时画 uncertainty bars；
+6. 画一条代表 overall trend 的 **line of best fit**，不要逐点连接；
+7. 标出明显 anomaly，但不能未经解释地删掉它。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/graph-axes.png){fig-alt="Independently extracted graph example showing correctly labelled resistance and length axes and a gradient construction"}
+
+Axes 的 label 同时告诉读者 quantity、symbol 和 unit；graph 的 gradient 的 unit 由 vertical-axis unit 除以 horizontal-axis unit 得到。
+:::
+
+### Scale and plotting points / scale 与 plotting
+
+合适的 scale 应：
+
+- 使用 1、2 或 5 等简单 subdivisions；
+- 让 graph 覆盖 page 的大部分，而不是把 points 压在角落；
+- 对每个 large square 保持相同 numerical interval；
+- 不要为了让 line 通过 origin 而强行改变 axis scale。
+
+如果 data points 有 spread，line of best fit 应使 points 大致均匀分布在 line 两侧。不要让 line 连接每一个 point，也不要因为某一个 point 偏离预期就自动把它移走。
+
+### Gradient and intercept / gradient 与 intercept
+
+选取 line 上相距尽可能远的两个点，而不是只使用相邻 data points：
+
+$$
+\text{gradient}=\frac{\Delta y}{\Delta x}
+=\frac{y_2-y_1}{x_2-x_1}.
+$$
+
+如果 equation 可以写成 $y=mx+c$，那么：
+
+- gradient $m$ 对应 physical relationship 中的 coefficient；
+- intercept $c$ 可能是 background、zero offset、initial value 或 physical constant；
+- gradient 的 unit 是 $y$ 的 unit 除以 $x$ 的 unit。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/gradient-diagram.png){fig-alt="Independently extracted graph diagram showing gradient as rise divided by run"}
+
+gradient triangle 应画在 line of best fit 上，并使用较大的 rise 和 run，以降低读 graph 的 percentage error。
+:::
+
+### Finding uncertainty in a gradient / gradient 的 uncertainty
+
+如果题目要求估计 gradient uncertainty，可画 **maximum gradient** 与 **minimum gradient**：
+
+$$
+\Delta m=\frac{m_{\max}-m_{\min}}{2},
+\qquad
+\text{percentage uncertainty in }m
+=\frac{\Delta m}{m}\times100\%.
+$$
+
+maximum / minimum lines 必须仍然与 data 的 uncertainty bars 相容。不要把一条明显不符合数据的 line 当作 maximum gradient。
+
+## 3.3.3 Using units correctly / 正确使用 units
+
+### SI base units / SI base units
+
+尽可能把 input quantities 转换为 **SI base units**，再代入 equation：
+
+| Quantity | SI unit | Symbol |
+|---|---|---:|
+| Length | metre | m |
+| Mass | kilogram | kg |
+| Time | second | s |
+| Current | ampere | A |
+| Temperature | kelvin | K |
+| Amount of substance | mole | mol |
+| Luminous intensity | candela | cd |
+
+常见 derived units：
+
+$$
+\mathrm{N}=\mathrm{kg\,m\,s^{-2}},
+\qquad
+\mathrm{J}=\mathrm{kg\,m^2\,s^{-2}},
+\qquad
+\mathrm{W}=\mathrm{J\,s^{-1}},
+$$
+
+$$
+\mathrm{Pa}=\mathrm{N\,m^{-2}},
+\qquad
+\Omega=\mathrm{V\,A^{-1}}.
+$$
+
+### Prefixes / prefixes
+
+| Prefix | Symbol | Factor |
+|---|---:|---:|
+| kilo | k | $10^3$ |
+| mega | M | $10^6$ |
+| milli | m | $10^{-3}$ |
+| micro | $\mu$ | $10^{-6}$ |
+| nano | n | $10^{-9}$ |
+
+例如 $250\ \mathrm{mm}=0.250\ \mathrm{m}$，$3.2\ \mathrm{k}\Omega=3.2\times10^3\ \Omega$。代入 equation 前要特别检查 $\mathrm{cm^2}$、$\mathrm{mm^2}$ 和 $\mathrm{cm^3}$ 的 conversion；面积和体积的 prefix 会被平方或立方。
+
+### Dimensional check / dimensional check
+
+把 equation 两边的 units 展开，可以发现 calculation 或 transcription error。例如：
+
+$$
+[v]=\frac{\mathrm{m}}{\mathrm{s}}=\mathrm{m\,s^{-1}},
+\qquad
+[R]=\frac{\mathrm{V}}{\mathrm{A}}=\Omega.
+$$
+
+如果 equation 左右两边的 dimensions 不一致，至少有一个 quantity、prefix 或 equation 被写错。
+
+## 3.3.4 Identifying graphical relationships / 从 graph 识别 relationship
+
+先画原始 variables 的 graph，再观察 shape。常见 relationships 包括：
+
+| Relationship | Original graph | Linearising graph |
+|---|---|---|
+| Direct proportion | $y$ against $x$ is a straight line through origin | 不需要 transform。 |
+| Linear with intercept | $y$ against $x$ is straight but not through origin | gradient 为 coefficient，intercept 为 constant。 |
+| Inverse proportion | $y\propto1/x$ | plot $y$ against $1/x$。 |
+| Square relationship | $y\propto x^2$ | plot $y$ against $x^2$。 |
+| Square-root relationship | $y\propto\sqrt{x}$ | plot $y$ against $\sqrt{x}$。 |
+| Exponential relationship | curved graph | plot $\ln y$ against $x$，或按 model 选择 log transform。 |
+
+### Linearising a relationship / linearising
+
+如果理论 model 是：
+
+$$
+y=kx^2,
+$$
+
+则把 $x^2$ 放在 horizontal axis、$y$ 放在 vertical axis；line 的 gradient 就是 $k$。若 model 是 $y=k/x$，则 plot $y$ against $1/x$。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/log-graph.png){fig-alt="Independently extracted transformed graph illustrating how logarithmic scaling can linearise a decay relationship"}
+
+Transformation 的目的不是让 graph 看起来漂亮，而是把 model 的 coefficient 变成可由 gradient 或 intercept 求出的 quantity。
+:::
+
+### Exponential and decay data / exponential 与 decay data
+
+Exponential decay 在 ordinary axes 上通常是 curve；如果取合适的 logarithm，可能变成 straight line。例如：
+
+$$
+N=N_0e^{-\lambda t}
+\quad\Rightarrow\quad
+\ln N=\ln N_0-\lambda t.
+$$
+
+plot $\ln N$ against $t$ 后，gradient 为 $-\lambda$，intercept 为 $\ln N_0$。使用 logarithm 前要确认 $N$ 为 positive，并在 table 中明确写出 transformed quantity 与 unit / dimension。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/linear-decay.png){fig-alt="Independently extracted ordinary-axis graph showing percentage of nuclei remaining against number of half-lives"}
+
+原始 decay curve 通过 half-life、gradient 或 logarithmic transformation 可以进一步分析；不要把 curved graph 误判为“没有 relationship”。
+:::
+
+## 3.3.5 Interpreting graphs / interpreting graphs
+
+按以下顺序解释 graph：
+
+1. **Describe the trend**：positive / negative、linear / curved、increasing gradient / decreasing gradient；
+2. **Use data**：引用 graph 上的 points、range 或 gradient，而不是只写 “it increases”；
+3. **Connect to physics**：说明 trend 与 equation、model 或 physical mechanism 的关系；
+4. **Use intercept**：判断是否存在 background、zero error 或 initial condition；
+5. **Evaluate spread**：指出 points 是否 close to line、是否有 anomaly 或大 uncertainty。
+
+例如，如果 $R$ against $L$ 是通过 origin 的 straight line：
+
+$$
+R=\frac{\rho L}{A}
+\quad\Rightarrow\quad
+\text{gradient}=\frac{\rho}{A}.
+$$
+
+因此 gradient 的 unit 应为 $\Omega\ \mathrm{m^{-1}}$，乘以 area $A$ 后可求 resistivity $\rho$。若 intercept 明显不为 zero，要检查 contact resistance、zero offset 或 model 的适用性。
+
+## 3.3.6 Reducing errors / reducing errors
+
+### Random error / random error
+
+减少 random error 的 practical actions：
+
+- repeat readings，计算 mean；
+- 对 periodic timing 测量多个 cycles；
+- 使用更清楚的 fiducial marker 或 data logger；
+- 增加 total measured quantity，例如测量较长 distance 或较多 oscillations；
+- 选择更高 resolution 的 instrument，但仍需匹配 range。
+
+### Systematic error / systematic error
+
+减少 systematic error 的 actions：
+
+- start 前后进行 zero check；
+- 用 standard 或 known value 做 calibration；
+- 使用 set square、plumb line、spirit level 检查 alignment；
+- 固定 eye level 和 viewing position，避免 consistent parallax；
+- switch off circuit 后重新接线，确保 circuit arrangement 正确；
+- 检查 temperature、background、contact resistance 等 control variables。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/precision-accuracy.png){fig-alt="Independently extracted target diagrams comparing accuracy and precision"}
+
+Precision 关注 readings 彼此接近；accuracy 关注 readings 接近 true value。重复测量可以提高 precision 的 estimate，但不能自动提高 accuracy。
+:::
+
+## 3.3.7 Suggesting improvements / suggesting improvements
+
+高质量 improvement 必须是 **specific**，并说明它降低哪一种 error 或改善哪一个 quantity。例如：
+
+| Observation / problem | Improvement | Expected effect |
+|---|---|---|
+| Timing one oscillation | time 10 complete oscillations and divide by 10 | 减小 reaction-time 的 percentage effect。 |
+| Points occupy a narrow range | extend independent variable over safe range | 更清楚地判断 gradient 或 non-linearity。 |
+| Ruler reading changes with eye position | use a fiducial marker / set square at fixed eye level | 减少 parallax error。 |
+| Line has non-zero intercept when it should pass origin | zero the instrument and check calibration / contacts | 减少 systematic offset。 |
+| Diameter uncertainty dominates final result | use micrometer and measure several positions | 降低 diameter 的 percentage uncertainty，并检查 uniformity。 |
+| Manual readings fluctuate quickly | use a data logger or digital sensor | 增加 sampling consistency，减少 observer timing error。 |
+
+不要写只会改变 precision 的 improvement 来解决 systematic error，也不要写 “use better equipment” 而不说明 equipment 如何更合适。
+
+## 3.3.8 Uncertainties / uncertainties
+
+### Absolute, fractional and percentage uncertainty
+
+**Absolute uncertainty** 与 reading 使用相同 unit；**fractional uncertainty** 没有 unit；**percentage uncertainty** 是 fractional uncertainty 的百分数：
+
+$$
+\text{fractional uncertainty}
+=\frac{\Delta x}{x},
+\qquad
+\text{percentage uncertainty}
+=\frac{\Delta x}{x}\times100\%.
+$$
+
+对 analogue scale，常用 convention 是：
+
+$$
+\Delta x\approx\pm\frac{1}{2}(\text{smallest scale division}).
+$$
+
+对 digital instrument，通常按题目 convention 取 ±1 last displayed digit。对 repeated readings，若 readings 的 spread 反映 random variation，可以用：
+
+$$
+\Delta x\approx\pm\frac{x_{\max}-x_{\min}}{2}.
+$$
+
+若题目提供了明确 uncertainty，应优先使用题目数据。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/uncertainty-example.png){fig-alt="Independently extracted analogue ammeter example showing a 1.6 mA reading, half-division absolute uncertainty and percentage uncertainty"}
+
+例如 smallest division 为 $0.2\ \mathrm{mA}$，reading 为 $1.6\ \mathrm{mA}$，则 absolute uncertainty 可取 $\pm0.1\ \mathrm{mA}$，percentage uncertainty 为 $0.1/1.6\times100\%=6.25\%$。
+:::
+
+### Uncertainty propagation / uncertainty propagation
+
+对计算得到的 quantity：
+
+- **addition / subtraction**：absolute uncertainties add；
+- **multiplication / division**：percentage uncertainties add；
+- **raising to a power**：percentage uncertainty 乘以该 power。
+
+例如 $v=s/t$：
+
+$$
+\frac{\Delta v}{v}
+=\frac{\Delta s}{s}+\frac{\Delta t}{t}.
+$$
+
+例如 $A=\pi d^2/4$：
+
+$$
+\frac{\Delta A}{A}=2\frac{\Delta d}{d}.
+$$
+
+所以一个看似小的 diameter uncertainty，可能对 area、resistivity 或 Young's modulus 造成较大的 percentage effect。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/percentage-uncertainty.png){fig-alt="Independently extracted worked example showing percentage uncertainty propagation for a speed calculated from distance divided by time"}
+
+先计算 fractional / percentage uncertainty，再乘回 result 得到 absolute uncertainty；最后按 appropriate significant figures 表达。
+:::
+
+### Uncertainty in graph-derived quantities / graph-derived quantities 的 uncertainty
+
+如果 physical constant 由 gradient 求出，应同时考虑：
+
+- graph 的 point scatter 与 uncertainty bars；
+- maximum / minimum gradient 的 spread；
+- gradient equation 中其他 measured quantities 的 uncertainties；
+- axes scale、units 和 transformed variables 是否正确。
+
+例如 $\rho=A\times\text{gradient}$，则 resistivity 的 percentage uncertainty 要结合 area uncertainty 与 gradient uncertainty；不能只报告 calculator 给出的 digits。
+
+## Worked processing example / 综合 processing 例题
+
+实验研究 wire length $L$ 与 resistance $R$ 的关系。已知 wire 的 cross-sectional area $A$，作 $R$ against $L$ graph 得到 line of best fit。
+
+### Processing / 处理步骤
+
+1. 对每个 length，使用 repeated current readings 计算 $\bar I$；
+2. 用 $R=V/\bar I$ 求每个 data point 的 resistance；
+3. 把 $L$ 转换为 metre、$R$ 保留 $Omega$，在 headings 中写 units；
+4. plot $R$ against $L$，用合理 scale 和 line of best fit；
+5. 用 graph 上两个远距离点求 $G=\Delta R/\Delta L$；
+6. 由 $R=\rho L/A$ 得：
+
+$$
+\rho=GA;
+$$
+
+7. 用 gradient uncertainty 和 $A$ 的 uncertainty 估计 $\rho$ 的 final uncertainty；
+8. 检查 intercept、anomalies 和 line 的 spread，再作 conclusion。
+
+### Interpretation / interpretation
+
+如果 points 接近一条通过 origin 的 straight line，说明在实验范围内 $R$ 与 $L$ 近似 directly proportional。若 intercept 显著不为 zero，可能存在 lead/contact resistance 或 zero offset；应在 evaluation 中检查，而不能直接把 intercept 当成 random scatter。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### 1. Gradient
+
+为什么求 gradient 时应使用 line 上相距较远的两个 points？
+
+::: {.answer-panel}
+较大的 rise 和 run 可以减少读图和 scale resolution 对 gradient 的相对影响；应使用 line of best fit 上的 points，而不一定是 raw data points。
+:::
+:::
+
+::: {.question-card}
+### 2. Units
+
+将 $250\ \mathrm{mm}$ 转换为 SI unit，并说明为什么面积 conversion 不能只乘 $10^{-3}$。
+
+::: {.answer-panel}
+$250\ \mathrm{mm}=0.250\ \mathrm{m}$。面积单位是长度的 square，例如 $1\ \mathrm{mm^2}=10^{-6}\ \mathrm{m^2}$，所以 conversion factor 要平方。
+:::
+:::
+
+::: {.question-card}
+### 3. Relationship
+
+若理论上 $y\propto1/x$，应画哪个 transformed graph 来检验 relationship？
+
+::: {.answer-panel}
+画 $y$ against $1/x$；如果得到接近通过 origin 的 straight line，则支持 $y\propto1/x$。
+:::
+:::
+
+::: {.question-card}
+### 4. Propagation
+
+若 $v=s/t$，$s$ 的 percentage uncertainty 为 2%，$t$ 的 percentage uncertainty 为 3%，$v$ 的 percentage uncertainty 约是多少？
+
+::: {.answer-panel}
+对于 quotient，percentage uncertainties add，所以约为 $2\%+3\%=5\%$。
+:::
+:::
+
+::: {.question-card}
+### 5. Improvement
+
+为什么 “take more readings” 不一定能解决一个明显的 non-zero intercept？
+
+::: {.answer-panel}
+Non-zero intercept 可能来自 zero error、calibration 或 contact resistance 等 systematic error；增加 repeats 主要处理 random error，应先检查 zero、calibration、alignment 和 model。
+:::
+:::
+
+## Exam checklist / 考试 checklist
+
+- [ ] 保留 raw readings，先求 mean，再计算 derived quantity。
+- [ ] intermediate calculations 不过早 round；final answer 与 data precision 一致。
+- [ ] graph axes 有 quantity、symbol、unit 和合理 scale。
+- [ ] 使用 line of best fit，不逐点连接；gradient 用远距离 points。
+- [ ] graph-derived constant 的 unit 与 equation 相匹配。
+- [ ] 能用 reciprocal、power 或 log transform 检验 graphical relationship。
+- [ ] 区分 random error、systematic error、precision 与 accuracy。
+- [ ] improvement 写出具体 apparatus / method change 及其 effect。
+- [ ] 会计算 absolute、fractional、percentage uncertainty 和 uncertainty propagation。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页根据 `3. Practical Skills in Physics I.pdf` 的 **Practical Skills I: Processing Results（3.17–3.25）** 整理，覆盖 PDF pp.43–74。页面中的 graph axes、gradient、graphical relationships、accuracy / precision 与 uncertainty 图像为从原始 note 中独立提取并整理的可单独使用图像；正文以中文解释，专业词汇保留 English。
+:::

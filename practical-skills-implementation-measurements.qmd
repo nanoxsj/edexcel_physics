@@ -1,0 +1,347 @@
+---
+title: "3.2 Practical Skills II: Implementation & Measurements"
+subtitle: "Number and range of readings, significant figures, anomalies, micrometer readings and experimental evaluation / readings、significant figures、anomalies 与 experiment evaluation"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- choose a suitable **number** and **range** of readings;
+- record measurements using consistent **significant figures** and units;
+- calculate a mean and identify an **anomalous reading**;
+- read a **micrometer screw gauge**, including main-scale and thimble readings;
+- use fiducial markers, set squares and plumb lines to improve an experimental setup;
+- evaluate the quality of an experiment and suggest specific improvements.
+
+::: {.study-card}
+### The implementation chain / implementation 的主线
+
+Implementation 阶段的目标，是把 planning 变成一组可以支持 conclusion 的 data：
+
+$$
+\text{check the setup}
+\rightarrow \text{take enough readings}
+\rightarrow \text{cover a useful range}
+\rightarrow \text{record consistently}
+\rightarrow \text{identify anomalies}
+\rightarrow \text{evaluate the method}.
+$$
+
+读数不是越多越好、数字也不是写得越多越精确。每一项 measurement 都要与 apparatus 的 resolution、实验的 model 和最终的 uncertainty 相匹配。
+
+<span class="tag">Implementation</span>
+<span class="tag">Readings</span>
+<span class="tag">Range</span>
+<span class="tag">Significant figures</span>
+<span class="tag">Anomalies</span>
+:::
+
+## 3.2.1 Number of readings / readings 的数量
+
+一个好的 data set 不应只包含每个 condition 的一次 reading。对同一个 setting 进行 **repeat readings**，可以观察 random variation、计算 mean，并帮助识别 anomaly。常见的 practical convention 是每个 setting 记录 **3–5 readings**；最终应以题目要求、时间和 apparatus 的 precision 为准。
+
+例如测量不同 height 下的 time，可以预先设计：
+
+| Height $h$/m | Time $t_1$/s | Time $t_2$/s | Time $t_3$/s | Average time $\bar t$/s |
+|---:|---:|---:|---:|---:|
+| 0.10 |  |  |  |  |
+| 0.15 |  |  |  |  |
+| 0.20 |  |  |  |  |
+| 0.25 |  |  |  |  |
+| 0.30 |  |  |  |  |
+
+平均值为：
+
+$$
+\bar{t}=\frac{t_1+t_2+t_3}{3}.
+$$
+
+### Why repeat readings? / 为什么要 repeat
+
+- 对 stopwatch timing，reaction time 的正负 variation 可以部分抵消；
+- 通过比较 readings 的 spread，可以判断 result 是否 repeatable；
+- 如果一个 reading 与其余 readings 明显不同，可以进一步检查 apparatus 或重新测量；
+- 对 periodic motion，测量多个 complete cycles 再除以 cycle number，通常比只测一个 cycle 更可靠。
+
+但 repeats 不能消除 systematic error。例如 ruler 的 zero mark 偏移、仪器 calibration 错误或固定的 parallax direction，会使每一次 reading 都朝同一方向偏移。
+
+## 3.2.2 Range of measurements / measurements 的 range
+
+除了 readings 的数量，还要选择合适的 **range of measurements**。Independent variable 的 values 应覆盖足够宽的 interval，使 relationship 的趋势清楚，而不是集中在很小的一段。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation/range-comparison.png){fig-alt="Independently extracted comparison showing why a large range of readings can reveal a change in the relationship between current and potential difference"}
+
+只有在较宽的 range 内取 readings，才更有机会看出 relationship 的 change，例如 graph 是否开始弯曲或出现 non-linear behaviour。
+:::
+
+选择 range 时应考虑：
+
+- low value 不要小到 measurement uncertainty 占结果的比例过大；
+- high value 不要超过 apparatus 的 safe operating limit 或使 sample permanent damage；
+- readings 的 interval 应覆盖 data set，而不是全部挤在一个小区间；
+- 若要判断 graph 是否 linear，至少应包括足够多的 points，观察两端和中间的 trend；
+- 如果 independent variable 不能连续改变，应使用尽可能多的 realistic settings。
+
+### Example: current–potential difference / current–potential difference 例子
+
+若研究某个 component 的 $I$–$V$ relationship，只在 $0.09\ \mathrm{V}$ 到 $0.11\ \mathrm{V}$ 内取 readings，可能看不出整个 device 的 behaviour。扩展 voltage range 可以发现 resistance 是否改变；但 range 不能超过 component 的 maximum current、maximum power 或 safe temperature。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation/range-table.png){fig-alt="Independently extracted data table template showing wire length, repeated current readings, average current and resistance"}
+
+Data table 可以同时体现 range、repeat readings、average 和 calculated quantity；units 应放在 column heading。
+:::
+
+## 3.2.3 Significant figures and decimal places / significant figures 与 decimal places
+
+**Significant figures** 表示 result 中有 measurement information 的 digits。记录时应遵守：
+
+- 不要写出超过 instrument resolution 所支持的 digits；
+- 同一 data set 中相同 quantity 通常使用一致的 decimal places；
+- intermediate calculations 保留足够 digits，最后一步再 round；
+- final answer 的 significant figures 不应暗示比原始 readings 更高的 precision；
+- leading zeros 不算 significant figures；interior zeros 和明确的 trailing zeros 可以算。
+
+### Examples / 例子
+
+| Value | Significant figures | Reason |
+|---:|---:|---|
+| $0.00470$ | 3 s.f. | 前面的 zeros 只是定位小数点；$4,7,0$ 是 significant。 |
+| $0.0400$ | 3 s.f. | 两个 trailing zeros 说明 measurement precision。 |
+| $5700$ | ambiguous | 应写成 $5.7\times10^3$ 或题目指定的形式，避免不清楚。 |
+| $0.900$ | 3 s.f. | 两个 trailing zeros 表示读数记录到千分位。 |
+
+例如，如果 calculation 得到 $1.0478$，而 input data 只支持 3 s.f.，final value 应报告为：
+
+$$
+1.0478\ \longrightarrow\ 1.05\quad\text{(3 s.f.)}.
+$$
+
+**Decimal places** 和 significant figures 不是同一件事：$0.12$ 有 2 decimal places，也有 2 s.f.；但 $0.0012$ 有 4 decimal places，却只有 2 s.f.。
+
+## 3.2.4 Anomalous readings / anomalous readings
+
+一个 **anomalous reading** 是明显偏离其他 readings 或 line of best fit 的 data point。它可能来自：
+
+- reading 或 unit transcription 错误；
+- apparatus 被碰动、未归零或 setup alignment 改变；
+- observer 的 timing、parallax 或 scale reading 错误；
+- sample 在实验中发生了 unexpected change。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation/anomalous-reading.png){fig-alt="Independently extracted graph showing one anomalous data point separated from the general trend"}
+
+Graph 上远离 general trend 的 point 可能是 anomaly，但必须结合 original data 和 experimental record 判断，不能只因为它不符合预期就删除。
+:::
+
+### A safe decision process / 判断步骤
+
+1. **Identify**：在 table 或 graph 中标记 suspected anomaly；
+2. **Check**：检查原始 reading、unit、calculation、apparatus 和 method；
+3. **Repeat**：若条件允许，重新测量同一个 setting；
+4. **Record**：保留原始 data，并清楚标记重复或 discarded reading；
+5. **Analyse**：只有在有合理 experimental evidence 时，才在 mean 或 line of best fit 中排除它。
+
+如果 anomaly 是真实的 physical effect，而不是 mistake，就不应删除。例如 temperature 改变导致 resistance 真正发生突变，可能正是研究对象的一部分。
+
+## 3.2.5 Using a micrometer / 使用 micrometer screw gauge
+
+**Micrometer screw gauge** 用来测量 small length、wire diameter 或 thin sheet thickness。它的 main parts 包括 **anvil**, **spindle**, **sleeve**, **thimble**, **ratchet** 和 **C-frame**。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation-measurements/micrometer-components.png){fig-alt="Independently extracted labelled diagram of a micrometer screw gauge showing anvil, spindle, sleeve, thimble, ratchet and C-frame"}
+
+使用 ratchet 轻轻夹紧 object，避免用力过大使 object 变形或改变 reading。
+:::
+
+### Reading procedure / 读数步骤
+
+1. 检查 jaws closed 时的 **zero reading**；若不是 zero，记录 zero error；
+2. 使用 ratchet 让 spindle 与 object 接触，避免直接拧 thimble 过紧；
+3. 先读 sleeve 上的 **main scale**，注意是否已经经过 half-millimetre mark；
+4. 找出与 datum line 对齐的 thimble division；
+5. 把 main-scale reading 与 thimble reading 相加；
+6. 重复测量 wire 的不同位置和方向，检查 diameter 是否 uniform。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation-measurements/micrometer-reading.png){fig-alt="Independently extracted micrometer reading diagram showing a 2.5 mm main-scale reading, a 0.17 mm thimble reading and a final 2.67 mm result"}
+
+示例中：
+
+$$
+\text{reading}=2.50\ \mathrm{mm}+17(0.01\ \mathrm{mm})=2.67\ \mathrm{mm}.
+$$
+:::
+
+若存在 zero error，先按题目给出的 sign convention 进行 correction。例如 instrument closed 时读数为 $+0.03\ \mathrm{mm}$，则 corrected reading 通常为 observed reading $-0.03\ \mathrm{mm}$；具体要以题目对 positive / negative zero error 的定义为准。
+
+## 3.2.6 Evaluating the experimental setup / 检查 experimental setup
+
+开始记录 readings 前，应检查 apparatus 是否 **level**, **vertical**, **perpendicular** 和 securely fixed。一个小的 alignment error 可能成为 systematic error，尤其是在 measurement difference 很小的时候。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation/alignment-checks.png){fig-alt="Independently extracted diagram showing a set square and plumb line used to check a metre ruler is horizontal and the setup is vertical"}
+
+用 set square 检查 right angle，用 plumb line 检查 vertical alignment，用 ruler 或 spirit level 检查 measurement direction。
+:::
+
+### Examples of additional apparatus / additional apparatus 的作用
+
+#### Fiducial marker for timing / 用 fiducial marker 统一 reference point
+
+在 pendulum 或其他 oscillation experiment 中，使用 **fiducial marker** 作为 bob 每次经过的 reference position：
+
+- observer 只在 bob 通过同一个 marker 时开始或停止 stopwatch；
+- 可测量多个 complete oscillations，再用 $T=t/N$ 求 period；
+- marker 使每次 timing 的 position definition 一致，减少 judgement variation。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation-measurements/pendulum-timing.png){fig-alt="Independently extracted diagram showing one complete pendulum oscillation and the use of a pin or marker at the centre position"}
+
+如果只测一个 cycle，reaction time 在 total time 中的比例较大；测量多个 cycles 可以降低其 percentage effect。
+:::
+
+#### Set square for extension measurements / 用 set square 测量 extension
+
+测量 spring extension 时，把 set square 与 ruler 配合使用，使读取位置始终与 ruler **perpendicular**。例如：
+
+- 以 spring 或 fiducial marker 作为 reference point；
+- 读未加载与加载后的 position，计算 $x=h_2-h_1$；
+- 记录 marker 的 exact position，而不是估计 spring wire 的某个模糊位置；
+- 每次 loading 后等待 system stationary。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation-measurements/spring-setup.png){fig-alt="Independently extracted spring-extension setup showing a ruler, set square, mass and unextended and extended spring positions"}
+
+通过固定 reference point 与 perpendicular reading，可以减少把 ruler 的斜向位移误认为 extension 的风险。
+:::
+
+### Measuring a cylinder diameter / 测量 cylinder diameter
+
+如果用 ruler 直接测量 cylinder，视线和 object edge 可能造成 **parallax error**。可使用两个 set squares：
+
+1. 让 set squares 的 vertical edges 接触 cylinder 两侧；
+2. 保持 two edges parallel，并与 ruler perpendicular；
+3. 读两条 edges 在 ruler 上的位置之差。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation/cylinder-diameter.png){fig-alt="Independently extracted diagram showing two set squares used with a ruler to measure the diameter of a cylinder"}
+
+这种 method 让 ruler 的 difference 对应 cylinder 的 diameter，而不是斜向的 chord。
+:::
+
+## 3.2.7 Evaluating results and suggesting improvements / evaluation 与 improvements
+
+Evaluation 不能只写 “results are accurate”。应根据 data、graph 和 apparatus 说明：
+
+- readings 是否 **repeatable**，spread 是否小；
+- range 是否足以显示 relationship；
+- 是否存在 anomaly、zero error、parallax 或 alignment problem；
+- conclusion 是否得到 graph trend 和 uncertainty 的支持；
+- 哪一项 uncertainty 对 final result 的影响最大。
+
+### Common improvement patterns / 常见的 improvement
+
+| Problem | Specific improvement | Why it helps |
+|---|---|---|
+| Stopwatch reaction time large | time many cycles and divide by $N$；use data logger | 使 reaction time 占 total time 的比例更小。 |
+| Parallax when reading ruler | use a fiducial marker、set square and fixed eye level | 统一 reading position，减少视差。 |
+| Instrument zero offset | perform zero check and apply correction | 减少固定的 systematic offset。 |
+| Readings too close together | increase the range and use more evenly spaced values | 更清楚地判断 trend、gradient 或 curvature。 |
+| Apparatus moves during reading | clamp securely and wait until stationary | 减少 setup change 和 random variation。 |
+| Wire or spring heats up | use lower power / smaller loads and allow cooling | 防止 temperature 改变 material behaviour。 |
+
+### Repeatability, reproducibility and validity
+
+- **Repeatability**：同一 person、同一 method、同一 apparatus 下重复 readings 的一致性；
+- **Reproducibility**：不同 person、不同 apparatus 或不同 laboratory 按相同 method 得到相似结果；
+- **Validity**：实验是否真的测量了题目要求的 physical quantity，并且 control variables 与 model 合理。
+
+增加 repeats 主要改善 repeatability 的 estimate；改变 method、改善 calibration 或重新控制变量，才可能解决 systematic error 和 validity 问题。
+
+## Worked implementation example / 综合 implementation 例题
+
+研究 spring extension 与 load 的关系时，学生只记录每个 load 的一次 height reading，而且所有 values 都集中在 $0.10\ \mathrm{m}$ 到 $0.14\ \mathrm{m}$。
+
+### Problems / 问题
+
+1. 没有 repeat readings，无法 estimate random variation；
+2. range 太窄，可能看不出 relationship 是否在较大 extension 下改变；
+3. 若 reading 写成过多 decimal places，可能超过 ruler 的 resolution；
+4. 没有说明 unloaded 与 loaded positions 的 reference point；
+5. 如果 ruler tilted 或 reading angle 不一致，可能引入 systematic error。
+
+### Improved method / 改进方法
+
+使用 set square 固定 ruler perpendicular，设定多个 equally spaced loads；每个 load 测量 3 次 height，计算 mean；将 reading 写到 apparatus 支持的 decimal places；扩大但不超过 elastic limit 的 load range；最后作 $F$ against extension graph，并检查是否有 anomaly 与 changing gradient。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### 1. Number of readings
+
+为什么测量 pendulum period 时常常测量多个 oscillations？
+
+::: {.answer-panel}
+Start/stop 的 reaction time 对总时间的 percentage effect 会变小；再用 $T=t/N$ 求一个 cycle 的 period，并可对同一 setting 重复 timing。
+:::
+:::
+
+::: {.question-card}
+### 2. Range
+
+为什么只在很小的 independent-variable range 内取 readings 可能不好？
+
+::: {.answer-panel}
+可能看不出 graph 的 curvature、changing gradient 或 non-linear behaviour；同时 result 的 change 可能与 uncertainty 相当。
+:::
+:::
+
+::: {.question-card}
+### 3. Significant figures
+
+为什么 $0.00470$ 比 $0.0047$ 表达了更多 measurement information？
+
+::: {.answer-panel}
+$0.00470$ 有 3 s.f.，最后的 zero 表示 measurement 记录到了相应的 decimal place；$0.0047$ 只有 2 s.f.。
+:::
+:::
+
+::: {.question-card}
+### 4. Anomaly
+
+发现一个 data point 远离 line of best fit 时，第一步应该是什么？
+
+::: {.answer-panel}
+先检查原始 reading、unit、calculation、apparatus 和 procedure；如果可能，重新测量同一个 condition，并保留原始 data 与 anomaly 说明。
+:::
+:::
+
+::: {.question-card}
+### 5. Micrometer
+
+micrometer 的 main-scale reading 是 $3.5\ \mathrm{mm}$，thimble 对齐的是 12，且每 division 为 $0.01\ \mathrm{mm}$。忽略 zero error，reading 是多少？
+
+::: {.answer-panel}
+$$3.5+12(0.01)=3.62\ \mathrm{mm}.$$
+:::
+:::
+
+## Exam checklist / 考试 checklist
+
+- [ ] 每个 setting 有足够的 repeat readings，并计算 mean。
+- [ ] independent variable 覆盖合理、足够宽且不超过 safe limit。
+- [ ] data table 的 headings 有 symbol 与 unit；数字的 significant figures 一致。
+- [ ] 对 anomaly 先 check / repeat，再决定是否排除；保留 original reading。
+- [ ] micrometer reading 包括 main scale、thimble scale 与 zero correction。
+- [ ] 使用 fiducial marker、set square、plumb line 或 clamp 说明具体改进。
+- [ ] 区分 repeatability、reproducibility、accuracy、precision 与 validity。
+- [ ] evaluation 写出问题、具体 improvement 以及 improvement 如何降低 error。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页根据 `3. Practical Skills in Physics I.pdf` 的 **Practical Skills I: Implementation & Measurements（3.11–3.16）** 整理，覆盖 PDF pp.29–42。页面中的 range、anomaly、micrometer、pendulum timing、alignment 与 spring setup 图像为从原始 note 中独立提取并整理的可单独使用图像；正文以中文解释，专业词汇保留 English。
+:::

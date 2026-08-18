@@ -17,6 +17,9 @@ project:
     - current-potential-resistance-power.qmd
     - resistance-resistivity-potential-dividers.qmd
     - emf-modelling-resistance.qmd
+    - practical-skills-planning-i.qmd
+    - practical-skills-implementation-measurements.qmd
+    - practical-skills-processing-results.qmd
     - momentum-and-impulse.qmd
     - circular-motion.qmd
     - electric-field.qmd
@@ -75,6 +78,12 @@ website:
         text: "2.7 Resistance, Resistivity & Potential Dividers"
       - href: emf-modelling-resistance.qmd
         text: "2.8 E.M.F & Modelling Resistance"
+      - href: practical-skills-planning-i.qmd
+        text: "3.1 Practical Skills I: Planning"
+      - href: practical-skills-implementation-measurements.qmd
+        text: "3.2 Practical Skills II: Implementation & Measurements"
+      - href: practical-skills-processing-results.qmd
+        text: "3.3 Practical Skills III: Processing Results"
       - href: momentum-and-impulse.qmd
         text: "4.1 Momentum & Impulse"
       - href: circular-motion.qmd

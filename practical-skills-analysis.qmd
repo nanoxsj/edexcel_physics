@@ -1,0 +1,459 @@
+---
+title: "6.3 Practical Skills: Analysis"
+subtitle: "Calculations, graphs, trends, errors and uncertainties / calculations、graphs、trends、errors 与 uncertainties"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- calculate means and derived quantities from experimental data;
+- plot and interpret graphs with suitable scales, axes, best-fit lines and gradients;
+- recognise direct、inverse and inverse-square relationships;
+- distinguish precision from accuracy and random error from systematic error;
+- suggest specific improvements that reduce uncertainty or increase reproducibility;
+- calculate absolute、fractional and percentage uncertainties。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Analysis 的目标不是单纯把 readings 代入 calculator，而是判断 data 是否支持一个 physical model：
+
+$$
+\text{raw data}
+\rightarrow
+\text{processed data}
+\rightarrow
+\text{graph / relationship}
+\rightarrow
+\text{constant or conclusion}
+\rightarrow
+\text{uncertainty and evaluation}.
+$$
+
+因此，一个高分 analysis answer 要同时处理 calculation、graph、units、trend、error 与 uncertainty。
+
+<span class="tag">Calculations</span>
+<span class="tag">Graphs</span>
+<span class="tag">Trends</span>
+<span class="tag">Precision</span>
+<span class="tag">Uncertainty</span>
+:::
+
+## 6.3.1 Calculations using experimental data / 使用 experimental data 进行 calculations
+
+实验 data table 应预留 calculated columns。最常见的 calculation 是 repeat readings 的 mean：
+
+$$
+\text{mean}=\frac{\text{sum of readings}}{\text{number of readings}}.
+$$
+
+在计算 mean 前，先检查是否有 confirmed anomalous reading；确认 anomaly 后不要把它纳入 mean。Mean 的 decimal places 与 significant figures 应与原始 readings 的 precision 相匹配。
+
+### Derived quantities / derived quantities
+
+很多 physical quantities 不能直接用一个 instrument 读出，而是由其他 measurements 计算得到。例如：
+
+- wire 的 cross-sectional area：$A=\pi r^2$ 或 $A=\pi d^2/4$；
+- extension：$\Delta L=L_{\text{final}}-L_{\text{initial}}$；
+- resistance：$R=V/I$；
+- resistivity：$\rho=RA/L$。
+
+为每一个 derived quantity 单独设置一个 column，能让 calculation 更容易检查，也能清楚显示之后 graph 使用的是哪一组 data。
+
+::: {.example-card}
+### Worked example / 例题 · Calculating resistance
+
+对一个 constantan wire，保持 battery voltage $V=6.0\ \mathrm{V}$，改变 wire length，并记录三次 current readings。以 $L=0.50\ \mathrm{m}$ 为例，如果
+
+$$
+I_1=0.85\ \mathrm{A},\quad I_2=0.85\ \mathrm{A},\quad I_3=0.83\ \mathrm{A},
+$$
+
+则
+
+$$
+\bar I=\frac{0.85+0.85+0.83}{3}=0.843\ \mathrm{A}\approx0.843\ \mathrm{A},
+$$
+
+再用
+
+$$
+R=\frac{V}{\bar I}=\frac{6.0}{0.843}\approx7.12\ \Omega.
+$$
+
+保留几位 significant figures 要由题目和 input data 的 precision 决定。
+:::
+
+## 6.3.2 Plotting graphs / 绘制 graphs
+
+绘图前先检查三件事：
+
+1. 哪一个是 **independent variable**，放在 x-axis；
+2. 哪一个是 **dependent variable**，放在 y-axis；
+3. 两个 variables 的 values 和 units 是什么。
+
+### Choice of scale / 选择 scale
+
+- scale 必须容纳所有 collected values；
+- 尽量让 data 覆盖 graph grid 的至少一半，x 和 y 两个方向都要利用空间；
+- 使用容易读的 intervals，如 1、2、5 或其 powers of ten，避免每大格是 3 或 7 这类 awkward scale；
+- axes 从 origin 向外递增；若不从 zero 开始，必须清楚标出 scale。
+
+### Axes and points / axes 与 points
+
+axis label 应写出 **quantity / unit**，例如 `FORCE F / N` 或 `LENGTH L / m`，不要只写 `F` 或 `N`。
+
+points 应使用清晰的 cross 或 dot，位置准确到 half a small square；不要用 thick line 把 points 连成 frequency polygon。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/graph-axes.png){fig-alt="Original independently extracted graph diagram showing labelled axes with quantities and units and a gradient triangle"}
+
+图中用 `RESISTANCE R / Ω` 与 `LENGTH L / m` 标记 axes，并用较大的 triangle 计算 gradient。
+:::
+
+### Line or curve of best fit / line of best fit
+
+- 直线或 smooth curve 两侧的 points 应大致均匀分布；
+- 不要默认 best-fit line 必须经过 origin，除非 data 和 physical model 支持这一点；
+- line 不应太 thick，也不应简单地逐点相连；
+- 已经识别为明显错误的 anomalous point 不应支配 best fit；
+- 计算 gradient 时，在 line 上选择相距尽可能远的两个 points，画出 large triangle。
+
+Gradient 与 y-intercept：
+
+$$
+\text{gradient}=\frac{\text{rise}}{\text{run}}
+=\frac{\Delta y}{\Delta x},
+\qquad
+y\text{-intercept}=y\text{ at }x=0.
+$$
+
+gradient 的 unit 是 y-axis unit 除以 x-axis unit。例如 graph of extension $x$ against force $F$ 的 gradient unit 是 $\mathrm{m\,N^{-1}}$。
+
+### Logarithmic graphs / logarithmic graphs
+
+当 relationship 是 exponential 时，可对 quantity 取 natural logarithm，使曲线变成 straight-line graph。例如 radioactive decay：
+
+$$
+N=N_0e^{-\lambda t}
+\quad\Rightarrow\quad
+\ln N=\ln N_0-\lambda t.
+$$
+
+因此绘制 $\ln N$ against $t$ 时：
+
+- gradient 是 $-\lambda$；
+- y-intercept 是 $\ln N_0$；
+- 需要在 data table 中增加一个 calculated column 记录 $\ln N$。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/linear-decay.png){fig-alt="Original independently extracted exponential decay curve used to motivate a logarithmic graph"}
+
+![](assets/notes/practical-skills-analysis/log-graph.png){fig-alt="Original independently extracted comparison of a linear decay curve and a straight-line logarithmic graph"}
+
+上图的 exponential decay curve 经过 logarithm transformation 后成为 straight line。log graph 只对 positive quantities 有定义，因此取 logarithm 前必须确认 data 的 physical meaning 与 sign。
+:::
+
+## 6.3.3 Using units correctly / 正确使用 units
+
+每个 measured 或 calculated quantity 都应带 appropriate unit。Physics 中常用的 SI base units 包括：
+
+| Quantity | SI base unit | Symbol |
+|---|---|---|
+| Mass | kilogram | kg |
+| Length | metre | m |
+| Time | second | s |
+| Current | ampere | A |
+| Temperature | kelvin | K |
+| Amount of substance | mole | mol |
+
+Derived units 可从 equation 推出：
+
+$$
+1\ \mathrm{N}=1\ \mathrm{kg\,m\,s^{-2}},
+\qquad
+1\ \mathrm{J}=1\ \mathrm{kg\,m^2\,s^{-2}},
+\qquad
+1\ \mathrm{Pa}=1\ \mathrm{N\,m^{-2}}.
+$$
+
+写 graph gradient 时也要给出 gradient unit；只写一个 numerical gradient 不能完整表达 physical result。
+
+## 6.3.4 Trends and patterns in experimental data / experimental data 中的 trends
+
+Graph 可以帮助判断两个 variables 之间的 relationship。常见 patterns 包括：
+
+- **linear**：gradient constant；
+- **directly proportional**：$y\propto x$，并且 graph 是经过 origin 的 straight line；
+- **inversely proportional**：$y\propto1/x$；
+- **inverse-square**：$y\propto1/x^2$；
+- **changing rate**：gradient 随 x 改变，说明 rate of change 不是 constant。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/trend-graph.png){fig-alt="Original independently extracted graph illustrating a straight-line trend in experimental data"}
+
+直线的 gradient 是 constant；若 graph 是 curve，则应讨论 gradient 如何随 independent variable 改变。
+:::
+
+### Testing a proposed relationship / 检验 proposed relationship
+
+如果怀疑 $y\propto1/x^2$，不要只看原始 graph 是否“像一条 curve”。可以改写为
+
+$$
+y=\frac{k}{x^2}
+\quad\Rightarrow\quad
+k=yx^2.
+$$
+
+对每一组 data 计算 $yx^2$：
+
+- 若 values 大致 constant，支持 inverse-square model；
+- 若 values 有明显 systematic change，说明 model 可能不适用或还有 controlled variable 未处理。
+
+例如 gamma source 的 count rate $C$ 与 distance $d$ 常可检验
+
+$$
+C\propto\frac{1}{d^2},
+\qquad
+k=Cd^2.
+$$
+
+## 6.3.5 Interpreting graphs and finding constants / interpreting graphs
+
+分析 graph 时，要把 observed trend 与 equation 联系起来，而不是只描述 “y increases as x increases”。一个完整 conclusion 可以包括：
+
+1. relationship 的类型；
+2. gradient 或 intercept 的 numerical value；
+3. gradient/intercept 对应的 physical constant；
+4. units 与 uncertainty；
+5. data 是否支持 model，以及可能的 limitations。
+
+对于 linear relationship
+
+$$
+y=mx+c,
+$$
+
+gradient $m$ 与 y-intercept $c$ 可能分别对应不同的 physical quantities。计算 gradient 时：
+
+- triangle 应尽量大，并且完全落在 line of best fit 上；
+- 在 working 中写出从 axes 读取的两个坐标；
+- 不要用两个相邻 data points 代替 best-fit line 上的 points。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/gradient-diagram.png){fig-alt="Original independently extracted diagram showing rise, run and gradient on a straight-line graph"}
+
+gradient = rise / run；triangle 越大，读图时的相对误差通常越小。
+:::
+
+## 6.3.6 Precision and accuracy / precision 与 accuracy
+
+**Precision** 表示 repeated measurements 彼此接近的程度。读数越集中、重复时 spread 越小，precision 越高。
+
+**Accuracy** 表示 measurement 接近 true value 的程度。一个结果可以很 precise 但不 accurate，例如所有 readings 都受到相同 zero error 的影响。
+
+| Situation | Meaning |
+|---|---|
+| accurate and precise | readings 彼此接近，也接近 true value |
+| accurate but not precise | readings spread 较大，但平均位置接近 true value |
+| precise but not accurate | readings 很集中，但整体偏离 true value |
+| neither | readings 既分散又偏离 true value |
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/precision-accuracy.png){fig-alt="Original independently extracted target diagrams comparing accurate and precise measurements"}
+
+增加 decimal places 不会自动增加 accuracy；记录 precision 必须与 instrument resolution 相匹配。
+:::
+
+## 6.3.7 Reducing errors and suggesting improvements / reducing errors
+
+实验结果永远存在 limitations。常见 error sources 与 reduction methods：
+
+| Limitation / error source | Specific improvement |
+|---|---|
+| Parallax error when reading a scale | 让 line of sight perpendicular to the scale，保持 eye level；使用 fiducial marker。 |
+| Random error in timing | 测量多个 complete cycles，做 3-5 次 repeats 并取 mean。 |
+| Zero error | experiment 前检查 zero；记录 zero correction，并在 readings 中修正。 |
+| Instrument resolution too low | 改用 higher-resolution instrument，例如 micrometer 替代 ruler。 |
+| Unwanted heating in a circuit | readings 之间 turn off power，减少 temperature-dependent resistance change。 |
+| Apparatus not aligned | 使用 set square、plumb line 或 spirit level 检查。 |
+| Human reaction time | 使用 light gate、data logger、video 或 electronic timer。 |
+| Poorly controlled variable | 固定 temperature、mass、length 等，并在每次 reading 前确认。 |
+
+高分 improvement answer 应包括 **limitation → effect → specific improvement → expected benefit**，而不是只写 “use better equipment”。
+
+### Data loggers and computer modelling / data loggers 与 computer modelling
+
+**Data logger** 可以自动、快速地收集 temperature、pressure、voltage 或 current 等 data，并把 readings 输入 computer 进行 average、graph 与 gradient calculations。它的优势包括：
+
+- 减少 human reaction time 和 subjective judgement；
+- 可以在很长或很短的 time interval 中自动记录；
+- 对 fast-changing experiment，camera 或 sensor 可以保存人眼无法及时读取的瞬间。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/data-logger.png){fig-alt="Original independently extracted diagram showing a data logger connected to sensors and a computer for analysing and displaying data"}
+
+使用 digital method 不能消除所有 error，仍然要检查 calibration、sampling interval、sensor range 与 controlled variables。
+:::
+
+## 6.3.8 Uncertainties / uncertainties
+
+### Absolute、fractional and percentage uncertainty
+
+若 reading 为 $x\pm\Delta x$：
+
+$$
+\text{fractional uncertainty}=\frac{\Delta x}{x},
+\qquad
+\text{percentage uncertainty}=\frac{\Delta x}{x}\times100\%.
+$$
+
+例如 analogue ammeter 的 reading 为 $1.6\ \mathrm{mA}$，smallest division 为 $0.2\ \mathrm{mA}$：
+
+$$
+\Delta I=\pm0.1\ \mathrm{mA},
+\qquad
+\frac{\Delta I}{I}=\frac{0.1}{1.6}=0.0625,
+$$
+
+所以 percentage uncertainty 为约 $6.2\%$。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/uncertainty-example.png){fig-alt="Original independently extracted worked example showing absolute, fractional and percentage uncertainty for an analogue ammeter"}
+
+Absolute uncertainty 与 reading 使用相同 unit；fractional uncertainty 没有 unit；percentage uncertainty 用 `%`。
+:::
+
+### Combining uncertainties
+
+- **Adding or subtracting**：add absolute uncertainties。
+
+$$
+(55.0\pm0.5)-(21.0\pm0.7)
+=34.0\pm(0.5+0.7)
+=34.0\pm1.2.
+$$
+
+- **Multiplying or dividing**：add fractional uncertainties 或 percentage uncertainties。
+
+例如
+
+$$
+s=50.0\pm0.1\ \mathrm{m},
+\qquad
+t=5.00\pm0.05\ \mathrm{s},
+$$
+
+则
+
+$$
+v=\frac{s}{t}=10.0\ \mathrm{m\,s^{-1}},
+$$
+
+$$
+\frac{\Delta v}{v}
+=\frac{0.1}{50.0}+\frac{0.05}{5.00}
+=0.012,
+$$
+
+因此 $\Delta v=0.12\ \mathrm{m\,s^{-1}}$，即 $v=10.0\pm0.12\ \mathrm{m\,s^{-1}}$。
+
+- **Raising to a power**：percentage uncertainty 乘以该 power。例如 $V=4\pi r^3/3$，若 $r=2.50\pm0.02\ \mathrm{cm}$，则
+
+$$
+\frac{\Delta V}{V}=3\frac{\Delta r}{r}
+=3\frac{0.02}{2.50}=0.024,
+$$
+
+所以 volume 的 percentage uncertainty 为 $2.4\%$。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-analysis/percentage-uncertainty.png){fig-alt="Original independently extracted worked example showing percentage uncertainty when a measured radius is raised to a power"}
+:::
+
+Report uncertainty 时，absolute uncertainty 与 measured value 使用相同 decimal place；uncertainty 不应给出比 data 更多的 significant figures。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Mean
+
+Why should a confirmed anomalous reading be excluded from a mean?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+它不代表正常 experimental trend，保留它会使 mean 偏离其他 consistent readings；但应先检查原因并 repeat，而不是为了得到好看的结果直接删除。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Graph axes
+
+Which variable normally goes on the x-axis?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Independent variable；dependent variable 放在 y-axis。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Best fit
+
+Should a best-fit line always pass through the origin?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+不应强行通过 origin；只有 physical model 和 data 都支持 zero intercept 时才这样做。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Relationship
+
+How can an inverse-square relationship be tested from data?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+若 $y\propto1/x^2$，计算每组 $yx^2$；若其 values 大致 constant，则 data 支持 inverse-square relationship。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Precision and accuracy
+
+Can readings be precise but not accurate?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+可以。若 readings 彼此很接近但受到相同 zero error 或 calibration error 的影响，它们会 precise 但不 accurate。
+</details>
+:::
+
+::: {.question-card}
+### Check 6 / 检查 6 · Percentage uncertainty
+
+What happens to percentage uncertainty when a measured quantity is squared?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+原 quantity 的 percentage uncertainty 要乘以 2。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Calculated columns 要写出 equation、unit 与合适的 significant figures。
+- Graph：independent variable on x-axis，axis label 写 quantity / unit，scale 易读且 data 占据 graph 大部分区域。
+- Points 要清晰；best-fit line 要平滑、两侧分布合理；gradient triangle 尽可能大。
+- 用 graph 的 gradient/intercept 与 physical equation 对应，写出 constant、unit 与 conclusion。
+- Distinguish precision（readings 彼此接近）与 accuracy（接近 true value）。
+- Random error 用 repeats 与 mean 减少；systematic error 要找 zero、calibration、alignment 或 method 的原因。
+- Adding/subtracting 用 absolute uncertainties；multiplying/dividing 用 fractional 或 percentage uncertainties；power 要乘以 power。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页依据 `6. Practical Skills in Physics II.pdf` 中 **Practical Skills III: Analysis** 的相关内容整理，覆盖 `6.14 Calculations using Experimental Data` 至 `6.23 Calculating Percentage Uncertainties`（PDF pp. 39-75）。页面中的 9 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。
+:::

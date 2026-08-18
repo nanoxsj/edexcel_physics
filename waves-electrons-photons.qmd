@@ -1,0 +1,386 @@
+---
+title: "2.4 Waves, Electrons & Photons"
+subtitle: "Diffraction, diffraction gratings, electron waves, pulse-echo and photon energy / diffraction、electron waves、pulse-echo 与 photon energy"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- explain diffraction and the effect of aperture width and wavelength;
+- use the **diffraction grating equation** and identify diffraction orders;
+- plan and analyse **Core Practical 6: Investigating Diffraction Gratings**;
+- describe evidence for the wave nature of electrons and use the **de Broglie equation**;
+- explain transmission and reflection of waves at a boundary;
+- use a pulse-echo method to determine depth or distance;
+- explain wave-particle duality and calculate photon energy。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+本专题把 wave model 与 particle model 连接起来：
+
+$$
+\text{wave behaviour: diffraction and interference}
+\longleftrightarrow
+\text{particle behaviour: photons and electrons}
+$$
+
+Diffraction and electron diffraction provide evidence for wave behaviour；$E=hf$ 则把 electromagnetic radiation 的 frequency 与 photon energy 联系起来。
+
+<span class="tag">Diffraction</span>
+<span class="tag">Diffraction grating</span>
+<span class="tag">de Broglie wavelength</span>
+<span class="tag">Pulse-echo</span>
+<span class="tag">Photon energy</span>
+:::
+
+## 2.4.1 Diffraction / diffraction
+
+### What is diffraction? / 什么是 diffraction
+
+当 wave 通过 aperture 或绕过 obstacle 时，wavefront 会向几何 shadow region 展开，这种 bending/spreading 称为 **diffraction**。
+
+Diffraction 最明显的条件是 aperture width $a$ 与 wavelength $\lambda$ 相近：
+
+- $a\gg\lambda$：spreading 很小，wave 近似直线传播；
+- $a\approx\lambda$：spreading 明显；
+- $a<\lambda$：spreading 仍然很明显，但 transmitted intensity 可能减小。
+
+::: {.knowledge-figure}
+![](assets/notes/waves-electrons-photons/diffraction-wavefronts.png){fig-alt="Original independently extracted diagram showing plane wavefronts spreading after passing through an aperture"}
+
+单个 aperture 后的 wavefront 可以看作由 aperture 上各点产生的 secondary wavelets 叠加而成。
+:::
+
+对于 single-slit diffraction，central maximum 的 angular width 取决于 $\lambda/a$：wavelength 越长或 aperture 越窄，central maximum 越宽。
+
+Diffraction 是 wave 的 characteristic behaviour；particles 也可以显示 diffraction，electron diffraction 正是 matter waves 的重要 evidence。
+
+### Diffraction pattern / diffraction pattern
+
+Single slit diffraction pattern 通常具有：
+
+- 中央最亮、最宽的 **central maximum**；
+- 两侧较暗的 secondary maxima；
+- minima 的位置由 path difference 条件决定。
+
+当使用 many-slit diffraction grating 时，各 slit 的 waves 发生 superposition，constructive interference 的 maxima 会变得 narrow、bright 且 well-defined。
+
+## 2.4.2 Diffraction grating equation / diffraction grating equation
+
+### Grating spacing / grating spacing
+
+Diffraction grating 含有大量 equally spaced slits。若每 metre 有 $N$ 条 lines，adjacent slits 的 spacing 为：
+
+$$
+\boxed{d=\frac{1}{N}}.
+$$
+
+注意 $N$ 必须用 lines per metre，不能直接把 lines per millimetre 代入。
+
+### Equation / 方程
+
+对 normal incidence 的 monochromatic light，diffraction grating equation 为：
+
+$$
+\boxed{d\sin\theta=n\lambda}
+$$
+
+其中：
+
+- $d$ 是 adjacent slits spacing；
+- $\theta$ 是 central maximum 与 nth order maximum 的 angular separation；
+- $n=0,1,2,\ldots$ 是 order of maximum；
+- $\lambda$ 是 light wavelength。
+
+::: {.knowledge-figure}
+![](assets/notes/waves-electrons-photons/grating-equation-geometry.png){fig-alt="Original independently extracted diagram labelling the diffraction grating equation d sin theta equals n lambda"}
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/waves-electrons-photons/grating-spacing.png){fig-alt="Original independently extracted equation showing diffraction grating spacing d equals one over N"}
+:::
+
+### Worked example / 例题 · Finding wavelength
+
+一个 diffraction grating 有 $600\ \mathrm{lines\,mm^{-1}}$，first-order maximum 在 $\theta=21.5^\circ$。求 wavelength。
+
+先把 line density 转为 per metre：
+
+$$
+N=600\times10^3\ \mathrm{m^{-1}},
+\qquad
+d=\frac{1}{600\times10^3}=1.67\times10^{-6}\ \mathrm{m}.
+$$
+
+对 $n=1$：
+
+$$
+\lambda=d\sin\theta
+ =1.67\times10^{-6}\sin21.5^\circ
+ \approx6.09\times10^{-7}\ \mathrm{m}
+ =609\ \mathrm{nm}.
+$$
+
+### Maximum order / maximum order
+
+因为 $\sin\theta\le1$，可观察到的 highest order 满足：
+
+$$
+n\lambda\le d.
+$$
+
+若 $n\lambda>d$，不存在对应的 real angle $\theta$，所以该 order 不会出现。
+
+## 2.4.3 Core Practical 6: Investigating Diffraction Gratings / 探究 diffraction gratings
+
+### Aim / 实验目的
+
+使用 diffraction grating 和 monochromatic laser 测量 light 的 wavelength，或用已知 wavelength 比较不同 grating 的 spacing。
+
+### Apparatus / apparatus
+
+常见 apparatus 包括 laser、diffraction grating、screen、metre ruler、stands 和 darkened room。Laser beam 不得直射眼睛。
+
+::: {.knowledge-figure}
+![](assets/notes/waves-electrons-photons/grating-practical-geometry.png){fig-alt="Original independently extracted diagram showing a laser diffraction grating and screen geometry"}
+
+测量 screen 到 grating 的 distance $D$，以及 central maximum 到 nth-order maximum 的 distance $h$。
+:::
+
+### Method and analysis / 步骤与分析
+
+1. 将 laser 对准 diffraction grating，使 beam 尽量 normal incidence。
+2. 在距离 grating 为 $D$ 的 screen 上标记 central maximum 和左右两侧的 $n=1,2,\ldots$ maxima。
+3. 测量 central maximum 到同一 order 两侧 maxima 的 distance，取左右平均以减少 alignment error。
+4. 由 geometry 计算：
+   $$\tan\theta=\frac{h}{D},\qquad \theta=\tan^{-1}\left(\frac{h}{D}\right).$$
+5. 使用
+   $$\lambda=\frac{d\sin\theta}{n}$$
+   计算 wavelength。
+6. 对多个 orders 重复，并使用不同 screen distances 或不同 grating 做 comparison。
+
+### Evaluation / 评价
+
+- 增大 $D$ 或使用较高 order 可使 $h$ 变大，从而降低 percentage uncertainty；
+- 直接量两侧 positions 并取 mean，减少 screen 或 grating 未完全对齐造成的 systematic error；
+- laser beam 必须保持低 divergence，screen 要平直且 perpendicular；
+- 不要把 order number 写错：central maximum 是 $n=0$，first bright maximum 是 $n=1$；
+- 由 $h$ 和 $D$ 的 ruler resolution 估计 $\theta$ 的 uncertainty，并将其传递到 $\lambda$。
+
+## 2.4.4 Wave nature of electrons and de Broglie equation / electron waves 与 de Broglie
+
+### Evidence for electron waves / electron wave evidence
+
+Electrons can produce diffraction patterns when scattered by a crystal lattice。Crystal 中规则排列的 atoms act like a diffraction structure；观察到 diffraction maxima 表明 electron 具有 wave-like behaviour。
+
+这并不表示 electron 在经典意义上变成一条 extended wave，而是说明 microscopic particles 由 quantum mechanics 描述时具有 wave-particle duality。
+
+### de Broglie wavelength / de Broglie wavelength
+
+任何 particle 的 matter-wave wavelength 为：
+
+$$
+\boxed{\lambda=\frac{h}{p}}
+$$
+
+若 particle 的 speed 远低于 light speed，$p=mv$，所以：
+
+$$
+\boxed{\lambda=\frac{h}{mv}}.
+$$
+
+其中 $h=6.63\times10^{-34}\ \mathrm{J\,s}$。Electron 的 mass 很小，因此在合适的 momentum 下 wavelength 足够大，可以观察到 diffraction；macroscopic objects 的 wavelength 通常太小而无法观察。
+
+### Worked example / 例题 · Electron wavelength
+
+一个 electron 的 speed 是 $2.0\times10^6\ \mathrm{m\,s^{-1}}$，取 $m_e=9.11\times10^{-31}\ \mathrm{kg}$。求 de Broglie wavelength。
+
+$$
+\lambda=\frac{h}{mv}
+ =\frac{6.63\times10^{-34}}
+ {(9.11\times10^{-31})(2.0\times10^6)}
+ \approx3.64\times10^{-10}\ \mathrm{m}.
+$$
+
+## 2.4.5 Transmission, reflection and pulse-echo / transmission、reflection 与 pulse-echo
+
+### Waves at a boundary / boundary 上的 waves
+
+Wave 遇到 boundary 时，通常会同时出现 reflected wave 和 transmitted wave：
+
+- reflected wave 遵守 reflection geometry；
+- transmitted wave 进入 second medium，可能改变 speed、wavelength 和 direction；
+- energy 会在 reflected 与 transmitted waves 之间分配，具体比例取决于 boundary 和 media。
+
+::: {.knowledge-figure}
+![](assets/notes/waves-electrons-photons/transmission-reflection-waves.png){fig-alt="Original independently extracted diagram showing incident, reflected and transmitted waves at a boundary"}
+
+Reflection 与 transmission 可以同时发生；不要假设 wave 只能选择其中一种。
+:::
+
+### Pulse-echo technique / pulse-echo technique
+
+**Pulse-echo** 使用短 pulse 从 transducer 发出，pulse 在 boundary 处反射，再由同一个 transducer 接收 echo。若 pulse 在 medium 中的 speed 是 $v$，round-trip time 是 $t$，boundary distance/depth 是 $d$：
+
+$$
+\boxed{d=\frac{vt}{2}}.
+$$
+
+除以 2 是因为 measured time 包含 outward journey 和 return journey。
+
+::: {.knowledge-figure}
+![](assets/notes/waves-electrons-photons/pulse-echo-technique.png){fig-alt="Original independently extracted diagram showing an ultrasound pulse-echo technique for medical diagnosis"}
+
+Ultrasound pulse 在 tissue boundaries 反射；echo 的 timing 和 amplitude 可用于形成 image。
+:::
+
+### Applications / applications
+
+- medical ultrasound：探测 fetus、organs 和 tissue boundaries；
+- sonar：测量 seabed distance 或 underwater objects；
+- non-destructive testing：寻找 cracks 或 flaws；
+- echo sounding：由 return time 计算 depth。
+
+### Worked example / 例题 · Echo depth
+
+Ultrasound speed in tissue 是 $1540\ \mathrm{m\,s^{-1}}$，echo 在 $80\ \mu\mathrm{s}$ 后返回。boundary depth 为：
+
+$$
+d=\frac{vt}{2}
+ =\frac{1540(80\times10^{-6})}{2}
+ =0.0616\ \mathrm{m}=6.16\ \mathrm{cm}.
+$$
+
+## 2.4.6 Wave-particle duality and photon energy / wave-particle duality 与 photon energy
+
+### Wave-particle duality / wave-particle duality
+
+在不同 experiments 中，同一种 entity 可能显示不同 properties：
+
+| Entity | Wave evidence | Particle evidence |
+|---|---|---|
+| Electromagnetic radiation | diffraction、interference、polarisation | photons、photoelectric effect（下一专题） |
+| Electrons | electron diffraction | localised charge、discrete detection |
+
+Wave-particle duality 不是说 object 在同一 measurement 中同时表现为 classical wave 和 classical particle，而是需要根据 experiment 使用合适的 quantum model。
+
+### Photon energy / photon energy
+
+Electromagnetic radiation 可以看作由 photons 组成，每个 photon 的 energy 为：
+
+$$
+\boxed{E=hf}
+$$
+
+其中 $f$ 是 frequency，$h$ 是 Planck's constant。由于 $c=f\lambda$，也可以写成：
+
+$$
+\boxed{E=\frac{hc}{\lambda}}.
+$$
+
+因此，frequency 越高或 wavelength 越短，photon energy 越大。
+
+::: {.knowledge-figure}
+![](assets/notes/waves-electrons-photons/photon-energy.png){fig-alt="Original independently extracted diagram showing photon energy E equals hf"}
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/waves-electrons-photons/photon-wavelength.png){fig-alt="Original independently extracted diagram showing photon energy E equals hc divided by wavelength"}
+:::
+
+### Worked example / 例题 · Photon energy from wavelength
+
+Light 的 wavelength 是 $600\ \mathrm{nm}$。取 $h=6.63\times10^{-34}\ \mathrm{J\,s}$、$c=3.00\times10^8\ \mathrm{m\,s^{-1}}$，求一个 photon 的 energy。
+
+$$
+E=\frac{hc}{\lambda}
+ =\frac{(6.63\times10^{-34})(3.00\times10^8)}{600\times10^{-9}}
+ \approx3.32\times10^{-19}\ \mathrm{J}.
+$$
+
+先把 $600\ \mathrm{nm}$ 转成 $600\times10^{-9}\ \mathrm{m}$，再代入 SI units。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Diffraction
+
+When is diffraction most noticeable at a single aperture?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+When aperture width is comparable with wavelength：$a\approx\lambda$。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Grating equation
+
+Write the diffraction grating equation。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$d\sin\theta=n\lambda.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Grating spacing
+
+A grating has $500\ \mathrm{lines\,mm^{-1}}$。What is its slit spacing?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$d=\frac{1}{500\times10^3}=2.0\times10^{-6}\ \mathrm{m}.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · de Broglie
+
+What happens to a particle's de Broglie wavelength when its momentum doubles?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Since $\lambda=h/p$，wavelength halves。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Pulse-echo
+
+Why is the pulse-echo distance equation $d=vt/2$ rather than $d=vt$?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The measured time is for a round trip：outward journey plus return journey。
+</details>
+:::
+
+::: {.question-card}
+### Check 6 / 检查 6 · Photon energy
+
+Which photon has greater energy: a red photon or a blue photon?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Blue light has higher frequency and therefore greater photon energy because $E=hf$。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Diffraction 增强的条件是 aperture width 与 wavelength comparable；不要只写“aperture 越小”。
+- Diffraction grating 中先把 lines per mm 转成 lines per m，再求 $d=1/N$。
+- 使用 $d\sin\theta=n\lambda$ 时，明确 $n$ 是 order number，不是 refractive index。
+- 从 screen geometry 求 angle 时使用 $\tan\theta=h/D$，并说明 $h$ 的定义。
+- de Broglie equation 使用 particle momentum：$\lambda=h/p$。
+- Pulse-echo distance 要除以 2，因为 echo measurement 是 round-trip time。
+- Photon energy 使用 $E=hf=hc/\lambda$，wavelength 必须使用 metre。
+- 2.4 结束于 Energy of a Photon；Photoelectric Effect 与 Atomic Line Spectra 属于下一专题。
+
+## Source note / 资料说明
+
+本页依据 `2. Waves - Electricity.pdf` 中 **Waves, Electrons & Photons**（2.18–2.26，PDF pp.59–87）整理。页面中的 diagrams 均从原始 PDF 独立提取并保存为可单独引用的 PNG；正文以中文解释，专业词汇保留 English。

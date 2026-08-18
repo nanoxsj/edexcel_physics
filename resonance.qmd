@@ -1,0 +1,317 @@
+---
+title: "5.6 Resonance"
+subtitle: "Resonance, damping, free and forced oscillations / 共振、阻尼、自由与受迫振动"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- define natural frequency, driving frequency and **resonance**;
+- explain resonance as efficient energy transfer and maximum amplitude;
+- plan and evaluate Core Practical 16 for finding an unknown mass;
+- distinguish damped and undamped oscillations;
+- compare light, critical and heavy damping;
+- distinguish free oscillations from forced oscillations;
+- interpret resonance curves and explain how damping changes their shape;
+- describe plastic deformation in ductile materials.
+
+::: {.study-card}
+### The big picture / 核心思路
+
+An oscillating system has a **natural frequency** $f_0$. If a periodic external force drives the system, its frequency is the **driving frequency** $f$.
+
+When
+
+$$
+f=f_0,
+$$
+
+energy transfer from driver to oscillator is most efficient and the amplitude becomes maximum. This is **resonance**. Damping removes energy, reducing the amplitude and making the resonance peak broader.
+
+<span class="tag">Natural Frequency</span>
+<span class="tag">Driving Frequency</span>
+<span class="tag">Resonance</span>
+<span class="tag">Damping</span>
+<span class="tag">Forced Oscillation</span>
+:::
+
+## 5.24 Resonance / 共振
+
+Every oscillating system has a **natural frequency** $f_0$: the frequency at which it oscillates when displaced and then allowed to oscillate freely.
+
+The **driving frequency** $f$ is the frequency of the applied periodic force.
+
+**Resonance** occurs when the driving frequency is equal to the natural frequency of the oscillator. The oscillator then gains energy most efficiently and vibrates with a significantly increased, maximum amplitude.
+
+::: {.knowledge-figure}
+![](assets/notes/resonance/resonance-frequency.png){fig-alt="Original independently extracted diagram showing driving frequency below, equal to and above natural frequency"}
+
+If $f<f_0$ or $f>f_0$, the amplitude can still increase, but energy transfer is less efficient. At $f=f_0$, the amplitude reaches its maximum.
+:::
+
+### Resonance effects / 共振现象
+
+Examples of resonance include:
+
+- pushing a child on a swing at the correct time in each cycle;
+- an organ pipe, where an air column resonates and produces a standing wave;
+- a glass responding strongly to a sound of the correct frequency;
+- a radio tuning circuit selecting a broadcast frequency.
+
+::: {.knowledge-figure}
+![](assets/notes/resonance/organ-pipe-resonance.png){fig-alt="Original independently extracted diagram showing an air column resonating in an organ pipe"}
+
+At resonance, the periodic driver does work on the system at the most effective phase, so the oscillator receives the maximum energy per cycle.
+:::
+
+## 5.25 Core Practical 16 / 核心实验 16 · Investigating Resonance
+
+### Aim and variables / 实验目的与变量
+
+Determine an unknown mass using the period of oscillation of a spring-mass system and a graph made from known masses.
+
+| Quantity | Role |
+|---|---|
+| Mass $m$ | independent variable |
+| Time period $T$ or $T^2$ | dependent variable |
+| Same spring, oscillator, amplitude and timing method | control variables |
+
+### Method / 实验步骤
+
+1. Attach a $100\ \mathrm{g}$ mass and hanger to the spring on a retort stand.
+2. Make a clear **fiducial mark** about $5\ \mathrm{cm}$ below the lower end of the spring.
+3. Pull the spring down until the mass is level with the mark, release it and measure the time for 10 oscillations.
+4. Repeat the timing twice more and calculate the mean time period for one oscillation.
+5. Add $100\ \mathrm{g}$ at a time up to a total mass of about $500\ \mathrm{g}$, adjusting the fiducial mark so the amplitude remains similar.
+6. Calculate $T$ and $T^2$ for every known mass.
+7. Plot $T^2$ on the $y$-axis against $m$ on the $x$-axis.
+
+::: {.knowledge-figure}
+![](assets/notes/resonance/practical-resonance-apparatus.png){fig-alt="Original independently extracted apparatus diagram for measuring spring-mass oscillation periods"}
+:::
+
+### Analysis and unknown mass / 数据分析与未知质量
+
+For a mass-spring oscillator:
+
+$$
+\omega=\sqrt{\frac{k}{m}},\qquad
+\omega=2\pi f,\qquad
+f=\frac1T.
+$$
+
+Combining these equations:
+
+$$
+T=2\pi\sqrt{\frac{m}{k}},
+\qquad
+T^2=\frac{4\pi^2}{k}m.
+$$
+
+Therefore, a graph of $T^2$ against $m$ should be a straight line through the origin, with
+
+$$
+\text{gradient}=\frac{4\pi^2}{k}.
+$$
+
+Measure the period of the unknown mass, calculate its $T^2$, then read across to the best-fit line and down to the mass axis.
+
+::: {.knowledge-figure}
+![](assets/notes/resonance/practical-resonance-graph.png){fig-alt="Original independently extracted graph of T squared against mass used to find an unknown test mass"}
+
+Use the best-fit line rather than joining individual points. Check the graph result using digital scales where possible.
+:::
+
+### Evaluation and safety / 评价与安全
+
+- Measure 10 oscillations rather than one to reduce percentage timing uncertainty.
+- Repeat measurements and calculate a mean period.
+- Keep the amplitude small and similar for each mass.
+- Use a clear fiducial mark and start/stop the timer consistently.
+- Clamp the stand securely; wear safety glasses in case the spring snaps.
+- Place a cushion or catch mat below the masses.
+
+## 5.26 Damped & Undamped Oscillating Systems / 阻尼与无阻尼振动
+
+In practice, resistive forces such as air resistance and friction act opposite to the motion. They remove mechanical energy from the oscillator.
+
+**Damping** is the reduction in energy and amplitude of oscillations due to resistive forces.
+
+::: {.knowledge-figure}
+![](assets/notes/resonance/damped-oscillation.png){fig-alt="Original independently extracted diagram showing resistive force reducing the amplitude of a mass-spring oscillator"}
+
+Damping continues until the oscillator reaches equilibrium. For a lightly damped oscillator, the period and frequency remain approximately constant while the amplitude decreases.
+:::
+
+An **undamped oscillation** has constant amplitude because no energy is lost. A real oscillator is never perfectly undamped, but damping can be very small.
+
+### Types of damping / 阻尼类型
+
+#### Light damping / 轻阻尼
+
+The oscillator continues to oscillate, but the amplitude decreases exponentially. The time period remains approximately constant, so successive peaks are equally spaced.
+
+::: {.knowledge-figure}
+![](assets/notes/resonance/light-damping.png){fig-alt="Original independently extracted displacement-time graph showing light damping with an exponential envelope"}
+:::
+
+#### Critical damping / 临界阻尼
+
+The system returns to equilibrium in the shortest possible time without oscillating. This is useful in a mechanical weighing scale, where the pointer should settle quickly without passing repeatedly across the reading.
+
+::: {.knowledge-figure}
+![](assets/notes/resonance/critical-damping.png){fig-alt="Original independently extracted displacement-time graph showing critical damping returning to equilibrium fastest without oscillating"}
+:::
+
+#### Heavy damping / 重阻尼
+
+The system returns to equilibrium without oscillating, but more slowly than a critically damped system. Door closers use heavy damping to prevent a door from slamming.
+
+::: {.knowledge-figure}
+![](assets/notes/resonance/heavy-damping.png){fig-alt="Original independently extracted displacement-time graph showing heavy damping returning slowly to equilibrium without oscillating"}
+:::
+
+Do not confuse the two forces:
+
+- **restoring force** brings the oscillator back towards equilibrium and produces the oscillation;
+- **resistive force** opposes the motion and removes energy, producing damping.
+
+## 5.27 Free & Forced Oscillations / 自由与受迫振动
+
+### Free oscillations / 自由振动
+
+A **free oscillation** occurs after a system is displaced and released, with only internal forces acting and no external energy input. It oscillates at its natural frequency.
+
+Examples include a struck tuning fork and a mass-spring system released from a displaced position.
+
+### Forced oscillations / 受迫振动
+
+A **forced oscillation** is caused by a periodic external force that supplies energy to replace energy lost through damping. The oscillator vibrates at the driving frequency of the external force.
+
+Examples include a swing being pushed, a car interior vibrating due to wheels on a rough road, a glass driven by a high-pitched sound and the air column in a clarinet driven by the reed.
+
+::: {.knowledge-figure}
+![](assets/notes/resonance/free-forced-oscillation.png){fig-alt="Original independently extracted diagram comparing a freely swinging child and a child receiving periodic pushes"}
+
+The unforced swing oscillates at its natural frequency. Periodic pushes provide a driving force; if their frequency matches the natural frequency, resonance occurs.
+:::
+
+## 5.28 Resonance Graphs / 共振图像
+
+A **resonance curve** plots amplitude $A$ against driving frequency $f$.
+
+- When $f<f_0$, amplitude increases as $f$ approaches $f_0$.
+- At $f=f_0$, amplitude is maximum: resonance.
+- When $f>f_0$, amplitude decreases.
+
+::: {.knowledge-figure}
+![](assets/notes/resonance/resonance-graph.png){fig-alt="Original independently extracted resonance curve showing maximum amplitude at the natural frequency"}
+
+The peak identifies the resonant frequency. The natural frequency is the frequency of free oscillation, while the driving frequency is the horizontal-axis variable.
+:::
+
+### Effect of damping on resonance / 阻尼对共振的影响
+
+Increasing damping:
+
+- lowers the maximum amplitude;
+- broadens the resonance peak;
+- reduces the sharpness of resonance;
+- may shift the frequency of maximum amplitude slightly below $f_0$ for heavy damping.
+
+The natural frequency of the oscillator itself is not changed by damping in this model, but the resonant peak becomes less pronounced.
+
+::: {.knowledge-figure}
+![](assets/notes/resonance/damping-resonance-graph.png){fig-alt="Original independently extracted graph showing lower and broader resonance curves as damping increases"}
+
+Light damping gives a tall, sharp peak. Heavier damping gives a lower, broader peak, so the oscillator is less sensitive to small changes in driving frequency.
+:::
+
+## 5.29 Damping & Plastic Deformation / 阻尼与塑性形变
+
+**Plastic deformation** is permanent deformation that remains after the force is removed. A **ductile** material can be stretched significantly before it breaks and therefore undergoes a large amount of plastic deformation.
+
+This should be distinguished from elastic deformation:
+
+- elastic deformation is reversible when the force is removed;
+- plastic deformation is permanent;
+- ductility describes the ability to undergo plastic deformation before fracture.
+
+The damping and resonance graph is also useful for engineering decisions: damping can prevent excessive resonant amplitude, while a material's ability to deform plastically can help it absorb energy before failure.
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Resonance
+
+When does resonance occur?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+When driving frequency equals natural frequency: $f=f_0$.
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Energy transfer
+
+Why does the amplitude become maximum at resonance?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Energy transfer from the periodic driving force to the oscillator is most efficient at resonance.
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Damping
+
+What happens to a resonance curve when damping increases?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The peak becomes lower and broader; for heavy damping the maximum may shift slightly to a lower frequency.
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Practical graph
+
+Why is $T^2$ plotted against $m$ in Core Practical 16?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Because $T^2=(4\pi^2/k)m$, so $T^2$ against $m$ should be a straight line and the unknown mass can be read from it.
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Damping type
+
+Which damping allows a pointer to return to equilibrium fastest without oscillating?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Critical damping.
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Natural frequency $f_0$: frequency of free oscillation; driving frequency $f$: frequency of applied periodic force。
+- Resonance occurs when $f=f_0$ and energy transfer is most efficient。
+- Damping reduces oscillation energy and amplitude through resistive forces。
+- Light damping: decreasing amplitude but continued oscillation; critical: fastest return without oscillation; heavy: slower return without oscillation。
+- Free oscillation has no external energy input; forced oscillation is sustained by a periodic external driving force。
+- Resonance graph: peak at $f=f_0$；increased damping lowers and broadens the peak。
+- Core Practical 16: plot $T^2$ against $m$；gradient $=4\pi^2/k$；use the graph to find unknown mass。
+- Plastic deformation is permanent; a ductile material undergoes significant plastic deformation before breaking。
+
+## Source note / 来源说明
+
+本页面基于：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/5. Thermodynamics, Radiation, Oscillations - Cosmology.pdf`
+
+对应其中 **Resonance 5.24-5.29**（第 86-99 页）。页面中的 11 张插图均来自这些页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。

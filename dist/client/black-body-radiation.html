@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>5.8 Black Body Radiation – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./astronomy.html" rel="next">
+<link href="./gravitational-fields.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./black-body-radiation.html">5.8 Black Body Radiation</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">学习首页</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./force-and-momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Force &amp; Momentum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./moments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Moments</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-energy-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Work, Energy &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./density-upthrust-viscous-drag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.5 Density, Upthrust &amp; Viscous Drag</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./stretching-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.6 Stretching Materials</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./transverse-longitudinal-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Transverse &amp; Longitudinal Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./interference-stationary-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Interference &amp; Stationary Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refraction-reflection-polarisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Refraction, Reflection &amp; Polarisation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./waves-electrons-photons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.4 Waves, Electrons &amp; Photons</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./photoelectric-atomic-spectra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./current-potential-resistance-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.6 Current, Potential Difference, Resistance &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resistance-resistivity-potential-dividers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./emf-modelling-resistance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.8 E.M.F &amp; Modelling Resistance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cosmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.10 Cosmology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Practical Skills: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Practical Skills: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Practical Skills: Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-big-picture-核心思路" id="toc-the-big-picture-核心思路" class="nav-link" data-scroll-target="#the-big-picture-核心思路">The big picture / 核心思路</a></li>
+  </ul></li>
+  <li><a href="#black-body-radiation-黑体辐射" id="toc-black-body-radiation-黑体辐射" class="nav-link" data-scroll-target="#black-body-radiation-黑体辐射">5.37 Black Body Radiation / 黑体辐射</a>
+  <ul class="collapse">
+  <li><a href="#perfect-black-body-理想黑体" id="toc-perfect-black-body-理想黑体" class="nav-link" data-scroll-target="#perfect-black-body-理想黑体">Perfect black body / 理想黑体</a></li>
+  <li><a href="#black-body-radiation-curves-黑体辐射曲线" id="toc-black-body-radiation-curves-黑体辐射曲线" class="nav-link" data-scroll-target="#black-body-radiation-curves-黑体辐射曲线">Black body radiation curves / 黑体辐射曲线</a></li>
+  </ul></li>
+  <li><a href="#stefan-boltzmann-law-stefan-boltzmann-定律" id="toc-stefan-boltzmann-law-stefan-boltzmann-定律" class="nav-link" data-scroll-target="#stefan-boltzmann-law-stefan-boltzmann-定律">5.38 Stefan-Boltzmann Law / Stefan-Boltzmann 定律</a>
+  <ul class="collapse">
+  <li><a href="#worked-example-1-例题-1-luminosity-of-a-camel" id="toc-worked-example-1-例题-1-luminosity-of-a-camel" class="nav-link" data-scroll-target="#worked-example-1-例题-1-luminosity-of-a-camel">Worked example 1 / 例题 1 · Luminosity of a camel</a></li>
+  <li><a href="#common-errors-常见错误" id="toc-common-errors-常见错误" class="nav-link" data-scroll-target="#common-errors-常见错误">Common errors / 常见错误</a></li>
+  </ul></li>
+  <li><a href="#wiens-law-wien-定律" id="toc-wiens-law-wien-定律" class="nav-link" data-scroll-target="#wiens-law-wien-定律">5.39 Wien’s Law / Wien 定律</a>
+  <ul class="collapse">
+  <li><a href="#worked-example-2-例题-2-comparing-rigel-and-betelgeuse" id="toc-worked-example-2-例题-2-comparing-rigel-and-betelgeuse" class="nav-link" data-scroll-target="#worked-example-2-例题-2-comparing-rigel-and-betelgeuse">Worked example 2 / 例题 2 · Comparing Rigel and Betelgeuse</a></li>
+  <li><a href="#star-colour-and-temperature-恒星颜色与温度" id="toc-star-colour-and-temperature-恒星颜色与温度" class="nav-link" data-scroll-target="#star-colour-and-temperature-恒星颜色与温度">Star colour and temperature / 恒星颜色与温度</a></li>
+  </ul></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#check-1-检查-1-black-body" id="toc-check-1-检查-1-black-body" class="nav-link" data-scroll-target="#check-1-检查-1-black-body">Check 1 / 检查 1 · Black body</a></li>
+  <li><a href="#check-2-检查-2-temperature-shift" id="toc-check-2-检查-2-temperature-shift" class="nav-link" data-scroll-target="#check-2-检查-2-temperature-shift">Check 2 / 检查 2 · Temperature shift</a></li>
+  <li><a href="#check-3-检查-3-stefan-boltzmann" id="toc-check-3-检查-3-stefan-boltzmann" class="nav-link" data-scroll-target="#check-3-检查-3-stefan-boltzmann">Check 3 / 检查 3 · Stefan-Boltzmann</a></li>
+  <li><a href="#check-4-检查-4-wiens-law" id="toc-check-4-检查-4-wiens-law" class="nav-link" data-scroll-target="#check-4-检查-4-wiens-law">Check 4 / 检查 4 · Wien’s Law</a></li>
+  <li><a href="#check-5-检查-5-units" id="toc-check-5-检查-5-units" class="nav-link" data-scroll-target="#check-5-检查-5-units">Check 5 / 检查 5 · Units</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试清单" id="toc-exam-checklist-考试清单" class="nav-link" data-scroll-target="#exam-checklist-考试清单">Exam checklist / 考试清单</a></li>
+  <li><a href="#source-note-来源说明" id="toc-source-note-来源说明" class="nav-link" data-scroll-target="#source-note-来源说明">Source note / 来源说明</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">5.8 Black Body Radiation</h1>
+<p class="subtitle lead">Thermal spectra, Stefan-Boltzmann Law and Wien’s Law / 热辐射光谱、Stefan-Boltzmann 定律与 Wien 定律</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>define a perfect <strong>black body</strong>;</li>
+<li>explain how black body radiation depends on temperature;</li>
+<li>interpret intensity-wavelength graphs;</li>
+<li>use the Stefan-Boltzmann Law to calculate luminosity;</li>
+<li>use Wien’s Law to find surface temperature or peak wavelength;</li>
+<li>connect star colour with surface temperature;</li>
+<li>convert all temperatures to Kelvin before using thermal radiation equations.</li>
+</ul>
+<section id="the-big-picture-核心思路" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-big-picture-核心思路">The big picture / 核心思路</h3>
+<p>All objects emit thermal electromagnetic radiation. The temperature determines the distribution of wavelengths, while surface area and temperature determine the total power emitted.</p>
+<p><span class="math display">\[
+\text{temperature}\rightarrow\text{black body spectrum}\rightarrow\lambda_{\max},
+\qquad
+L=\sigma AT^4,
+\qquad
+\lambda_{\max}T=2.90\times10^{-3}\ \mathrm{m\,K}.
+\]</span></p>
+<p><span class="tag">Black Body</span> <span class="tag">Thermal Spectrum</span> <span class="tag">Luminosity</span> <span class="tag">Stefan-Boltzmann Law</span> <span class="tag">Wien’s Law</span></p>
+</section>
+</section>
+<section id="black-body-radiation-黑体辐射" class="level2">
+<h2 class="anchored" data-anchor-id="black-body-radiation-黑体辐射">5.37 Black Body Radiation / 黑体辐射</h2>
+<p><strong>Black body radiation</strong> is the thermal electromagnetic radiation emitted by a body. Every object emits radiation, even if it is not visibly glowing. At ordinary temperatures, much of the radiation is in the infrared region; at higher temperatures, visible and shorter-wavelength radiation becomes more significant.</p>
+<section id="perfect-black-body-理想黑体" class="level3">
+<h3 class="anchored" data-anchor-id="perfect-black-body-理想黑体">Perfect black body / 理想黑体</h3>
+<p>A <strong>perfect black body</strong>:</p>
+<ul>
+<li>absorbs all radiation incident on it;</li>
+<li>reflects no radiation;</li>
+<li>transmits no radiation;</li>
+<li>is also the best possible emitter at a given temperature.</li>
+</ul>
+<p>Good absorbers are good emitters. A black or dull surface is generally a better absorber and emitter than a shiny white surface.</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/black-body-radiation/infrared-camera.png" class="img-fluid" alt="Original independently extracted image comparing thermal infrared emission from surfaces with different colours"></p>
+<p>Infrared cameras detect thermal radiation that is invisible to the human eye.</p>
+</div>
+<div class="knowledge-figure">
+<p><img src="assets/notes/black-body-radiation/absorption-emission-table.png" class="img-fluid" alt="Original independently extracted table comparing the absorption and emission properties of black, dull, white and shiny surfaces"></p>
+<p>For the same temperature, black/dull surfaces are better absorbers and emitters; shiny surfaces are poor absorbers and good reflectors.</p>
+</div>
+</section>
+<section id="black-body-radiation-curves-黑体辐射曲线" class="level3">
+<h3 class="anchored" data-anchor-id="black-body-radiation-curves-黑体辐射曲线">Black body radiation curves / 黑体辐射曲线</h3>
+<p>An intensity-wavelength graph shows the distribution of emitted radiation.</p>
+<p>When temperature increases:</p>
+<ul>
+<li>the intensity at each wavelength generally increases;</li>
+<li>the total area under the curve increases, meaning more total power is emitted;</li>
+<li>the peak wavelength <span class="math inline">\(\lambda_{\max}\)</span> becomes shorter;</li>
+<li>the radiation shifts towards visible and then ultraviolet wavelengths.</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/black-body-radiation/blackbody-curves.png" class="img-fluid" alt="Original independently extracted black body spectrum curves for bodies at different temperatures"></p>
+<p>The hotter curve is higher and its peak is at a shorter wavelength. The spectrum of an ideal black body is determined by temperature alone.</p>
+</div>
+<div class="knowledge-figure">
+<p><img src="assets/notes/black-body-radiation/temperature-wavelength-graph.png" class="img-fluid" alt="Original independently extracted intensity-wavelength graph showing black body curves from ultraviolet through infrared for different temperatures"></p>
+<p>Shorter wavelengths carry higher photon energy, so the shift of the peak towards shorter wavelengths is evidence of increasing thermodynamic temperature.</p>
+</div>
+<p>Stars are good approximations to black body radiators. Their spectra can therefore be used to estimate surface temperature.</p>
+</section>
+</section>
+<section id="stefan-boltzmann-law-stefan-boltzmann-定律" class="level2">
+<h2 class="anchored" data-anchor-id="stefan-boltzmann-law-stefan-boltzmann-定律">5.38 Stefan-Boltzmann Law / Stefan-Boltzmann 定律</h2>
+<p>The <strong>luminosity</strong> <span class="math inline">\(L\)</span> of a black body is the total power it emits. It depends on both surface area and absolute temperature.</p>
+<p>The Stefan-Boltzmann Law states that the total energy emitted per unit area per unit time is proportional to the fourth power of absolute temperature:</p>
+<p><span class="math display">\[
+L=\sigma AT^4,
+\]</span></p>
+<p>where</p>
+<ul>
+<li><span class="math inline">\(L\)</span> is luminosity in <span class="math inline">\(\mathrm{W}\)</span>;</li>
+<li><span class="math inline">\(A\)</span> is surface area in <span class="math inline">\(\mathrm{m^2}\)</span>;</li>
+<li><span class="math inline">\(T\)</span> is absolute surface temperature in K;</li>
+<li><span class="math inline">\(\sigma=5.67\times10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}\)</span> is the Stefan-Boltzmann constant.</li>
+</ul>
+<p>For a spherical star of radius <span class="math inline">\(r\)</span>:</p>
+<p><span class="math display">\[
+A=4\pi r^2,
+\qquad
+L=4\pi r^2\sigma T^4.
+\]</span></p>
+<p>The fourth-power relationship is important: if temperature doubles while area stays constant, luminosity increases by a factor of <span class="math inline">\(2^4=16\)</span>.</p>
+<section id="worked-example-1-例题-1-luminosity-of-a-camel" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-1-例题-1-luminosity-of-a-camel">Worked example 1 / 例题 1 · Luminosity of a camel</h3>
+<p>A camel has a body temperature of <span class="math inline">\(40^\circ\mathrm{C}\)</span> and surface area <span class="math inline">\(16\ \mathrm{m^2}\)</span>. Calculate its total power radiated.</p>
+<p><strong>Solution / 解</strong></p>
+<p>Convert to Kelvin:</p>
+<p><span class="math display">\[
+T=40+273=313\ \mathrm{K}.
+\]</span></p>
+<p>Then</p>
+<p><span class="math display">\[
+L=\sigma AT^4
+=(5.67\times10^{-8})(16)(313)^4
+\approx8.7\times10^3\ \mathrm{W}.
+\]</span></p>
+<p><strong>Answer / 答案：</strong> <span class="math inline">\(L\approx8.7\times10^3\ \mathrm{W}\)</span> to 2 significant figures.</p>
+</section>
+<section id="common-errors-常见错误" class="level3">
+<h3 class="anchored" data-anchor-id="common-errors-常见错误">Common errors / 常见错误</h3>
+<ul>
+<li>Never use Celsius in <span class="math inline">\(L=\sigma AT^4\)</span>; convert to Kelvin first.</li>
+<li>If radius is given, calculate the complete surface area <span class="math inline">\(A=4\pi r^2\)</span>.</li>
+<li>Distinguish luminosity, the power emitted by the object, from radiant flux received at a distance.</li>
+</ul>
+</section>
+</section>
+<section id="wiens-law-wien-定律" class="level2">
+<h2 class="anchored" data-anchor-id="wiens-law-wien-定律">5.39 Wien’s Law / Wien 定律</h2>
+<p><strong>Wien’s displacement law</strong> states that the peak wavelength of a black body spectrum is inversely proportional to absolute temperature:</p>
+<p><span class="math display">\[
+\lambda_{\max}T=2.90\times10^{-3}\ \mathrm{m\,K}.
+\]</span></p>
+<p>Therefore:</p>
+<p><span class="math display">\[
+\lambda_{\max}\propto\frac1T,
+\qquad
+T=\frac{2.90\times10^{-3}}{\lambda_{\max}}.
+\]</span></p>
+<p>Here <span class="math inline">\(\lambda_{\max}\)</span> is in metres and <span class="math inline">\(T\)</span> is in Kelvin.</p>
+<section id="worked-example-2-例题-2-comparing-rigel-and-betelgeuse" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-2-例题-2-comparing-rigel-and-betelgeuse">Worked example 2 / 例题 2 · Comparing Rigel and Betelgeuse</h3>
+<p>The spectrum of Rigel peaks at <span class="math inline">\(263\ \mathrm{nm}\)</span>, while Betelgeuse peaks at <span class="math inline">\(828\ \mathrm{nm}\)</span>. Which star is cooler?</p>
+<p><strong>Solution / 解</strong></p>
+<p>Convert nanometres to metres:</p>
+<p><span class="math display">\[
+263\ \mathrm{nm}=263\times10^{-9}\ \mathrm{m},
+\qquad
+828\ \mathrm{nm}=828\times10^{-9}\ \mathrm{m}.
+\]</span></p>
+<p><span class="math display">\[
+T_{\mathrm{Rigel}}=\frac{2.90\times10^{-3}}{263\times10^{-9}}
+\approx1.10\times10^4\ \mathrm{K},
+\]</span></p>
+<p><span class="math display">\[
+T_{\mathrm{Betelgeuse}}=\frac{2.90\times10^{-3}}{828\times10^{-9}}
+\approx3.50\times10^3\ \mathrm{K}.
+\]</span></p>
+<p><strong>Answer / 答案：</strong> Betelgeuse is cooler because its peak wavelength is longer.</p>
+</section>
+<section id="star-colour-and-temperature-恒星颜色与温度" class="level3">
+<h3 class="anchored" data-anchor-id="star-colour-and-temperature-恒星颜色与温度">Star colour and temperature / 恒星颜色与温度</h3>
+<p>Hotter stars tend to appear blue or blue-white; cooler stars tend to appear orange or red. This is a consequence of the shift in <span class="math inline">\(\lambda_{\max}\)</span>.</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/black-body-radiation/star-colour-temperature.png" class="img-fluid" alt="Original independently extracted table relating star colour to approximate surface temperature"></p>
+<p>The colour ranges are approximate. Use Wien’s Law for a quantitative temperature estimate.</p>
+</div>
+<div class="knowledge-figure">
+<p><img src="assets/notes/black-body-radiation/star-colour-example.png" class="img-fluid" alt="Original independently extracted Orion constellation diagram identifying cooler Betelgeuse and hotter Rigel"></p>
+<p>Rigel appears blue-white and has a shorter peak wavelength; Betelgeuse appears red and has a longer peak wavelength.</p>
+</div>
+</section>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="check-1-检查-1-black-body" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-1-检查-1-black-body">Check 1 / 检查 1 · Black body</h3>
+<p>What is a perfect black body?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+An object that absorbs all incident radiation and reflects or transmits none. It is also the best possible emitter.
+</details>
+</section>
+<section id="check-2-检查-2-temperature-shift" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-2-检查-2-temperature-shift">Check 2 / 检查 2 · Temperature shift</h3>
+<p>What happens to the peak wavelength when black body temperature increases?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+It becomes shorter: <span class="math inline">\(\lambda_{\max}\propto1/T\)</span>.
+</details>
+</section>
+<section id="check-3-检查-3-stefan-boltzmann" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-3-检查-3-stefan-boltzmann">Check 3 / 检查 3 · Stefan-Boltzmann</h3>
+<p>If the temperature doubles and surface area is unchanged, how does luminosity change?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+It increases by a factor of 16 because <span class="math inline">\(L\propto T^4\)</span>.
+</details>
+</section>
+<section id="check-4-检查-4-wiens-law" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-4-检查-4-wiens-law">Check 4 / 检查 4 · Wien’s Law</h3>
+<p>Which star is hotter: one with <span class="math inline">\(\lambda_{\max}=300\ \mathrm{nm}\)</span> or one with <span class="math inline">\(\lambda_{\max}=700\ \mathrm{nm}\)</span>?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+The star with <span class="math inline">\(\lambda_{\max}=300\ \mathrm{nm}\)</span> is hotter because its peak wavelength is shorter.
+</details>
+</section>
+<section id="check-5-检查-5-units" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-5-检查-5-units">Check 5 / 检查 5 · Units</h3>
+<p>Which temperature scale must be used in Stefan-Boltzmann Law and Wien’s Law?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Absolute thermodynamic temperature in Kelvin.
+</details>
+</section>
+</section>
+<section id="exam-checklist-考试清单" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试清单">Exam checklist / 考试清单</h2>
+<ul>
+<li>A perfect black body absorbs all incident radiation and is the best possible emitter。</li>
+<li>Hotter black bodies emit more total radiation and have a shorter <span class="math inline">\(\lambda_{\max}\)</span>。</li>
+<li>Stefan-Boltzmann Law: <span class="math inline">\(L=\sigma AT^4\)</span>，<span class="math inline">\(\sigma=5.67\times10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}\)</span>。</li>
+<li>Spherical surface area: <span class="math inline">\(A=4\pi r^2\)</span>。</li>
+<li>Wien’s Law: <span class="math inline">\(\lambda_{\max}T=2.90\times10^{-3}\ \mathrm{m\,K}\)</span>。</li>
+<li>Use Kelvin, metres and SI units throughout calculations。</li>
+<li>Blue/blue-white stars are hotter; orange/red stars are cooler。</li>
+<li>Distinguish luminosity emitted by a star from flux received at a detector。</li>
+</ul>
+</section>
+<section id="source-note-来源说明" class="level2">
+<h2 class="anchored" data-anchor-id="source-note-来源说明">Source note / 来源说明</h2>
+<p>本页面基于：</p>
+<p><code>Edexcel-ALevel-Note/Edexcel-ALevel-Note/5. Thermodynamics, Radiation, Oscillations - Cosmology.pdf</code></p>
+<p>对应其中 <strong>Black Body Radiation 5.37-5.39</strong>（第 122-129 页）。页面中的 6 张插图均来自这些页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./gravitational-fields.html" class="pagination-link" aria-label="5.7 Gravitational Fields">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">5.7 Gravitational Fields</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./astronomy.html" class="pagination-link" aria-label="5.9 Astronomy">
+        <span class="nav-page-text">5.9 Astronomy</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

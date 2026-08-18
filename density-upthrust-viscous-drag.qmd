@@ -1,0 +1,365 @@
+---
+title: "1.5 Density, Upthrust & Viscous Drag"
+subtitle: "Density, Archimedes' principle, viscosity and terminal velocity / density、Archimedes' principle、viscosity 与 terminal velocity"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- calculate density from mass and volume;
+- determine the volume of regular and irregular objects;
+- explain upthrust using Archimedes' principle;
+- describe how viscous drag changes with speed and fluid properties;
+- explain terminal velocity;
+- use Stokes' Law and plan Core Practical 2。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Fluid mechanics 中的三个核心 links：
+
+$$
+\text{mass and volume}
+\rightarrow
+\text{density}
+\rightarrow
+\text{upthrust}
+\rightarrow
+\text{drag and terminal velocity}.
+$$
+
+Density 决定物体与 fluid 的相对轻重；upthrust 来自 displaced fluid；viscous drag 则反向阻碍 object 在 fluid 中的 motion。
+
+<span class="tag">Density</span>
+<span class="tag">Upthrust</span>
+<span class="tag">Archimedes' Principle</span>
+<span class="tag">Viscosity</span>
+<span class="tag">Terminal Velocity</span>
+:::
+
+## 1.5.1 Density / density
+
+Density 是 unit volume 中的 mass：
+
+$$
+\boxed{\rho=\frac{m}{V}}
+$$
+
+其中 $\rho$ 的 SI unit 是 $\mathrm{kg\,m^{-3}}$。常见 conversions：
+
+$$
+1\ \mathrm{g\,cm^{-3}}=1000\ \mathrm{kg\,m^{-3}}.
+$$
+
+### Measuring density / 测量 density
+
+对于 regular object：
+
+1. 用 balance 测量 mass $m$；
+2. 用 ruler、Vernier calipers 或 micrometer 测量 dimensions；
+3. 由 geometry equation 求 volume $V$；
+4. 使用 $\rho=m/V$。
+
+例如 cuboid：
+
+$$
+V=lwh.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/density-upthrust-viscous-drag/density-measurement.png){fig-alt="Original independently extracted diagram showing measurement of the dimensions and mass of a regular object to determine density"}
+:::
+
+对于 irregular object，可以使用 displacement method：
+
+1. 在 measuring cylinder 中记录 initial volume $V_1$；
+2. 完全浸没 object，记录 final volume $V_2$；
+3. object volume 为
+
+$$
+V=V_2-V_1.
+$$
+
+object 必须完全 submerged，且不能有 air bubbles trapped。
+
+::: {.knowledge-figure}
+![](assets/notes/density-upthrust-viscous-drag/density-equation.png){fig-alt="Original independently extracted density equation diagram linking density, mass and volume"}
+:::
+
+::: {.example-card}
+### Worked example / 例题 · Density of a metal block
+
+一个 metal block 的 mass 是 $540\ \mathrm{g}$，dimensions 是 $6.0\ \mathrm{cm}\times5.0\ \mathrm{cm}\times3.0\ \mathrm{cm}$。求 density。
+
+$$
+V=(6.0)(5.0)(3.0)=90\ \mathrm{cm^3},
+$$
+
+$$
+\rho=\frac{540}{90}=6.0\ \mathrm{g\,cm^{-3}}
+=6.0\times10^3\ \mathrm{kg\,m^{-3}}.
+$$
+:::
+
+## 1.5.2 Upthrust and Archimedes' principle / upthrust 与 Archimedes' principle
+
+当 object partially or fully immersed in a fluid 时，fluid 对 object 施加向上的 **upthrust**。其原因是 fluid pressure 随 depth 增加，object bottom 受到的 upward pressure force 大于 top 的 downward pressure force。
+
+**Archimedes' principle**：
+
+> Upthrust 等于 object displaced 的 fluid 的 weight。
+
+因此：
+
+$$
+\boxed{U=\rho_{\text{fluid}}V_{\text{displaced}}g}
+$$
+
+其中 $V_{\text{displaced}}$ 是 object 排开的 fluid volume，不一定等于 object 的 total volume；只有 fully submerged 时二者相等。
+
+::: {.knowledge-figure}
+![](assets/notes/density-upthrust-viscous-drag/upthrust.png){fig-alt="Original independently extracted diagram showing upthrust equal to the weight of displaced fluid"}
+:::
+
+### Floating, sinking and equilibrium / floating、sinking 与 equilibrium
+
+- object floating at rest：$U=W$，且 displaced volume 调整到满足这个条件；
+- object fully submerged and sinking：$W>U$，resultant force downward；
+- object rising：$U>W$，resultant force upward；
+- object suspended at rest in fluid：$U=W$。
+
+如果 object density 小于 fluid density，object 可以 float；如果 object density 大于 fluid density，fully submerged 后通常会 sink。
+
+### Apparent weight / apparent weight
+
+object 在 fluid 中的 apparent weight 变小：
+
+$$
+W_{\text{apparent}}=W-U.
+$$
+
+所以可以通过比较 object 在 air 中与 fluid 中的 readings 求 upthrust：
+
+$$
+U=W_{\text{air}}-W_{\text{fluid}}.
+$$
+
+## 1.5.3 Viscous drag / viscous drag
+
+**Viscosity** 是 fluid 对 layers sliding past each other 的 resistance。高 viscosity 的 fluid，例如 glycerol 或 honey，较难流动；低 viscosity 的 fluid，例如 water，较容易流动。
+
+Viscous drag 是 fluid 对运动 object 的 resistive force，direction 总是 opposite to the relative motion。
+
+影响 viscous drag 的 factors 包括：
+
+- object speed；
+- object size and shape；
+- fluid viscosity；
+- fluid density；
+- flow regime。
+
+在 low-speed laminar flow、small sphere 的条件下，Stokes' Law：
+
+$$
+\boxed{F_d=6\pi\eta rv}
+$$
+
+其中：
+
+- $F_d$ 是 viscous drag；
+- $\eta$ 是 dynamic viscosity，unit $\mathrm{Pa\,s}$；
+- $r$ 是 sphere radius；
+- $v$ 是 sphere relative to fluid 的 speed。
+
+Stokes' Law 的 assumptions 包括 sphere、slow motion、laminar flow，以及 sphere 不太接近 container walls。
+
+::: {.knowledge-figure}
+![](assets/notes/density-upthrust-viscous-drag/viscous-drag.png){fig-alt="Original independently extracted diagram showing viscous drag acting opposite to an object moving through a fluid"}
+:::
+
+## 1.5.4 Terminal velocity / terminal velocity
+
+一个 object falling through fluid 时，开始阶段：
+
+1. weight 向下，viscous drag 很小；
+2. object accelerates downward；
+3. speed 增加，drag 增加；
+4. drag 最终等于 weight；
+5. resultant force 为 zero，object 以 constant terminal velocity 运动。
+
+在 terminal velocity：
+
+$$
+W=F_d
+$$
+
+对 sphere：
+
+$$
+\frac43\pi r^3\rho_sg
+-\frac43\pi r^3\rho_fg
+=6\pi\eta rv_t,
+$$
+
+因此：
+
+$$
+\boxed{v_t=\frac{2r^2g(\rho_s-\rho_f)}{9\eta}}
+$$
+
+其中 $\rho_s$ 是 sphere density，$\rho_f$ 是 fluid density。
+
+这说明：
+
+- $v_t\propto r^2$；
+- $v_t$ 随 density difference 增加而增加；
+- $v_t$ 随 viscosity 增加而减少。
+
+::: {.knowledge-figure}
+![](assets/notes/density-upthrust-viscous-drag/terminal-velocity.png){fig-alt="Original independently extracted diagram showing the stages from acceleration to terminal velocity for a falling object"}
+:::
+
+## 1.5.5 Core Practical 2: investigating viscosity / Core Practical 2：investigating viscosity
+
+一种常见的 method 是测量不同 radius 的 spheres 在同一 fluid 中的 terminal velocity。
+
+### Apparatus and measurements / apparatus 与 measurements
+
+- tall measuring cylinder or transparent tube containing glycerol / oil；
+- spheres with different radii and known density；
+- micrometer screw gauge，测量 sphere diameter；
+- metre ruler，标记 fixed distance；
+- stopwatch or video camera，测量通过 fixed distance 的 time；
+- thermometer，监测 fluid temperature；
+- balance，若需要确定 sphere mass。
+
+### Method / method
+
+1. Measure each sphere radius $r$。
+2. Release sphere gently along the centre of the tube。
+3. Wait until sphere reaches terminal velocity；可以使用 upper marker 作为 settling distance。
+4. Measure sphere travelling between two lower markers 的 time $t$。
+5. Calculate
+
+$$
+v_t=\frac{s}{t}.
+$$
+
+6. Repeat each timing and calculate mean terminal velocity。
+7. 对不同 sphere radii 重复 experiment，检查 $v_t$ 与 $r^2$ 的 relationship。
+
+::: {.knowledge-figure}
+![](assets/notes/density-upthrust-viscous-drag/drag-forces.png){fig-alt="Original independently extracted diagram illustrating the forces on a sphere moving through a viscous fluid"}
+:::
+
+### Processing and evaluation / processing 与 evaluation
+
+由 Stokes' Law：
+
+$$
+v_t=\frac{2g(\rho_s-\rho_f)}{9\eta}r^2.
+$$
+
+因此绘制 $v_t$ against $r^2$：
+
+- 若 Stokes' Law 适用，应接近 straight line through the origin；
+- gradient 为
+
+$$
+\text{gradient}=\frac{2g(\rho_s-\rho_f)}{9\eta};
+$$
+
+- rearrange gradient 可求 $\eta$。
+
+::: {.knowledge-figure}
+![](assets/notes/density-upthrust-viscous-drag/viscosity-graph.png){fig-alt="Original independently extracted graph showing terminal velocity plotted against squared sphere radius"}
+
+若 graph 不是 linear，可能说明 sphere 尚未达到 terminal velocity、temperature 改变、sphere 靠近 wall，或 flow 不再符合 Stokes' Law。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/density-upthrust-viscous-drag/viscosity-relationship.png){fig-alt="Original independently extracted diagram showing the relationship between terminal velocity, sphere radius and viscosity"}
+:::
+
+### Safety and improvements / safety 与 improvements
+
+- glycerol spills 会使 surface slippery，应及时清理；
+- 使用 glass tube 时小心 breakage；
+- sphere 应沿 tube centre 下落，避免 wall effect；
+- 控制 fluid temperature，因为 viscosity 对 temperature 很敏感；
+- 使用 video analysis 或 light gates 减少 reaction time；
+- 增加 sphere radius 的 range，并进行 repeats。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Density
+
+What is the equation for density?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$\rho=m/V.$$ Unit 是 $\mathrm{kg\,m^{-3}}$。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Archimedes' principle
+
+What is upthrust equal to?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Weight of the fluid displaced by the object：$U=\rho_{\text{fluid}}V_{\text{displaced}}g$。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Floating
+
+What is the force condition for an object floating at rest?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Upthrust equals weight，$U=W$。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Terminal velocity
+
+What is the resultant force when an object has reached terminal velocity?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Zero；weight equals viscous drag，object continues at constant velocity。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Stokes' Law
+
+According to Stokes' Law, how does viscous drag depend on speed?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+在 Stokes' Law 的 laminar-flow conditions 下，$F_d\propto v$。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Density：$\rho=m/V$；irregular volume 可用 displacement method。
+- Archimedes' principle：upthrust = weight of displaced fluid。
+- Apparent weight：$W_{\text{apparent}}=W-U$。
+- Terminal velocity：resultant force zero，drag = weight，velocity constant。
+- Stokes' Law：$F_d=6\pi\eta rv$，注意 low-speed laminar-flow assumptions。
+- Falling sphere：$v_t=2r^2g(\rho_s-\rho_f)/(9\eta)$；可绘制 $v_t$ against $r^2$ 求 viscosity。
+- Core Practical 2 要控制 temperature、wall effects、settling distance、reaction time，并进行 repeats。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页依据 `1. Mechanics - Materials.pdf` 中 **Density, Upthrust & Viscous Drag** 单元整理，覆盖 `1.23 Density` 至 `1.26 Core Practical 2: Investigating Viscosity`（PDF pp. 98-112）。页面中的 8 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。
+:::

@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>1.2 Force &amp; Momentum – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./moments.html" rel="next">
+<link href="./motion.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./force-and-momentum.html">1.2 Force &amp; Momentum</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">学习首页</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./force-and-momentum.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">1.2 Force &amp; Momentum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./moments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Moments</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-energy-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Work, Energy &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./density-upthrust-viscous-drag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.5 Density, Upthrust &amp; Viscous Drag</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./stretching-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.6 Stretching Materials</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./transverse-longitudinal-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Transverse &amp; Longitudinal Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./interference-stationary-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Interference &amp; Stationary Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refraction-reflection-polarisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Refraction, Reflection &amp; Polarisation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./waves-electrons-photons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.4 Waves, Electrons &amp; Photons</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./photoelectric-atomic-spectra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./current-potential-resistance-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.6 Current, Potential Difference, Resistance &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resistance-resistivity-potential-dividers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./emf-modelling-resistance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.8 E.M.F &amp; Modelling Resistance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cosmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.10 Cosmology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Practical Skills: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Practical Skills: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Practical Skills: Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-big-picture-核心思路" id="toc-the-big-picture-核心思路" class="nav-link" data-scroll-target="#the-big-picture-核心思路">The big picture / 核心思路</a></li>
+  </ul></li>
+  <li><a href="#force-and-acceleration-force-与-acceleration" id="toc-force-and-acceleration-force-与-acceleration" class="nav-link" data-scroll-target="#force-and-acceleration-force-与-acceleration">1.2.1 Force and acceleration / force 与 acceleration</a>
+  <ul class="collapse">
+  <li><a href="#newtons-first-law-newtons-first-law" id="toc-newtons-first-law-newtons-first-law" class="nav-link" data-scroll-target="#newtons-first-law-newtons-first-law">Newton’s First Law / Newton’s First Law</a></li>
+  <li><a href="#worked-example-例题-resultant-force" id="toc-worked-example-例题-resultant-force" class="nav-link" data-scroll-target="#worked-example-例题-resultant-force">Worked example / 例题 · Resultant force</a></li>
+  <li><a href="#newtons-second-law-and-changing-force-changing-force" id="toc-newtons-second-law-and-changing-force-changing-force" class="nav-link" data-scroll-target="#newtons-second-law-and-changing-force-changing-force">Newton’s Second Law and changing force / changing force</a></li>
+  </ul></li>
+  <li><a href="#mass-weight-and-gravitational-field-strength-massweight-与-g" id="toc-mass-weight-and-gravitational-field-strength-massweight-与-g" class="nav-link" data-scroll-target="#mass-weight-and-gravitational-field-strength-massweight-与-g">1.2.2 Mass, weight and gravitational field strength / mass、weight 与 <span class="math inline">\(g\)</span></a></li>
+  <li><a href="#freefall-and-core-practical-1-freefall-与-core-practical-1" id="toc-freefall-and-core-practical-1-freefall-与-core-practical-1" class="nav-link" data-scroll-target="#freefall-and-core-practical-1-freefall-与-core-practical-1">1.2.3 Freefall and Core Practical 1 / freefall 与 Core Practical 1</a>
+  <ul class="collapse">
+  <li><a href="#core-practical-1-investigating-acceleration-of-freefall" id="toc-core-practical-1-investigating-acceleration-of-freefall" class="nav-link" data-scroll-target="#core-practical-1-investigating-acceleration-of-freefall">Core Practical 1: investigating acceleration of freefall</a></li>
+  </ul></li>
+  <li><a href="#newtons-third-law-newtons-third-law" id="toc-newtons-third-law-newtons-third-law" class="nav-link" data-scroll-target="#newtons-third-law-newtons-third-law">1.2.4 Newton’s Third Law / Newton’s Third Law</a></li>
+  <li><a href="#momentum-momentum" id="toc-momentum-momentum" class="nav-link" data-scroll-target="#momentum-momentum">1.2.5 Momentum / momentum</a>
+  <ul class="collapse">
+  <li><a href="#direction-and-sign-direction-与-sign" id="toc-direction-and-sign-direction-与-sign" class="nav-link" data-scroll-target="#direction-and-sign-direction-与-sign">Direction and sign / direction 与 sign</a></li>
+  <li><a href="#worked-example-例题-momentum-direction" id="toc-worked-example-例题-momentum-direction" class="nav-link" data-scroll-target="#worked-example-例题-momentum-direction">Worked example / 例题 · Momentum direction</a></li>
+  <li><a href="#change-in-momentum-and-impulse-change-in-momentum-与-impulse" id="toc-change-in-momentum-and-impulse-change-in-momentum-与-impulse" class="nav-link" data-scroll-target="#change-in-momentum-and-impulse-change-in-momentum-与-impulse">Change in momentum and impulse / change in momentum 与 impulse</a></li>
+  </ul></li>
+  <li><a href="#conservation-of-linear-momentum-conservation-of-linear-momentum" id="toc-conservation-of-linear-momentum-conservation-of-linear-momentum" class="nav-link" data-scroll-target="#conservation-of-linear-momentum-conservation-of-linear-momentum">1.2.6 Conservation of linear momentum / conservation of linear momentum</a>
+  <ul class="collapse">
+  <li><a href="#collision-example-collision-example" id="toc-collision-example-collision-example" class="nav-link" data-scroll-target="#collision-example-collision-example">Collision example / collision example</a></li>
+  <li><a href="#explosions-and-recoil-explosions-与-recoil" id="toc-explosions-and-recoil-explosions-与-recoil" class="nav-link" data-scroll-target="#explosions-and-recoil-explosions-与-recoil">Explosions and recoil / explosions 与 recoil</a></li>
+  <li><a href="#when-is-momentum-conserved" id="toc-when-is-momentum-conserved" class="nav-link" data-scroll-target="#when-is-momentum-conserved">When is momentum conserved?</a></li>
+  </ul></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#check-1-检查-1-resultant-force" id="toc-check-1-检查-1-resultant-force" class="nav-link" data-scroll-target="#check-1-检查-1-resultant-force">Check 1 / 检查 1 · Resultant force</a></li>
+  <li><a href="#check-2-检查-2-mass-and-weight" id="toc-check-2-检查-2-mass-and-weight" class="nav-link" data-scroll-target="#check-2-检查-2-mass-and-weight">Check 2 / 检查 2 · Mass and weight</a></li>
+  <li><a href="#check-3-检查-3-newtons-third-law" id="toc-check-3-检查-3-newtons-third-law" class="nav-link" data-scroll-target="#check-3-检查-3-newtons-third-law">Check 3 / 检查 3 · Newton’s Third Law</a></li>
+  <li><a href="#check-4-检查-4-momentum" id="toc-check-4-检查-4-momentum" class="nav-link" data-scroll-target="#check-4-检查-4-momentum">Check 4 / 检查 4 · Momentum</a></li>
+  <li><a href="#check-5-检查-5-conservation" id="toc-check-5-检查-5-conservation" class="nav-link" data-scroll-target="#check-5-检查-5-conservation">Check 5 / 检查 5 · Conservation</a></li>
+  <li><a href="#check-6-检查-6-collision" id="toc-check-6-检查-6-collision" class="nav-link" data-scroll-target="#check-6-检查-6-collision">Check 6 / 检查 6 · Collision</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试清单" id="toc-exam-checklist-考试清单" class="nav-link" data-scroll-target="#exam-checklist-考试清单">Exam checklist / 考试清单</a>
+  <ul class="collapse">
+  <li><a href="#source-note-来源说明" id="toc-source-note-来源说明" class="nav-link" data-scroll-target="#source-note-来源说明">Source note / 来源说明</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">1.2 Force &amp; Momentum</h1>
+<p class="subtitle lead">Newton’s laws, mass, weight, freefall, momentum and conservation / Newton’s laws、mass、weight、freefall、momentum 与 conservation</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>relate resultant force to acceleration using Newton’s Second Law;</li>
+<li>distinguish mass from weight and use <span class="math inline">\(W=mg\)</span>;</li>
+<li>explain equilibrium using Newton’s First Law;</li>
+<li>identify Newton’s Third Law force pairs;</li>
+<li>calculate momentum and use its direction sign;</li>
+<li>apply conservation of linear momentum to collisions and explosions。</li>
+</ul>
+<section id="the-big-picture-核心思路" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-big-picture-核心思路">The big picture / 核心思路</h3>
+<p>Force 改变 motion；momentum 用来描述 object 的 motion state：</p>
+<p><span class="math display">\[
+\text{resultant force}
+\rightarrow
+\text{acceleration}
+\rightarrow
+\text{change in velocity and momentum}.
+\]</span></p>
+<p>在一个 isolated system 中，如果 external resultant force 为 zero，total momentum 保持 constant。这是 collision、explosion 与 recoil problems 的核心。</p>
+<p><span class="tag">Newton’s Laws</span> <span class="tag">Mass &amp; Weight</span> <span class="tag">Freefall</span> <span class="tag">Momentum</span> <span class="tag">Conservation</span></p>
+</section>
+</section>
+<section id="force-and-acceleration-force-与-acceleration" class="level2">
+<h2 class="anchored" data-anchor-id="force-and-acceleration-force-与-acceleration">1.2.1 Force and acceleration / force 与 acceleration</h2>
+<p><strong>Resultant force</strong> 是作用在 object 上所有 forces 的 vector sum。Newton’s Second Law：</p>
+<p><span class="math display">\[
+\boxed{F=ma}
+\]</span></p>
+<p>其中 <span class="math inline">\(F\)</span> 是 resultant force，<span class="math inline">\(m\)</span> 是 mass，<span class="math inline">\(a\)</span> 是 acceleration。SI unit：</p>
+<p><span class="math display">\[
+1\ \mathrm{N}=1\ \mathrm{kg\,m\,s^{-2}}.
+\]</span></p>
+<p>同一个 object 的 mass 越大，在相同 resultant force 下 acceleration 越小；同一个 mass 受到的 resultant force 越大，acceleration 越大。</p>
+<p>如果 forces 不在同一直线上，先 resolve components：</p>
+<p><span class="math display">\[
+\sum F_x=ma_x,
+\qquad
+\sum F_y=ma_y.
+\]</span></p>
+<section id="newtons-first-law-newtons-first-law" class="level3">
+<h3 class="anchored" data-anchor-id="newtons-first-law-newtons-first-law">Newton’s First Law / Newton’s First Law</h3>
+<p>如果 resultant force 为 zero，object 会保持：</p>
+<ul>
+<li>stationary，或</li>
+<li>constant velocity in a straight line。</li>
+</ul>
+<p>因此，<strong>zero resultant force 不代表 object 一定静止</strong>；它也可能正在匀速运动。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/force-momentum/newton-first-law.png" class="img-fluid" alt="Original independently extracted diagram illustrating balanced forces during motion"></p>
+<p>图中 drag force 与 weight 相等时，resultant force 为 zero，object 以 constant velocity 运动。</p>
+</div>
+</section>
+<section id="worked-example-例题-resultant-force" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-例题-resultant-force">Worked example / 例题 · Resultant force</h3>
+<p>一个 <span class="math inline">\(4.0\ \mathrm{kg}\)</span> object 受到向右 <span class="math inline">\(18\ \mathrm{N}\)</span> 与向左 <span class="math inline">\(6.0\ \mathrm{N}\)</span> 的 forces。求 acceleration。</p>
+<p><span class="math display">\[
+F_{\text{resultant}}=18-6.0=12\ \mathrm{N},
+\]</span></p>
+<p><span class="math display">\[
+a=\frac{F}{m}=\frac{12}{4.0}=3.0\ \mathrm{m\,s^{-2}}.
+\]</span></p>
+<p><strong>Answer / 答案：</strong> acceleration 为 <span class="math inline">\(3.0\ \mathrm{m\,s^{-2}}\)</span> 向右。</p>
+</section>
+<section id="newtons-second-law-and-changing-force-changing-force" class="level3">
+<h3 class="anchored" data-anchor-id="newtons-second-law-and-changing-force-changing-force">Newton’s Second Law and changing force / changing force</h3>
+<p>Newton’s Second Law 也可以写成 momentum form：</p>
+<p><span class="math display">\[
+F=\frac{\Delta p}{\Delta t}
+\]</span></p>
+<p>当 mass constant 时，<span class="math inline">\(p=mv\)</span>，所以</p>
+<p><span class="math display">\[
+\frac{\Delta p}{\Delta t}=m\frac{\Delta v}{\Delta t}=ma.
+\]</span></p>
+</section>
+</section>
+<section id="mass-weight-and-gravitational-field-strength-massweight-与-g" class="level2">
+<h2 class="anchored" data-anchor-id="mass-weight-and-gravitational-field-strength-massweight-与-g">1.2.2 Mass, weight and gravitational field strength / mass、weight 与 <span class="math inline">\(g\)</span></h2>
+<p><strong>Mass</strong> 是 object 所含 matter 的量，也是 inertia 的 measure。它的 unit 是 kg，并不会因为 object 改变 location 而改变。</p>
+<p><strong>Weight</strong> 是 gravitational force on an object：</p>
+<p><span class="math display">\[
+\boxed{W=mg}
+\]</span></p>
+<p>其中 <span class="math inline">\(g\)</span> 是 gravitational field strength，near Earth’s surface 通常取 <span class="math inline">\(9.81\ \mathrm{N\,kg^{-1}}\)</span> 或 <span class="math inline">\(9.81\ \mathrm{m\,s^{-2}}\)</span>。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Meaning</th>
+<th>SI unit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>mass <span class="math inline">\(m\)</span></td>
+<td>amount of matter / inertia</td>
+<td>kg</td>
+</tr>
+<tr class="even">
+<td>weight <span class="math inline">\(W\)</span></td>
+<td>gravitational force</td>
+<td>N</td>
+</tr>
+<tr class="odd">
+<td>gravitational field strength <span class="math inline">\(g\)</span></td>
+<td>force per unit mass</td>
+<td>N kg<span class="math inline">\(^{-1}\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>在 Moon 上，object 的 mass 与 Earth 上相同，但由于 <span class="math inline">\(g\)</span> 较小，weight 较小。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/force-momentum/mass-weight.png" class="img-fluid" alt="Original independently extracted comparison diagram showing mass and weight relationship"></p>
+</div>
+</section>
+<section id="freefall-and-core-practical-1-freefall-与-core-practical-1" class="level2">
+<h2 class="anchored" data-anchor-id="freefall-and-core-practical-1-freefall-与-core-practical-1">1.2.3 Freefall and Core Practical 1 / freefall 与 Core Practical 1</h2>
+<p><strong>Freefall</strong> 是 object 只受 gravity 作用的 motion。忽略 air resistance 时，所有 objects near the same location 都有相同 downward acceleration <span class="math inline">\(g\)</span>，与 mass 无关。</p>
+<p>实际 experiment 中，air resistance 可能不能忽略，尤其是 object speed 较高或 object surface area 较大时。因此要明确说明：</p>
+<ul>
+<li>ideal model：only weight acts，<span class="math inline">\(a=g\)</span>；</li>
+<li>real experiment：drag may reduce measured acceleration。</li>
+</ul>
+<section id="core-practical-1-investigating-acceleration-of-freefall" class="level3">
+<h3 class="anchored" data-anchor-id="core-practical-1-investigating-acceleration-of-freefall">Core Practical 1: investigating acceleration of freefall</h3>
+<p>一种合理的 method：</p>
+<ol type="1">
+<li>将 steel ball 或 object 固定在 release mechanism 上；</li>
+<li>使用 light gates、timer 或 data logger 记录 object 经过不同 positions 的 times；</li>
+<li>测量 displacement / distance，并由 readings 求 velocity 或 acceleration；</li>
+<li>由 <span class="math inline">\(v=u+at\)</span>、<span class="math inline">\(v^2=u^2+2as\)</span> 或 velocity-time graph 求 <span class="math inline">\(g\)</span>；</li>
+<li>重复 readings，改变 release height，并比较结果的一致性。</li>
+</ol>
+<p>要减少 error：</p>
+<ul>
+<li>使用 electronic timing 减少 reaction time；</li>
+<li>确认 object 是从 rest released，而不是 pushed；</li>
+<li>测量 apparatus 的 height 与 gate separation；</li>
+<li>尽量减小 air resistance，或在 evaluation 中讨论它的影响；</li>
+<li>对每个 setting 做 repeats 并计算 mean。</li>
+</ul>
+</section>
+</section>
+<section id="newtons-third-law-newtons-third-law" class="level2">
+<h2 class="anchored" data-anchor-id="newtons-third-law-newtons-third-law">1.2.4 Newton’s Third Law / Newton’s Third Law</h2>
+<p>当 object A 对 object B 施加 force 时，object B 同时对 object A 施加一个：</p>
+<ul>
+<li>same magnitude；</li>
+<li>opposite direction；</li>
+<li>same type of interaction；</li>
+<li>acting on the other object；</li>
+</ul>
+<p>的 force。这两个 forces 构成 Newton’s Third Law pair。</p>
+<p>例如：</p>
+<ul>
+<li>Earth pulls object downward；object pulls Earth upward；</li>
+<li>A pushes B；B pushes A；</li>
+<li>magnet A attracts magnet B；magnet B attracts magnet A。</li>
+</ul>
+<p>不要把 action-reaction pair 与同一个 object 上的 balanced forces 混淆。Newton’s Third Law pair 作用在 <strong>different objects</strong> 上，所以不会互相抵消在同一个 free-body diagram 中。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/force-momentum/newton-second-law.png" class="img-fluid" alt="Original independently extracted diagram showing force interactions between objects"></p>
+</div>
+</section>
+<section id="momentum-momentum" class="level2">
+<h2 class="anchored" data-anchor-id="momentum-momentum">1.2.5 Momentum / momentum</h2>
+<p>Momentum 是 mass 与 velocity 的 product：</p>
+<p><span class="math display">\[
+\boxed{p=mv}
+\]</span></p>
+<p>因为 velocity 是 vector，momentum 也是 vector。momentum 的 SI unit：</p>
+<p><span class="math display">\[
+\mathrm{kg\,m\,s^{-1}}
+\]</span></p>
+<p>也可写成 <span class="math inline">\(\mathrm{N\,s}\)</span>。</p>
+<section id="direction-and-sign-direction-与-sign" class="level3">
+<h3 class="anchored" data-anchor-id="direction-and-sign-direction-与-sign">Direction and sign / direction 与 sign</h3>
+<p>先规定 positive direction：</p>
+<ul>
+<li>向右为 positive，则向左的 velocity 和 momentum 为 negative；</li>
+<li>momentum magnitude 不会显示 direction，完整 answer 必须包括 sign 或 direction；</li>
+<li>object 反向运动时，<span class="math inline">\(v\)</span> 改变 sign，因此 <span class="math inline">\(p\)</span> 也改变 sign。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/force-momentum/momentum-direction.png" class="img-fluid" alt="Original independently extracted diagram showing momentum changing sign when a ball reverses direction"></p>
+<p>momentum 的 sign 来自 velocity 的 direction，而不是来自 mass。</p>
+</div>
+</section>
+<section id="worked-example-例题-momentum-direction" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-例题-momentum-direction">Worked example / 例题 · Momentum direction</h3>
+<p>一个 <span class="math inline">\(0.060\ \mathrm{kg}\)</span> ball 向右以 <span class="math inline">\(2.0\ \mathrm{m\,s^{-1}}\)</span> 运动。取向右为 positive：</p>
+<p><span class="math display">\[
+p=mv=(0.060)(2.0)=+0.12\ \mathrm{kg\,m\,s^{-1}}.
+\]</span></p>
+<p>如果它以相同 speed 向左运动：</p>
+<p><span class="math display">\[
+p=(0.060)(-2.0)=-0.12\ \mathrm{kg\,m\,s^{-1}}.
+\]</span></p>
+</section>
+<section id="change-in-momentum-and-impulse-change-in-momentum-与-impulse" class="level3">
+<h3 class="anchored" data-anchor-id="change-in-momentum-and-impulse-change-in-momentum-与-impulse">Change in momentum and impulse / change in momentum 与 impulse</h3>
+<p>force 作用一段 time 会改变 momentum：</p>
+<p><span class="math display">\[
+F=\frac{\Delta p}{\Delta t}
+\quad\Rightarrow\quad
+F\Delta t=\Delta p.
+\]</span></p>
+<p><span class="math inline">\(F\Delta t\)</span> 是 impulse，direction 与 change in momentum 相同。碰撞问题中，延长 collision time 可以在相同 <span class="math inline">\(\Delta p\)</span> 下减小 average force，例如 airbag、crumple zone 与 helmet。</p>
+</section>
+</section>
+<section id="conservation-of-linear-momentum-conservation-of-linear-momentum" class="level2">
+<h2 class="anchored" data-anchor-id="conservation-of-linear-momentum-conservation-of-linear-momentum">1.2.6 Conservation of linear momentum / conservation of linear momentum</h2>
+<p>如果 system 没有 external resultant force，collision 或 interaction 前后的 total momentum 相等：</p>
+<p><span class="math display">\[
+\boxed{\sum p_{\text{before}}=\sum p_{\text{after}}}
+\]</span></p>
+<p>对于两个 objects：</p>
+<p><span class="math display">\[
+m_1u_1+m_2u_2=m_1v_1+m_2v_2.
+\]</span></p>
+<p>使用 conservation equation 时：</p>
+<ol type="1">
+<li>先选 system，并写出 positive direction；</li>
+<li>列出每个 object 的 mass 与 velocity；</li>
+<li>反向运动的 velocity 使用 negative sign；</li>
+<li>写 before 与 after 两侧的 total momentum；</li>
+<li>检查答案的 sign 与 physical direction。</li>
+</ol>
+<div class="knowledge-figure">
+<p><img src="assets/notes/force-momentum/momentum-conservation.png" class="img-fluid" alt="Original independently extracted before-and-after diagram illustrating conservation of linear momentum"></p>
+</div>
+<section id="collision-example-collision-example" class="level3">
+<h3 class="anchored" data-anchor-id="collision-example-collision-example">Collision example / collision example</h3>
+<p>若 object A 质量 <span class="math inline">\(M\)</span> 以 velocity <span class="math inline">\(U\)</span> 向右运动，撞上静止的 object B，质量为 <span class="math inline">\(m\)</span>。碰撞后 A 向左以 speed <span class="math inline">\(v\)</span> 反弹，B 向右以 speed <span class="math inline">\(V\)</span>：</p>
+<p><span class="math display">\[
+MU=M(-v)+mV.
+\]</span></p>
+<p>注意 A 的 final velocity 是 <span class="math inline">\(-v\)</span>，因为它在碰撞后改变了 direction。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/force-momentum/collision.png" class="img-fluid" alt="Original independently extracted collision diagram showing two carts and equal and opposite interaction forces"></p>
+</div>
+</section>
+<section id="explosions-and-recoil-explosions-与-recoil" class="level3">
+<h3 class="anchored" data-anchor-id="explosions-and-recoil-explosions-与-recoil">Explosions and recoil / explosions 与 recoil</h3>
+<p>如果 system initially stationary，total momentum initially 为 zero。因此 explosion 后：</p>
+<p><span class="math display">\[
+\sum p_{\text{after}}=0.
+\]</span></p>
+<p>两个 fragments 的 momenta magnitude 相等、directions 相反：</p>
+<p><span class="math display">\[
+m_1v_1=-m_2v_2.
+\]</span></p>
+<p>轻的 fragment 通常获得较大的 speed；但 momentum magnitudes 仍然相等。</p>
+</section>
+<section id="when-is-momentum-conserved" class="level3">
+<h3 class="anchored" data-anchor-id="when-is-momentum-conserved">When is momentum conserved?</h3>
+<p>Momentum conservation 适用于 system 的 external forces 可以忽略，或 interaction time 很短、external impulse 很小的情况。如果存在明显 external force，例如 rolling object 受到持续 friction，则要说明 system 或 approximation 的限制。</p>
+</section>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="check-1-检查-1-resultant-force" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-1-检查-1-resultant-force">Check 1 / 检查 1 · Resultant force</h3>
+<p>What happens to an object when the resultant force is zero?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+它保持 stationary 或 constant velocity in a straight line；zero resultant force 不一定代表 stationary。
+</details>
+</section>
+<section id="check-2-检查-2-mass-and-weight" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-2-检查-2-mass-and-weight">Check 2 / 检查 2 · Mass and weight</h3>
+<p>What is the equation linking weight, mass and gravitational field strength?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[W=mg.\]</span> Mass 的 unit 是 kg，weight 的 unit 是 N。
+</details>
+</section>
+<section id="check-3-检查-3-newtons-third-law" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-3-检查-3-newtons-third-law">Check 3 / 检查 3 · Newton’s Third Law</h3>
+<p>Why do Newton’s Third Law forces not cancel in one free-body diagram?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+因为它们作用在 different objects 上；一个 force 作用在 A，另一个作用在 B。
+</details>
+</section>
+<section id="check-4-检查-4-momentum" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-4-检查-4-momentum">Check 4 / 检查 4 · Momentum</h3>
+<p>What determines the sign of momentum?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Chosen positive direction 与 object velocity 的 direction；mass 总是 positive。
+</details>
+</section>
+<section id="check-5-检查-5-conservation" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-5-检查-5-conservation">Check 5 / 检查 5 · Conservation</h3>
+<p>When can conservation of linear momentum be applied?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+当 system 上的 external resultant force 或 external impulse 可以忽略时。
+</details>
+</section>
+<section id="check-6-检查-6-collision" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-6-检查-6-collision">Check 6 / 检查 6 · Collision</h3>
+<p>If an object rebounds, what must happen to its momentum?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Velocity 改变 direction，因此 momentum 的 sign 改变；change in momentum 可能很大，即使 speed 不变。
+</details>
+</section>
+</section>
+<section id="exam-checklist-考试清单" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试清单">Exam checklist / 考试清单</h2>
+<ul>
+<li><span class="math inline">\(F=ma\)</span> 使用 resultant force；若 forces 有不同 directions，先 resolve components。</li>
+<li>Newton’s First Law：zero resultant force 对应 rest 或 constant velocity。</li>
+<li><span class="math inline">\(W=mg\)</span>；mass 是 kg，weight 是 N，<span class="math inline">\(g\)</span> 是 N kg<span class="math inline">\(^{-1}\)</span>。</li>
+<li>Newton’s Third Law pair magnitude 相等、direction 相反、type 相同，并作用在 different objects。</li>
+<li><span class="math inline">\(p=mv\)</span>；momentum 是 vector，必须用 sign 表示 direction。</li>
+<li>Collision / explosion：<span class="math inline">\(\sum p_{\text{before}}=\sum p_{\text{after}}\)</span>，前提是 external resultant force 可忽略。</li>
+<li>反弹问题中 final velocity 要写 negative；不要只使用 speed magnitude。</li>
+<li>Core Practical 1 中讨论 reaction time、air resistance、release method、repeats 与 data processing。</li>
+</ul>
+<section id="source-note-来源说明" class="level3 source-card">
+<h3 class="anchored" data-anchor-id="source-note-来源说明">Source note / 来源说明</h3>
+<p>本页依据 <code>1. Mechanics - Materials.pdf</code> 中 <strong>Forces &amp; Momentum</strong> 单元整理，覆盖 <code>1.9 Force &amp; Acceleration</code> 至 <code>1.14 Conservation of Linear Momentum</code>（PDF pp.&nbsp;45-70）。页面中的 6 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。</p>
+</section>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./motion.html" class="pagination-link" aria-label="1.1 Motion">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">1.1 Motion</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./moments.html" class="pagination-link" aria-label="1.3 Moments">
+        <span class="nav-page-text">1.3 Moments</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

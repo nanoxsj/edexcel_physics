@@ -1,0 +1,268 @@
+---
+title: "5.10 Cosmology"
+subtitle: "Doppler shift, redshift, Hubble's Law and dark matter / 多普勒偏移、红移、Hubble 定律与暗物质"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- explain Doppler shift for moving wave sources;
+- distinguish redshift from blueshift in electromagnetic spectra;
+- use the non-relativistic redshift equation;
+- apply Hubble's Law and determine the Hubble constant from a graph;
+- explain how redshift provides evidence for an expanding universe;
+- describe the evidence for dark matter from galaxy rotation and gravitational effects.
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Cosmology connects observed spectra with the motion and structure of the universe:
+
+$$
+\text{Doppler shift}\rightarrow\text{redshift}\rightarrow\text{recessional velocity}
+\rightarrow v=H_0d\rightarrow\text{expanding universe}.
+$$
+
+The observed rotation of galaxies also indicates that visible matter is not enough to account for their gravitational behaviour, leading to the dark matter model.
+
+<span class="tag">Doppler Shift</span>
+<span class="tag">Redshift</span>
+<span class="tag">Hubble's Law</span>
+<span class="tag">Expansion</span>
+<span class="tag">Dark Matter</span>
+:::
+
+## 5.45 Doppler Shift / 多普勒偏移
+
+The **Doppler effect** is the apparent change in wavelength or frequency when a wave source moves relative to an observer.
+
+- For a stationary source, wavefronts spread symmetrically.
+- When the source moves towards the observer, wavefronts in front are compressed: observed wavelength decreases and observed frequency increases.
+- When the source moves away, wavefronts behind are stretched: observed wavelength increases and observed frequency decreases.
+
+The wavelength emitted by the source does not actually change; only the wavelength measured by the observer changes.
+
+::: {.knowledge-figure}
+![](assets/notes/cosmology/doppler-wavefronts.png){fig-alt="Original independently extracted diagram comparing wavefronts from stationary and moving sources"}
+
+For light from a receding galaxy, the increased observed wavelength is called **redshift**. For a source approaching the observer, the decreased wavelength is called **blueshift**.
+:::
+
+### Redshift in spectra / 光谱中的红移
+
+The atoms in a star or galaxy produce spectral lines at known laboratory wavelengths. Comparing those lines with the same lines from a distant galaxy shows whether the galaxy is moving towards or away from Earth.
+
+::: {.knowledge-figure}
+![](assets/notes/cosmology/redshift-spectrum.png){fig-alt="Original independently extracted comparison of spectral lines from a nearby star, nearby galaxy and distant galaxies showing redshift"}
+
+If the absorption lines are displaced towards the red end, the observed wavelength is longer and the source is receding.
+:::
+
+Be precise in exam answers: redshift means the spectral lines are shifted towards longer wavelengths, not that the lines themselves simply become red.
+
+## 5.46 Equations for Cosmology / 宇宙学方程
+
+### Redshift equation / 红移方程
+
+For non-relativistic recession speeds, the magnitude of the Doppler shift is approximately
+
+$$
+\frac{\Delta\lambda}{\lambda}
+\approx\frac{|\Delta f|}{f}
+\approx\frac{v}{c},
+$$
+
+where $\lambda$ and $f$ are the emitted wavelength and frequency, $v$ is the relative speed and $c$ is the speed of light.
+
+For redshift:
+
+$$
+\Delta\lambda=\lambda_{\mathrm{observed}}-\lambda_{\mathrm{emitted}}>0,
+$$
+
+and for blueshift, $\Delta\lambda<0$.
+
+The redshift parameter is often written
+
+$$
+z=\frac{\Delta\lambda}{\lambda},
+\qquad v\approx zc.
+$$
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Recession speed from a spectral line
+
+A spectral line has frequency $4.570\times10^{14}\ \mathrm{Hz}$ in the laboratory and $4.547\times10^{14}\ \mathrm{Hz}$ in the spectrum of a distant galaxy. Find the galaxy's speed relative to Earth and state its direction.
+
+The frequency change is
+
+$$
+\Delta f=(4.547-4.570)\times10^{14}
+=-2.3\times10^{12}\ \mathrm{Hz}.
+$$
+
+Using the magnitude of the frequency shift:
+
+$$
+v=c\frac{|\Delta f|}{f}
+=(3.0\times10^8)\frac{2.3\times10^{12}}{4.570\times10^{14}}
+\approx1.5\times10^6\ \mathrm{m\,s^{-1}}.
+$$
+
+The observed frequency is lower, so the wavelength is longer: the galaxy is moving away from Earth.
+
+**Answer / 答案：** $v\approx1.5\times10^6\ \mathrm{m\,s^{-1}}$, receding from Earth.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/cosmology/redshift-example.png){fig-alt="Original independently extracted spectrum diagram showing a laboratory line shifted in the light from a distant galaxy"}
+:::
+
+### Hubble's Law / Hubble 定律
+
+In 1929 Edwin Hubble found that the redshift of more distant galaxies was generally greater. Their recessional velocity is proportional to distance:
+
+$$
+v=H_0d.
+$$
+
+Here $v$ is recessional velocity, $d$ is distance from Earth and $H_0$ is the **Hubble constant**.
+
+When $v$ is in $\mathrm{km\,s^{-1}}$ and $d$ is in Mpc:
+
+$$
+H_0\text{ has units }\mathrm{km\,s^{-1}\,Mpc^{-1}}.
+$$
+
+On a graph of recessional velocity against distance:
+
+- the gradient is $H_0$;
+- galaxies farther away have larger recessional velocities;
+- a non-zero gradient supports the conclusion that the universe is expanding.
+
+::: {.knowledge-figure}
+![](assets/notes/cosmology/hubble-law-graph.png){fig-alt="Original independently extracted graph showing recessional velocity increasing with distance and gradient equal to Hubble constant"}
+
+The best-fit line should be used to determine the gradient rather than a single data point.
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Hubble constant from a graph
+
+A graph gives $v=20\,000\ \mathrm{km\,s^{-1}}$ at $d=305\ \mathrm{Mpc}$. Estimate $H_0$.
+
+$$
+H_0=\frac{v}{d}=\frac{20\,000}{305}
+\approx66\ \mathrm{km\,s^{-1}\,Mpc^{-1}}.
+$$
+
+**Answer / 答案：** $H_0\approx66\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/cosmology/hubble-graph-example-2.png){fig-alt="Original independently extracted Hubble graph with a point used to calculate the gradient and Hubble constant"}
+:::
+
+### Evidence for an expanding universe / 宇宙膨胀证据
+
+Redshift shows that many galaxies are receding. Hubble's Law shows that the more distant galaxies generally recede faster. This is evidence that space is expanding rather than galaxies simply moving randomly through a static universe.
+
+## 5.47 Cosmology & Dark Matter / 宇宙学与暗物质
+
+### Dark matter / 暗物质
+
+If most mass in a galaxy were concentrated near its centre, the orbital speed of stars should decrease with distance from the centre, similar to the planets in the Solar System. Observations show that the outer parts of many galaxies rotate faster than expected and their speeds remain approximately flat with radius.
+
+This suggests that galaxies contain additional unseen mass spread through a large halo.
+
+**Dark matter** is matter that cannot be seen and does not emit or absorb electromagnetic radiation. It is inferred from its gravitational effects, including:
+
+- galaxy rotation curves;
+- gravitational lensing of starlight;
+- the motion of galaxies and galaxy clusters.
+
+::: {.knowledge-figure}
+![](assets/notes/cosmology/hubble-constant.png){fig-alt="Original independently extracted graph comparing observed and predicted galactic velocities, illustrating evidence for unseen matter"}
+
+The difference between the predicted curve from visible matter and the observed curve is evidence for additional gravitational mass.
+:::
+
+Dark matter is not the same as dark energy. Dark matter affects gravitational motion and structure formation; dark energy is associated with the accelerated expansion of the universe and is beyond the equations in this section.
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Redshift
+
+What does redshift tell us about a distant galaxy?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Its spectral lines have shifted to longer wavelengths, indicating that the galaxy is receding from Earth.
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Equation
+
+What equation links redshift and recession speed for a non-relativistic galaxy?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$\frac{\Delta\lambda}{\lambda}\approx\frac{v}{c},$$
+
+using the magnitude of the shift when determining speed.
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Hubble's Law
+
+What is the gradient of a graph of recessional velocity against distance?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The Hubble constant $H_0$.
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Expansion
+
+Why does Hubble's Law support an expanding universe?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Most galaxies are receding, and more distant galaxies recede faster, giving a positive relationship between distance and recessional velocity.
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Dark matter
+
+What observations provide evidence for dark matter?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Galaxy rotation curves and gravitational lensing show gravitational effects that cannot be explained by visible matter alone.
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Receding source: wavelength increases, frequency decreases, redshift；approaching source: blueshift。
+- For non-relativistic motion, $\Delta\lambda/\lambda\approx v/c$。
+- Hubble's Law: $v=H_0d$；gradient of $v$ against $d$ graph is $H_0$。
+- Match units: $v$ in $\mathrm{km\,s^{-1}}$, $d$ in Mpc gives $H_0$ in $\mathrm{km\,s^{-1}\,Mpc^{-1}}$。
+- Redshift of distant galaxies and Hubble's Law support an expanding universe。
+- Dark matter emits and absorbs no electromagnetic radiation but is inferred from gravitational effects。
+- In exam answers, say spectral lines shift towards longer wavelengths; do not say the lines themselves become red。
+
+## Source note / 来源说明
+
+本页面基于：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/5. Thermodynamics, Radiation, Oscillations - Cosmology.pdf`
+
+对应其中 **Cosmology 5.45-5.47**（第 149-158 页）。页面中的 6 张插图均来自这些页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。

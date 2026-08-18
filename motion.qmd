@@ -1,0 +1,468 @@
+---
+title: "1.1 Motion"
+subtitle: "Equations of motion, graphs, vectors, projectiles and force diagrams / equations of motion、graphs、vectors、projectiles 与 force diagrams"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- use the equations of motion for constant acceleration;
+- interpret displacement-time、velocity-time and acceleration-time graphs;
+- distinguish scalar quantities from vector quantities;
+- resolve and add vectors using components;
+- analyse projectile motion by separating horizontal and vertical components;
+- draw and interpret free-body force diagrams。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Motion problems usually become easier when they are separated into three layers：
+
+$$
+\text{describe motion}
+\rightarrow
+\text{choose a graph or equation}
+\rightarrow
+\text{resolve vectors and apply signs}.
+$$
+
+先判断题目给出的 quantities 是 displacement、distance、velocity、speed 还是 acceleration，再决定使用 SUVAT、graph gradient/area，或 vector components。
+
+<span class="tag">SUVAT</span>
+<span class="tag">Motion Graphs</span>
+<span class="tag">Vectors</span>
+<span class="tag">Projectiles</span>
+<span class="tag">Free-body Diagrams</span>
+:::
+
+## 1.1.1 Equations of motion / equations of motion
+
+对于 **constant acceleration**，五个常用 quantities 是：
+
+| Symbol | Meaning | SI unit |
+|---|---|---|
+| $s$ | displacement | m |
+| $u$ | initial velocity | m s$^{-1}$ |
+| $v$ | final velocity | m s$^{-1}$ |
+| $a$ | acceleration | m s$^{-2}$ |
+| $t$ | time | s |
+
+常用的 SUVAT equations：
+
+$$
+v=u+at
+$$
+
+$$
+s=ut+\frac{1}{2}at^2
+$$
+
+$$
+v^2=u^2+2as
+$$
+
+$$
+s=\frac{u+v}{2}t
+$$
+
+选择 equation 的方法是找出题目给出的三个 quantities，并选择不包含未知量以外其他 quantities 的 equation。所有 symbols 必须使用同一个 sign convention。
+
+### Sign convention / sign convention
+
+先规定正方向，再保持一致：
+
+- 向右或向上可定义为 positive；
+- 相反方向的 velocity、displacement 或 acceleration 写成 negative；
+- 减速并不意味着 acceleration 一定是负，关键是 acceleration 与 chosen positive direction 的关系；
+- equation 中的 $s$ 是 displacement，不是 total distance。
+
+::: {.example-card}
+### Worked example / 例题 · Braking distance
+
+一辆 car 以 $u=40\ \mathrm{m\,s^{-1}}$ 行驶，匀减速至静止，$a=-2.0\ \mathrm{m\,s^{-2}}$。求 braking distance。
+
+已知 $u$、$v=0$ 与 $a$，没有 $t$，使用
+
+$$
+v^2=u^2+2as.
+$$
+
+$$
+0^2=40^2+2(-2.0)s
+\quad\Rightarrow\quad
+s=400\ \mathrm{m}.
+$$
+
+**Answer / 答案：** braking distance 为 $400\ \mathrm{m}$。
+:::
+
+### Average and instantaneous quantities / average 与 instantaneous quantities
+
+$$
+\text{average velocity}=\frac{\text{displacement}}{\text{time}},
+\qquad
+\text{average speed}=\frac{\text{distance}}{\text{time}}.
+$$
+
+当 time interval 趋近于 zero 时，average velocity 趋近于 **instantaneous velocity**。在 graph 上，instantaneous velocity 是 displacement-time curve 在该点的 tangent gradient。
+
+## 1.1.2 Motion graphs / motion graphs
+
+### Displacement-time graph / displacement-time graph
+
+displacement-time graph 的 gradient 是 velocity：
+
+$$
+v=\frac{\Delta s}{\Delta t}.
+$$
+
+- horizontal line：stationary；
+- straight line with positive gradient：constant positive velocity；
+- straight line with negative gradient：constant negative velocity；
+- curve：velocity changing；
+- gradient 越陡，speed 越大。
+
+::: {.knowledge-figure}
+![](assets/notes/motion/motion-graph-types.png){fig-alt="Original independently extracted diagram showing displacement-time graphs for constant velocity, increasing velocity and increasing acceleration"}
+
+![](assets/notes/motion/displacement-time-worked.png){fig-alt="Original independently extracted worked displacement-time graph showing how gradient represents velocity"}
+
+对 displacement-time graph，读 tangent 的 gradient，而不是曲线下的 area。
+:::
+
+### Velocity-time graph / velocity-time graph
+
+velocity-time graph 的 gradient 是 acceleration：
+
+$$
+a=\frac{\Delta v}{\Delta t}.
+$$
+
+velocity-time graph 下方的 signed area 是 displacement：
+
+$$
+s=\int v\,dt.
+$$
+
+- horizontal line：constant velocity；
+- positive gradient：positive acceleration；
+- negative gradient：negative acceleration；
+- graph 在 time axis 下方：velocity 为 negative；
+- axis 上方和下方的 areas 需要按 sign convention 相加。
+
+### Acceleration-time graph / acceleration-time graph
+
+acceleration-time graph 下方的 signed area 是 change in velocity：
+
+$$
+\Delta v=\int a\,dt.
+$$
+
+如果 acceleration 为 constant，graph 是 horizontal line；若 graph 在 time axis 下方，velocity change 为 negative。
+
+## 1.1.3 Slope and area of motion graphs / graph 的 slope 与 area
+
+最常见的 graph relationships：
+
+| Graph | Gradient / slope | Area under graph |
+|---|---|---|
+| displacement $s$ against time $t$ | velocity $v$ | 通常没有本专题中的直接 physical meaning |
+| velocity $v$ against time $t$ | acceleration $a$ | displacement $s$ |
+| acceleration $a$ against time $t$ | rate of change of acceleration | change in velocity $\Delta v$ |
+
+曲线 graph 上某一点的 instantaneous gradient 要画 tangent；一段时间内的 displacement 则使用 velocity-time graph 的 signed area。
+
+::: {.example-card}
+### Worked example / 例题 · Velocity-time area
+
+一个 object 在 $0$ 到 $4\ \mathrm{s}$ 内 velocity 从 $0$ 线性增加到 $12\ \mathrm{m\,s^{-1}}$，之后保持 $12\ \mathrm{m\,s^{-1}}$ 到 $7\ \mathrm{s}$。
+
+displacement 等于 velocity-time graph 下的 triangle 与 rectangle 面积：
+
+$$
+s=\frac12(4)(12)+(7-4)(12)
+=24+36
+=60\ \mathrm{m}.
+$$
+
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/motion/velocity-time-worked.png){fig-alt="Original independently extracted worked velocity-time graph showing a changing velocity and calculation of displacement from area"}
+:::
+
+## 1.1.4 Scalars and vectors / scalars 与 vectors
+
+**Scalar** 只有 magnitude；**vector** 同时有 magnitude 和 direction。
+
+| Scalar | Vector |
+|---|---|
+| distance | displacement |
+| speed | velocity |
+| mass | force |
+| time | acceleration |
+| energy | momentum |
+
+例如：
+
+- distance 是 travelled path 的 total length；displacement 是从 initial position 指向 final position 的 directed distance；
+- speed 是 distance/time；velocity 是 displacement/time；
+- 绕一圈回到原点时，distance 不为 zero，但 displacement 可以为 zero。
+
+::: {.knowledge-figure}
+![](assets/notes/motion/scalar-vector-map.png){fig-alt="Original independently extracted diagram contrasting distance and displacement along a route"}
+:::
+
+Vector 可以用带 arrowhead 的 line 表示。箭头方向表示 direction，长度按 scale 表示 magnitude。
+
+## 1.1.5 Resolving vectors / resolving vectors
+
+一个 vector 可以分解成互相 perpendicular 的 components。若 vector $F$ 与 horizontal 的夹角为 $\theta$：
+
+$$
+F_x=F\cos\theta,
+\qquad
+F_y=F\sin\theta.
+$$
+
+反过来，由 components 求 resultant：
+
+$$
+F=\sqrt{F_x^2+F_y^2},
+\qquad
+\tan\theta=\frac{F_y}{F_x}.
+$$
+
+若 angle 是从 vertical measured，则 sine 和 cosine 的位置需要交换。先画 right-angled triangle，再决定 ratio，避免直接套用错误 formula。
+
+::: {.knowledge-figure}
+![](assets/notes/motion/resolving-vector.png){fig-alt="Original independently extracted vector diagram showing horizontal and vertical components"}
+
+resolve vector 时，components 的 directions 必须与题目的 positive axes 一致。
+:::
+
+::: {.example-card}
+### Worked example / 例题 · Resolving a force
+
+一个 $50\ \mathrm{N}$ 的 force 与 horizontal 成 $30^\circ$：
+
+$$
+F_x=50\cos30^\circ=43.3\ \mathrm{N},
+$$
+
+$$
+F_y=50\sin30^\circ=25.0\ \mathrm{N}.
+$$
+
+如果 force 指向 upward-right，两个 components 都是 positive；若指向 downward-right，$F_y$ 应写成 negative。
+:::
+
+## 1.1.6 Adding vectors / adding vectors
+
+### Head-to-tail method / head-to-tail method
+
+将第二个 vector 的 tail 放到第一个 vector 的 head，resultant 是从第一个 tail 指向最后一个 head 的 vector。顺序可以改变，但必须保持每个 vector 的 magnitude 与 direction 不变。
+
+### Components method / components method
+
+对于多个 vectors：
+
+1. 分别求所有 vectors 的 horizontal components；
+2. 分别求所有 vectors 的 vertical components；
+3. algebraically add components：$R_x=\sum F_x$，$R_y=\sum F_y$；
+4. 用 Pythagoras 与 tangent 求 resultant magnitude 与 direction。
+
+::: {.example-card}
+### Worked example / 例题 · Adding perpendicular vectors
+
+一个 object 同时受到 $6\ \mathrm{N}$ east 和 $8\ \mathrm{N}$ north 的 displacement-like vector。resultant magnitude：
+
+$$
+R=\sqrt{6^2+8^2}=10\ \mathrm{N}.
+$$
+
+相对于 east 的 angle：
+
+$$
+\theta=\tan^{-1}\left(\frac{8}{6}\right)=53.1^\circ.
+$$
+
+**Answer / 答案：** $10\ \mathrm{N}$，$53.1^\circ$ north of east。
+:::
+
+## 1.1.7 Components of velocity and projectile motion / velocity components 与 projectile motion
+
+忽略 air resistance 时，projectile motion 可以拆成两个互相独立的 motions：
+
+### Horizontal motion
+
+$$
+u_x=u\cos\theta,
+\qquad a_x=0,
+\qquad x=u\cos\theta\,t.
+$$
+
+horizontal velocity 保持 constant。
+
+### Vertical motion
+
+$$
+u_y=u\sin\theta,
+\qquad a_y=-g,
+\qquad v_y=u\sin\theta-gt.
+$$
+
+最高点时 vertical velocity 为 zero，但 horizontal velocity 仍然存在，因此 projectile 在最高点通常仍在运动。
+
+若 projectile 从 ground 发射并回到同一高度：
+
+$$
+T=\frac{2u\sin\theta}{g},
+$$
+
+$$
+H=\frac{u^2\sin^2\theta}{2g},
+$$
+
+$$
+R=\frac{u^2\sin2\theta}{g}.
+$$
+
+这些 special equations 只适用于 launch height 与 landing height 相同；其他情况应分别使用 horizontal 与 vertical SUVAT equations。
+
+::: {.knowledge-figure}
+![](assets/notes/motion/velocity-components.png){fig-alt="Original independently extracted projectile motion diagram showing horizontal and vertical velocity components, maximum height, time of flight and range"}
+
+projectile analysis 的关键是分别处理 horizontal direction 与 vertical direction，不能把整个 curved path 当作 constant-acceleration straight-line motion。
+:::
+
+## 1.1.8 Free-body force diagrams / free-body force diagrams
+
+**Free-body diagram** 只画一个 chosen object 上受到的 external forces。每个 force 用从 object 出发的 arrow 表示，并标明名称和 direction。
+
+常见 forces：
+
+- **weight** $W=mg$：竖直向下；
+- **normal contact force**：接触面垂直方向；
+- **tension**：沿 string 或 rope；
+- **friction**：沿接触面，反向于 relative motion 或 impending motion；
+- **drag / air resistance**：反向于 motion through fluid；
+- **upthrust**：fluid 中通常向上。
+
+画图步骤：
+
+1. isolate the object；
+2. 只画作用在该 object 上的 external forces；
+3. arrows 从 object 指向 force 的方向；
+4. 选择 axes，必要时 resolve forces into components；
+5. 用 Newton's Second Law：$\sum F=ma$。
+
+如果 object stationary 或 moving at constant velocity，resultant force 为 zero：
+
+$$
+\sum F_x=0,
+\qquad
+\sum F_y=0.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/motion/free-body-diagram.png){fig-alt="Original independently extracted diagram showing free-body force examples for a spring, parachutist and floating object"}
+
+不要把 force pair from Newton's Third Law 画在同一个 free-body diagram 中；action 与 reaction 作用在不同 objects 上。
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · SUVAT
+
+When can the SUVAT equations be used directly?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+当 acceleration 是 constant 时；若 acceleration 改变，应分段分析或使用 graph。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Graph gradient
+
+What does the gradient of a displacement-time graph represent?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Velocity；曲线某一点的 tangent gradient 是 instantaneous velocity。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Graph area
+
+What does the signed area under a velocity-time graph represent?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Displacement；必须根据 velocity 的正负处理 signed area。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Scalars and vectors
+
+What is the difference between speed and velocity?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Speed 是 scalar，只表示 distance/time 的 magnitude；velocity 是 vector，表示 displacement/time 的 magnitude 和 direction。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Components
+
+For a vector $F$ at angle $\theta$ above the horizontal, what are its components?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$F_x=F\cos\theta,\qquad F_y=F\sin\theta.$$ 
+</details>
+:::
+
+::: {.question-card}
+### Check 6 / 检查 6 · Projectile motion
+
+What is the vertical velocity at the maximum height of a projectile?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Vertical velocity 为 zero；horizontal velocity 仍为 $u\cos\theta$，若忽略 air resistance 则保持 constant。
+</details>
+:::
+
+::: {.question-card}
+### Check 7 / 检查 7 · Force diagram
+
+What should be included in a free-body diagram?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+一个 chosen object 上所有 relevant external forces、它们的 directions 和 labels；不要加入作用在其他 object 上的 force。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- SUVAT 只用于 constant acceleration；先写 known quantities，再选择 equation。
+- 先规定 sign convention；displacement、velocity 和 acceleration 的 signs 必须一致。
+- displacement-time gradient 是 velocity；velocity-time gradient 是 acceleration；velocity-time area 是 displacement。
+- Distinguish distance/displacement 与 speed/velocity；注意 scalar 与 vector。
+- Resolve vector：若 angle 从 horizontal measured，$F_x=F\cos\theta$，$F_y=F\sin\theta$。
+- Projectile motion 分成 horizontal constant-velocity motion 与 vertical constant-acceleration motion。
+- Free-body diagram 只针对一个 object；使用 $\sum F=ma$，不要把 Newton's Third Law force pair 画在同一 object 上。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页依据 `1. Mechanics - Materials.pdf` 中 **Motion** 单元整理，覆盖 `1.1 Equations of Motion` 至 `1.8 Free-body Force Diagrams`（PDF pp. 3-44）。页面中的 7 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。
+:::

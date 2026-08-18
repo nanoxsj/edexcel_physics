@@ -1,0 +1,5 @@
+.DS_Store
+.quarto/
+tmp/
+_site/
+*.log

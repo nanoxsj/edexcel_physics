@@ -1,0 +1,351 @@
+---
+title: "4.5 Magnetic Field"
+subtitle: "Magnetic flux density, magnetic flux, charged particles and current-carrying conductors / 磁通量密度、磁通量、带电粒子与载流导体"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- 定义 **Magnetic Flux Density** $B$，并使用 $F=BIL$；
+- 使用 $\Phi=BA\cos\theta$ 计算 **Magnetic Flux**；
+- 使用 $N\Phi=BAN$ 计算 **Magnetic Flux Linkage**；
+- 使用 $F=BQv\sin\theta$ 求 moving charged particle 的 magnetic force；
+- 应用 **Fleming's Left Hand Rule** 判断 force、field 和 conventional current 的 direction；
+- 使用 $F=BIL\sin\theta$ 计算 current-carrying conductor 的 force；
+- 解释 magnetic force 为什么可以作为 centripetal force，使 charged particle 做 circular motion。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+**Magnetic Field** 中的 force 只作用于 moving charge 或 current-carrying conductor。Force magnitude 取决于 magnetic flux density、charge/current、speed/length，以及 object 与 field 之间的 angle。
+
+本专题的核心关系是：
+
+$$B\longrightarrow\Phi\longrightarrow N\Phi,$$
+
+$$F=BQv\sin\theta\quad\text{or}\quad F=BIL\sin\theta.$$
+
+当 moving charge 的 velocity 与 magnetic field perpendicular 时，magnetic force 也与 velocity perpendicular，因此它不改变 speed，只改变 direction，并可提供 centripetal force。
+
+<span class="tag">Magnetic Flux Density</span>
+<span class="tag">Magnetic Flux</span>
+<span class="tag">Flux Linkage</span>
+<span class="tag">Fleming's Left Hand Rule</span>
+<span class="tag">Lorentz force</span>
+:::
+
+## 4.25 Magnetic Flux Density and Magnetic Flux / 磁通量密度与磁通量
+
+::: {.formula-panel}
+### Magnetic flux density $B$
+
+**Magnetic Flux Density** 表示 magnetic field 的 strength，symbol 是 $B$，unit 是 **tesla** ($\mathrm{T}$)。当 conductor 中的 current 与 magnetic field perpendicular 时：
+
+$$B=\frac{F}{IL}.$$
+
+其中 $F$ 是 force on the conductor，$I$ 是 current，$L$ 是 field 中 conductor 的 length。
+
+因此 $1\ \mathrm{T}=1\ \mathrm{N\,A^{-1}\,m^{-1}}$。作为数量级参考，Earth's magnetic flux density 约为 $0.032\ \mathrm{mT}$。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/magnetic-field/flux-density.png){fig-alt="Original independently extracted equation defining magnetic flux density"}
+
+Magnetic flux density 的定义来自 conductor 所受的 magnetic force；使用 $B=F/(IL)$ 时，必须确认 conductor perpendicular to the field。
+:::
+
+::: {.formula-panel}
+### Magnetic flux $\Phi$
+
+**Magnetic Flux** 表示穿过某个 area 的 magnetic field quantity，symbol 是 $\Phi$，unit 是 **weber** ($\mathrm{Wb}$)。如果 field lines perpendicular to the area：
+
+$$\Phi=BA.$$
+
+如果 field lines 与 area 的 normal line 之间夹角为 $\theta$：
+
+$$\Phi=BA\cos\theta.$$
+
+注意 $\theta$ 是 field lines 与 normal 的 angle，不是 field lines 与 plane 本身的 angle：
+
+- $\theta=0^\circ$：field perpendicular to area，flux maximum，$\Phi=BA$；
+- $\theta=90^\circ$：field parallel to area，flux zero。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/magnetic-field/flux-angle.png){fig-alt="Original independently extracted diagram showing maximum and minimum magnetic flux through an area"}
+
+Field lines 与 area perpendicular 时 flux 最大；field lines 与 area parallel 时 flux 最小。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/magnetic-field/flux-angle-geometry.png){fig-alt="Original independently extracted geometry diagram showing the angle between magnetic field and the normal to a coil"}
+
+先画 area 的 **normal**，再确定 $\theta$。这是 $\Phi=BA\cos\theta$ 中最常见的 exam trap。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/magnetic-field/flux-angle-graph.png){fig-alt="Original independently extracted graph of magnetic flux against angle to the normal"}
+
+磁通量随 angle to normal 按 cosine variation 改变：$\Phi=BA\cos\theta$。
+:::
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Flux through a window
+
+一个 aluminium window frame 的 area 为 $0.40\ \mathrm{m}\times0.73\ \mathrm{m}$。关闭时 frame normal to Earth's magnetic field，$B=1.8\times10^{-5}\ \mathrm{T}$。求 magnetic flux。
+
+**Solution / 解**
+
+$$A=(0.40)(0.73)=0.292\ \mathrm{m^2}.$$
+
+因为 field lines 与 normal 平行，$\theta=0^\circ$：
+
+$$\Phi=BA\cos0^\circ=(1.8\times10^{-5})(0.292)
+=5.3\times10^{-6}\ \mathrm{Wb}.$$
+
+如果 window rotation $90^\circ$，flux 降为 zero；转过 $180^\circ$ 后 flux 的 magnitude 再次达到 maximum，但 direction/sign convention 需要另行说明。
+:::
+
+## 4.25 Magnetic Flux Linkage / 磁通量链
+
+::: {.formula-panel}
+### Flux linkage $N\Phi$
+
+包含 $N$ turns 的 coil 中，**Magnetic Flux Linkage** 是每一 turn 的 magnetic flux 与 turns 数的 product：
+
+$$N\Phi=NBA\cos\theta.$$
+
+它的 unit 可写为 **weber turns** ($\mathrm{Wb\ turns}$)。Flux linkage 会因为以下任何变化而改变：
+
+- magnetic flux density $B$ 改变；
+- coil area $A$ 改变；
+- coil 与 field 之间的 angle 改变；
+- turns 数 $N$ 改变。
+
+Changing magnetic flux linkage 是 induced e.m.f. 的条件；本章只需先掌握 flux linkage 的计算和 angle convention。
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Flux linkage of a solenoid
+
+一个 solenoid 有 $300$ turns，circular cross-sectional radius 为 $0.040\ \mathrm{m}$，置于 $B=6.1\ \mathrm{mT}$ 的 field 中，field lines perpendicular to coil。求 flux linkage。
+
+**Solution / 解**
+
+$$A=\pi r^2=\pi(0.040)^2=5.03\times10^{-3}\ \mathrm{m^2}.$$
+
+$$N\Phi=NBA=(300)(6.1\times10^{-3})(5.03\times10^{-3})
+=9.2\times10^{-3}\ \mathrm{Wb\ turns}.$$
+
+**Answer / 答案：** $N\Phi=9.2\times10^{-3}\ \mathrm{Wb\ turns}$。
+:::
+
+## 4.26 Magnetic Force on a Charged Particle / 带电粒子受到的磁力
+
+::: {.formula-panel}
+### Force on a moving charge
+
+Isolated moving charged particle 在 magnetic field 中受到的 force magnitude 为
+
+$$F=BQv\sin\theta,$$
+
+其中 $Q$ 是 charge magnitude，$v$ 是 particle speed，$\theta$ 是 velocity 与 magnetic field lines 之间的 angle。
+
+- $\theta=0^\circ$：particle parallel to field，$F=0$；
+- $\theta=90^\circ$：particle perpendicular to field，$F=BQv$ maximum。
+
+Magnetic force direction 使用 **Fleming's Left Hand Rule**。对于 negative charge，conventional current direction 与 particle motion direction 相反。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/magnetic-field/charged-particle-force.png){fig-alt="Original independently extracted vector diagram showing magnetic field, velocity and force on a charged particle"}
+
+只有 velocity 有 component perpendicular to $B$ 的部分会产生 magnetic force；parallel component 不产生 force。
+:::
+
+::: {.example-card}
+### Worked example 3 / 例题 3 · Force on a beta particle
+
+一个 beta particle（electron）以 $1.5\times10^7\ \mathrm{m\,s^{-1}}$、与 magnetic field 成 $70^\circ$ 角运动。$B=0.50\ \mathrm{mT}$。求 magnetic force magnitude，以及同 speed 下的 maximum force。
+
+**Solution / 解**
+
+取 electron charge magnitude $Q=1.60\times10^{-19}\ \mathrm{C}$：
+
+$$F=BQv\sin70^\circ
+=(0.50\times10^{-3})(1.60\times10^{-19})(1.5\times10^7)\sin70^\circ
+=1.1\times10^{-15}\ \mathrm{N}.$$
+
+Maximum force 在 $\theta=90^\circ$：
+
+$$F_{\mathrm{max}}=BQv=1.2\times10^{-15}\ \mathrm{N}.$$
+
+**Answer / 答案：** $F=1.1\times10^{-15}\ \mathrm{N}$；$F_{\mathrm{max}}=1.2\times10^{-15}\ \mathrm{N}$。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/magnetic-field/fleming-left-hand-rule.png){fig-alt="Original independently extracted Fleming's Left Hand Rule diagram"}
+
+Fleming's Left Hand Rule：**First finger = magnetic Field**，**Second finger = conventional current**，**Thumb = Motion/Force**。三个 directions 两两 perpendicular。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/magnetic-field/field-into-out-page.png){fig-alt="Original independently extracted symbols for magnetic field out of and into the page"}
+
+Dot 表示 arrow tip，表示 field **out of the page**；cross 表示 arrow feathers，表示 field **into the page**。
+:::
+
+::: {.study-card}
+### Circular motion of a charged particle / 带电粒子的圆周运动
+
+当 $v$ perpendicular to $B$ 时，magnetic force 总是 perpendicular to velocity，因此它 acts as a centripetal force：
+
+$$BQv=\frac{mv^2}{r}.$$
+
+Cancel $v$ 后：
+
+$$r=\frac{mv}{BQ}.$$
+
+Magnetic force 不做 work，因为 force 与 instantaneous displacement perpendicular；因此 speed 不变，只有 velocity direction 改变。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/magnetic-field/electron-circular-path.png){fig-alt="Original independently extracted diagram showing an electron following a circular path in a magnetic field"}
+
+Charged particle 进入 uniform magnetic field 后，若 velocity perpendicular to field，会沿 circular trajectory 运动；force direction 持续指向 instantaneous circle centre。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/magnetic-field/particle-force-directions.png){fig-alt="Original independently extracted diagrams showing magnetic force directions for positive and negative particles"}
+
+使用 Fleming's Left Hand Rule 时，Second finger 指向 **conventional current**。对于 electron，conventional current direction 与 electron motion 相反。
+:::
+
+## 4.27 Magnetic Force on a Current-Carrying Conductor / 载流导体受到的磁力
+
+::: {.formula-panel}
+### Force on a conductor
+
+Current-carrying conductor 在 external magnetic field 中受到 force。force magnitude 为
+
+$$F=BIL\sin\theta,$$
+
+其中 $I$ 是 conventional current，$L$ 是 conductor 在 field 中的 length，$\theta$ 是 conductor 与 magnetic field lines 的 angle。
+
+- $\theta=90^\circ$：$F=BIL$ maximum；
+- $\theta=0^\circ$：conductor parallel to field，$F=0$。
+
+这与 charged particle equation $F=BQv\sin\theta$ 对应：conductor 内部有许多 moving charges，其 total effect 表现为 current。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/magnetic-field/current-carrying-conductor.png){fig-alt="Original independently extracted diagram showing a current-carrying copper rod moving in a magnetic field"}
+
+当 current switched on，外部 magnets 的 field 与 conductor 的 current interaction 产生 force，使 copper rod 加速。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/magnetic-field/conductor-angle-force.png){fig-alt="Original independently extracted diagram showing force on a conductor at an angle to the magnetic field"}
+
+Conductor 与 field 的 angle 为 $\theta$ 时，使用 $F=BIL\sin\theta$；只取 conductor length 在 field 中的部分。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/magnetic-field/conductor-perpendicular.png){fig-alt="Original independently extracted diagram showing maximum force when a conductor is perpendicular to the magnetic field"}
+
+当 conductor perpendicular to $B$，$\sin90^\circ=1$，所以 $F=BIL$ maximum。Conductor parallel to $B$ 时没有 magnetic force。
+:::
+
+::: {.example-card}
+### Worked example 4 / 例题 4 · Force on a wire
+
+一根 wire 中有 $0.87\ \mathrm{A}$ current，wire 在 $B=80\ \mathrm{mT}$ 的 magnetic field 中，field 内 length 为 $1.4\ \mathrm{m}$，wire 与 field lines 成 $30^\circ$。求 force。
+
+**Solution / 解**
+
+$$F=BIL\sin30^\circ
+=(80\times10^{-3})(0.87)(1.4)(0.5)
+=4.9\times10^{-2}\ \mathrm{N}.$$
+
+**Answer / 答案：** $F=0.049\ \mathrm{N}$。
+:::
+
+::: {.study-card}
+### Direction reminder / 方向提醒
+
+Fleming's Left Hand Rule 使用 **conventional current**，即 positive charge flow direction，而不是 electron flow direction：
+
+- First finger：magnetic field $B$；
+- Second finger：conventional current $I$；
+- Thumb：magnetic force $F$。
+
+如果题目给的是 electron motion，先把 motion direction 反向，得到 conventional current direction，再使用 rule。
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Magnetic flux
+
+一个 area 为 $0.20\ \mathrm{m^2}$ 的 loop 放在 $0.50\ \mathrm{T}$ field 中，field lines perpendicular to loop。求 magnetic flux。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$\Phi=BA=(0.50)(0.20)=0.10\ \mathrm{Wb}.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Charged particle
+
+为什么 moving charged particle 与 magnetic field parallel 时没有 magnetic force？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+因为 $F=BQv\sin\theta$，parallel 时 $\theta=0^\circ$，$\sin0=0$，所以 $F=0$。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Conductor angle
+
+如果 current 和 conductor length 不变，把 wire 与 field 的 angle 从 $30^\circ$ 改为 $90^\circ$，force 如何变化？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Force 从 $BIL\sin30^\circ=0.5BIL$ 增加到 $BIL$，即变为原来的 $2$ times。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Fleming's Left Hand Rule
+
+使用 Fleming's Left Hand Rule 时，为什么 electron motion direction 不能直接当作 Second finger direction？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Second finger 表示 conventional current，也就是 positive charge flow。Electron 带 negative charge，所以 electron motion direction 与 conventional current direction 相反。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- $\Phi=BA\cos\theta$ 中的 $\theta$ 是 field lines 与 area normal 的 angle。
+- Flux linkage 为 $N\Phi=NBA\cos\theta$，单位是 Wb turns。
+- Moving charge 使用 $F=BQv\sin\theta$；wire 使用 $F=BIL\sin\theta$。
+- Parallel 时 force zero，perpendicular 时 force maximum。
+- Fleming's Left Hand Rule 使用 conventional current，不是 electron flow。
+- Dot 表示 field out of page，cross 表示 field into page。
+- Magnetic force perpendicular to velocity，不做 work，只改变 direction。
+- 计算时把 mT、mm、nC 等 prefixes 转换成 SI units。
+
+## Source note / 来源说明
+
+::: {.source-card}
+本页面基于本地 Edexcel revision note 的 **Magnetic Fields 4.25-4.27** 部分：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/4. Further Mechanics, Fields - Particles.pdf`
+
+页面中的 12 张插图均来自该 PDF 第 90-107 页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。
+:::

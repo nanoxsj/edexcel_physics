@@ -1,0 +1,382 @@
+---
+title: "1.4 Work, Energy & Power"
+subtitle: "Work done, kinetic and gravitational energy, conservation, power and efficiency / work done、kinetic 与 gravitational energy、conservation、power 与 efficiency"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- calculate work done by a force and interpret work from a graph;
+- use kinetic energy and gravitational potential energy equations;
+- apply the principle of conservation of energy;
+- calculate power from energy transfer or work done;
+- calculate efficiency using energy or power input/output。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Energy analysis tracks how a force transfers energy：
+
+$$
+\text{force through a distance}
+\rightarrow
+\text{work done}
+\rightarrow
+\text{energy transfer}
+\rightarrow
+\text{power and efficiency}.
+$$
+
+Work done is energy transferred by a force；power describes how quickly the transfer occurs；efficiency compares useful output with total input。
+
+<span class="tag">Work Done</span>
+<span class="tag">Kinetic Energy</span>
+<span class="tag">GPE</span>
+<span class="tag">Power</span>
+<span class="tag">Efficiency</span>
+:::
+
+## 1.4.1 Work done by a force / force 做功
+
+当 force 使 object 发生 displacement 时，force 对 object 做 work，能量从一个 store transfer 到另一个 store。
+
+如果 force 与 displacement 同方向：
+
+$$
+\boxed{W=Fs}
+$$
+
+更一般地，如果 force 与 displacement 成 angle $\theta$：
+
+$$
+\boxed{W=Fs\cos\theta}
+$$
+
+其中 $s$ 是 displacement，$W$ 的 unit 是 joule：
+
+$$
+1\ \mathrm{J}=1\ \mathrm{N\,m}.
+$$
+
+### Sign of work / work 的 sign
+
+- $0^\circ<\theta<90^\circ$：force transfers positive energy to motion；
+- $\theta=90^\circ$：$W=0$，例如 centripetal force 对 uniform circular motion 不做 work；
+- $\theta>90^\circ$：work 为 negative，force 从 object 的 motion store transfer energy away，例如 friction 或 drag。
+
+::: {.knowledge-figure}
+![](assets/notes/work-energy-power/work-force-displacement.png){fig-alt="Original independently extracted diagram showing a force doing work as an object moves through a displacement"}
+
+只有 force 在 displacement 方向上的 component 做 work。
+:::
+
+### Work from a force-displacement graph / force-displacement graph 的 area
+
+在 $F$-against-$s$ graph 中，曲线下的 area 是 work done：
+
+$$
+W=\int F\,ds.
+$$
+
+如果 force constant，area 是 rectangle；如果 force 改变，使用 curve 下的 area。若 graph 位于 displacement axis 下方，area 对应 negative work。
+
+## 1.4.2 Kinetic energy / kinetic energy
+
+运动中的 object 具有 kinetic energy：
+
+$$
+\boxed{E_k=\frac12mv^2}
+$$
+
+kinetic energy 是 scalar，unit 是 J。因为 $v$ 被 square，speed 增加会使 kinetic energy 增加得更快：speed 加倍，kinetic energy 变为四倍。
+
+Work-energy relationship：
+
+$$
+W_{\text{resultant}}=\Delta E_k.
+$$
+
+如果 resultant force 对 object 做 positive work，kinetic energy 增加；如果做 negative work，kinetic energy 减少。
+
+::: {.knowledge-figure}
+![](assets/notes/work-energy-power/kinetic-energy.png){fig-alt="Original independently extracted diagram illustrating kinetic energy as a function of mass and speed"}
+:::
+
+::: {.example-card}
+### Worked example / 例题 · Kinetic energy
+
+一个 $1200\ \mathrm{kg}$ car 以 $15\ \mathrm{m\,s^{-1}}$ 行驶。求 kinetic energy。
+
+$$
+E_k=\frac12mv^2
+=\frac12(1200)(15^2)
+=1.35\times10^5\ \mathrm{J}.
+$$
+
+**Answer / 答案：** $E_k=1.35\times10^5\ \mathrm{J}$。
+:::
+
+## 1.4.3 Gravitational potential energy / gravitational potential energy
+
+near Earth's surface，object 因为 height 而具有 gravitational potential energy：
+
+$$
+\boxed{\Delta E_p=mg\Delta h}
+$$
+
+其中 $\Delta h$ 是 vertical height change。提升 object 时，外力对 object 做 positive work，GPE 增加；object 下落时，GPE 转化为 kinetic energy、thermal energy 或 sound。
+
+使用 $\Delta h$ 时：
+
+- vertical upward displacement 为 positive；
+- 斜面上的 distance 不是 $\Delta h$，要使用 vertical component；
+- $g$ near Earth 通常取 $9.81\ \mathrm{N\,kg^{-1}}$。
+
+::: {.knowledge-figure}
+![](assets/notes/work-energy-power/gravitational-potential-energy.png){fig-alt="Original independently extracted diagram showing gravitational potential energy change when an object is raised"}
+:::
+
+::: {.example-card}
+### Worked example / 例题 · GPE on a slope
+
+一个 $70\ \mathrm{kg}$ person 沿 slope 上升，vertical height increase 为 $12\ \mathrm{m}$。求 GPE increase。
+
+$$
+\Delta E_p=mg\Delta h
+=(70)(9.81)(12)
+\approx8.24\times10^3\ \mathrm{J}.
+$$
+
+斜面 length 不直接出现在 GPE equation 中；只需要 vertical height change。
+:::
+
+## 1.4.4 Conservation of energy / conservation of energy
+
+Energy cannot be created or destroyed；它只能在不同 energy stores 之间 transfer 或 transform：
+
+$$
+\text{total energy before}
+=\text{total energy after}.
+$$
+
+理想情况下，object 下落时：
+
+$$
+\Delta E_p=\Delta E_k.
+$$
+
+实际系统中还可能有：
+
+- thermal energy due to friction 或 air resistance；
+- sound；
+- deformation；
+- electrical energy 或其他 useful output。
+
+“Wasted energy” 并不是消失，而是 transfer 到不容易回收的 thermal store 或 surroundings。
+
+::: {.knowledge-figure}
+![](assets/notes/work-energy-power/energy-conservation.png){fig-alt="Original independently extracted energy transfer diagram illustrating the principle of conservation of energy"}
+
+完整的 energy analysis 要列出 input、useful output 与 dissipated energy。
+:::
+
+### Energy in a falling object
+
+如果从 height $h$ 静止释放、忽略 air resistance：
+
+$$
+mgh=\frac12mv^2.
+$$
+
+mass 会 cancel，因此 final speed 与 mass 无关：
+
+$$
+v=\sqrt{2gh}.
+$$
+
+如果存在 air resistance，部分 GPE transfer 为 thermal energy，实际 final speed 小于 ideal value。
+
+## 1.4.5 Power / power
+
+Power 是 energy transfer 或 work done 的 rate：
+
+$$
+\boxed{P=\frac{W}{t}=\frac{\Delta E}{t}}
+$$
+
+unit 是 watt：
+
+$$
+1\ \mathrm{W}=1\ \mathrm{J\,s^{-1}}.
+$$
+
+当 force 与 velocity 同方向并且 force constant：
+
+$$
+\boxed{P=Fv}
+$$
+
+更一般地，使用 force 与 velocity 的同向 component：
+
+$$
+P=Fv\cos\theta.
+$$
+
+Power 大表示 energy transfer 快，不一定表示 total energy transfer 大。
+
+::: {.knowledge-figure}
+![](assets/notes/work-energy-power/power.png){fig-alt="Original independently extracted diagram linking power with energy, work and time"}
+:::
+
+::: {.example-card}
+### Worked example / 例题 · Power of a moving car
+
+car engine 对 car 提供 $500\ \mathrm{N}$ forward force，car 以 $20\ \mathrm{m\,s^{-1}}$ constant velocity 运动。求 useful power。
+
+$$
+P=Fv=(500)(20)=1.0\times10^4\ \mathrm{W}=10\ \mathrm{kW}.
+$$
+:::
+
+## 1.4.6 Efficiency / efficiency
+
+Efficiency 衡量输入 energy 中有多少转化为 useful output：
+
+$$
+\boxed{\text{efficiency}
+=\frac{\text{useful energy output}}
+{\text{total energy input}}}
+$$
+
+百分比表示：
+
+$$
+\text{efficiency}(\%)
+=\frac{\text{useful output}}
+{\text{total input}}\times100\%.
+$$
+
+也可以用 power：
+
+$$
+\text{efficiency}
+=\frac{\text{useful power output}}
+{\text{total power input}}.
+$$
+
+对实际 device：
+
+$$
+0\leq\text{efficiency}\leq1
+$$
+
+或 $0\%$ 到 $100\%$ 之间。efficiency 为 $100\%$ 只存在于理想模型中。
+
+::: {.knowledge-figure}
+![](assets/notes/work-energy-power/efficiency.png){fig-alt="Original independently extracted efficiency formula diagram showing useful output divided by total input"}
+:::
+
+### Improving efficiency / 提高 efficiency
+
+- reduce friction with lubrication or bearings；
+- reduce unwanted electrical resistance；
+- improve insulation to reduce thermal energy loss；
+- use gears or mechanisms that transfer energy more effectively；
+- recover energy that would otherwise be dissipated。
+
+::: {.example-card}
+### Worked example / 例题 · Efficiency
+
+一个 motor receives $250\ \mathrm{J}$ electrical energy and transfers $180\ \mathrm{J}$ to useful mechanical output。求 efficiency。
+
+$$
+\text{efficiency}=\frac{180}{250}\times100\%=72\%.
+$$
+
+其余 $70\ \mathrm{J}$ 主要 transfer 到 thermal energy 或 sound。
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Work
+
+What is the equation for work done when force and displacement are parallel?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$W=Fs.$$ 若 force 与 displacement 有 angle，则使用 $W=Fs\cos\theta$。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Force-displacement graph
+
+What does the area under an $F$-against-$s$ graph represent?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Work done by the force。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Kinetic energy
+
+What happens to kinetic energy if speed doubles?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+由于 $E_k\propto v^2$，kinetic energy 变为 four times。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · GPE
+
+Which distance is used in $\Delta E_p=mg\Delta h$?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Vertical height change，而不是沿 slope 的 distance。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Power
+
+What is the difference between energy and power?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Energy 是 transfer 的总量；power 是 energy transfer per unit time。
+</details>
+:::
+
+::: {.question-card}
+### Check 6 / 检查 6 · Efficiency
+
+Why is the efficiency of a real device less than 100%?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+部分 input energy 会 transfer 到 unwanted thermal energy、sound 或 surroundings。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- $W=Fs\cos\theta$；force-displacement graph 的 area 是 work done。
+- $E_k=\frac12mv^2$；resultant work 等于 $\Delta E_k$。
+- Near Earth：$\Delta E_p=mg\Delta h$；使用 vertical height change。
+- Conservation of energy：total energy 不变，但可能 transfer 到 thermal、sound 或 deformation stores。
+- $P=W/t=\Delta E/t$；force 与 velocity 同方向时 $P=Fv$。
+- Efficiency = useful output / total input；可以使用 energy 或 power，最后按要求写 fraction 或 percentage。
+- 说明 energy pathway，而不是只写“energy lost”；能量没有消失，而是 transfer 到不 useful 的 stores。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页依据 `1. Mechanics - Materials.pdf` 中 **Work, Energy & Power** 单元整理，覆盖 `1.17 Work` 至 `1.22 Efficiency`（PDF pp. 80-97）。页面中的 6 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。
+:::

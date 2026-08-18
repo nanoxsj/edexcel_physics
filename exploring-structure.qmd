@@ -1,0 +1,495 @@
+---
+title: "4.6 Exploring the Structure of Matter"
+subtitle: "Atomic structure, particle accelerators, antimatter and the Standard Model / 原子结构、粒子加速器、反物质与标准模型"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- 使用 $^{A}_{Z}X$ notation 解释 proton number、nucleon number 和 isotopes；
+- 解释 Rutherford alpha-particle scattering 对 nuclear model 的证据；
+- 描述 atomic models 如何从 Dalton、Thomson、Rutherford、Bohr 发展到 quantum mechanical model；
+- 解释 thermionic emission、LINAC、cyclotron 和 particle detectors 的基本工作原理；
+- 使用 $r=mv/(BQ)$ 分析 charged particle tracks；
+- 使用 de Broglie relation $\lambda=h/p$ 解释 high-energy scattering；
+- 描述 annihilation、pair production、rest mass energy 和 energy units；
+- 区分 quarks、hadrons、baryons、mesons、leptons、photons 和 antiparticles。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+研究 matter 的 structure 需要越来越高的 energy，因为更高 energy 的 particle 具有更大的 momentum、更短的 de Broglie wavelength，可以 probe 更小的 structure。
+
+从 atomic nucleus 到 quarks 的逻辑链是：
+
+$$\text{scattering pattern}\longrightarrow\text{particle track}\longrightarrow\text{model of matter}.$$
+
+Particle accelerators provide high-energy beams；particle detectors record ionisation、curvature 和 collision products；Standard Model 再用 quarks 与 leptons 对 observed particles 进行分类。
+
+<span class="tag">Atomic structure</span>
+<span class="tag">Particle accelerator</span>
+<span class="tag">Particle detector</span>
+<span class="tag">Antimatter</span>
+<span class="tag">Standard Model</span>
+:::
+
+## Nucleon and Proton Number / 核子数与质子数
+
+::: {.formula-panel}
+### Nuclear notation / 原子核符号
+
+原子通常写成
+
+$$^{A}_{Z}X,$$
+
+其中：
+
+- $A$ 是 **nucleon number**（mass number），即 nucleus 中 protons 和 neutrons 的总数；
+- $Z$ 是 **proton number**（atomic number），即 nucleus 中 protons 的数量；
+- $X$ 是 chemical symbol；
+- neutrons 数量为 $A-Z$；
+- neutral atom 的 electrons 数量等于 $Z$。
+
+**Isotopes** 是同一 element 的 atoms，proton number 相同、neutron number 不同，因此 nucleon number 不同。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/nucleon-notation.png){fig-alt="Original independently extracted diagram showing nucleon and proton number notation"}
+
+$A$ 决定 nucleus 的 nucleons 数量，$Z$ 决定 element identity。Isotopes 的 chemical behaviour 相近，但 nuclear stability 可能不同。
+:::
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Reading nuclear notation
+
+一个 neutral atom 写作 $^{192}_{77}\mathrm{Ir}$。求 protons、neutrons 和 electrons 的数量。
+
+**Solution / 解**
+
+$$\text{protons}=Z=77,$$
+
+$$\text{neutrons}=A-Z=192-77=115,$$
+
+$$\text{electrons}=77\quad\text{(neutral atom)}.$$
+
+**Answer / 答案：** 77 protons、115 neutrons、77 electrons。
+:::
+
+## Alpha Particle Scattering / Alpha 粒子散射
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/alpha-scattering-setup.png){fig-alt="Original independently extracted diagram of the Rutherford alpha particle scattering experiment"}
+
+Rutherford experiment：用 alpha particles 撞击 thin gold foil，再用 detector 测量不同 scattering angles 的 counts。
+:::
+
+::: {.study-card}
+### Evidence for the nuclear model / 核模型证据
+
+Alpha particle 是 helium nucleus，带 $+2e$。实验观察到：
+
+- 大多数 alpha particles 直穿 gold foil，说明 atom 大部分是 **empty space**；
+- 少部分发生 small-angle deflection，说明 nucleus 带 positive charge，产生 repulsive electrostatic force；
+- 极少数发生 large-angle deflection 或 backscattering，说明 nucleus 非常小、非常 dense，并集中 atom 的 mass 和 positive charge。
+
+因此 atom 不是 Thomson 的 diffuse positive charge，而是由 small dense nucleus 和周围 electrons 组成。Nucleus 的 diameter 约 $10^{-15}\ \mathrm{m}$，atom 的 diameter 约 $10^{-10}\ \mathrm{m}$。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/atom-structure.png){fig-alt="Original independently extracted diagram showing the small positive nucleus and surrounding electrons"}
+
+Atom 的 nucleus 与 atom 整体相比极小；这解释了为什么大多数 alpha particles 能够 straight through。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/atomic-models.png){fig-alt="Original independently extracted timeline of changing atomic models"}
+
+Atomic models 由 Dalton、Thomson、Rutherford、Bohr 发展到 quantum mechanical model。新 model 必须能够解释旧 model 无法解释的新 experimental evidence。
+:::
+
+## Thermionic Emission / 热电子发射
+
+::: {.study-card}
+### Emitting and accelerating electrons
+
+金属中的 conduction electrons 获得足够 thermal energy 后，可以离开 metal surface，这叫 **Thermionic Emission**。发射出来的 electrons 可由 electric field 加速：
+
+- heated cathode 发射 electrons；
+- cathode 为 negative，anode 为 positive；
+- electrons 被 electric field 吸引到 anode；
+- 若 electron 从 rest 穿过 potential difference $V$，electric energy $eV$ 转化为 kinetic energy。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/thermionic-emission.png){fig-alt="Original independently extracted thermionic emission diagram showing heated cathode and anode"}
+
+Thermionic emission 与 photoelectric effect 的区别：前者吸收的是 thermal energy，后者吸收的是 photon energy。
+:::
+
+::: {.formula-panel}
+### Electron accelerated through a potential difference
+
+对于 electron 从 rest 加速：
+
+$$eV=\frac12m_ev^2,$$
+
+因此
+
+$$v=\sqrt{\frac{2eV}{m_e}}.$$
+
+其中 $e=1.60\times10^{-19}\ \mathrm{C}$，$m_e=9.11\times10^{-31}\ \mathrm{kg}$。题目中的 voltage 必须用 volts。
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Electron speed
+
+Electron 从 rest 穿过 $5.0\ \mathrm{kV}$ potential difference。求 final speed，取 $m_e=9.11\times10^{-31}\ \mathrm{kg}$。
+
+**Solution / 解**
+
+$$V=5.0\times10^3\ \mathrm{V},$$
+
+$$v=\sqrt{\frac{2(1.60\times10^{-19})(5.0\times10^3)}{9.11\times10^{-31}}}
+=4.2\times10^7\ \mathrm{m\,s^{-1}}.$$
+
+**Answer / 答案：** $v=4.2\times10^7\ \mathrm{m\,s^{-1}}$。
+:::
+
+## Particle Accelerators and Detectors / 粒子加速器与探测器
+
+### Linear accelerator / 直线加速器
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/linear-accelerator.png){fig-alt="Original independently extracted diagram of a linear particle accelerator"}
+
+**LINAC** 使用一串 hollow cylindrical electrodes。Alternating potential difference 使 ions 在每个 gap 中加速；tube length 逐渐增加，以补偿 particle speed 的增加，使 particle 在每个 tube 内停留相近的 time。
+:::
+
+### Cyclotron / 回旋加速器
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/cyclotron.png){fig-alt="Original independently extracted diagram of a cyclotron with two dees and a high-speed particle beam"}
+
+**Cyclotron** 由两个 hollow semicircular electrodes（dees）、perpendicular uniform magnetic field 和 AC supply 构成：
+
+- magnetic field 使 charged particles 在每个 dee 内走 circular path；
+- particles 穿过 gap 时受到 electric field 加速；
+- AC polarity 必须与 particle 到达 gap 的 timing 同步；
+- particle speed 增大，orbit radius 也增大，最后从 cyclotron 中射出。
+:::
+
+### Particle detectors / 粒子探测器
+
+Charged particles 穿过 gas 等 medium 时会产生 **ionisation**，形成 ions 和 electrons。Applied electric field 加速这些 charges，产生 pulses of current；electronic counter 统计 pulses 数量，把每个 pulse 解释为 particle detection。
+
+常见 detectors：Geiger-Muller tube、spark chamber、cloud chamber。Cloud chamber 还能显示 charged particle tracks 的 shape 和 curvature。
+
+## Charged Particle Tracks / 带电粒子轨迹
+
+::: {.formula-panel}
+### Radius in a perpendicular magnetic field
+
+Charged particle 以 velocity $v$ perpendicular to uniform magnetic field $B$ 运动时，magnetic force 提供 centripetal force：
+
+$$BQv=\frac{mv^2}{r}.$$
+
+Rearrange：
+
+$$r=\frac{mv}{BQ}=\frac{p}{BQ}.$$
+
+其中 $p=mv$ 是 momentum。由此可知：
+
+- momentum 越大，track radius 越大；
+- charge magnitude 越大，radius 越小；
+- magnetic flux density 越大，radius 越小。
+
+若 charged particle 在 medium 中 ionise other atoms 并损失 kinetic energy，momentum 逐渐减小，所以 track radius 会逐渐变小。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/charged-particle-radius.png){fig-alt="Original independently extracted diagram showing magnetic force and circular motion of a charged particle"}
+
+Magnetic force 永远 perpendicular to velocity，因此它是 centripetal force，不改变 speed 的 magnitude。
+:::
+
+::: {.example-card}
+### Worked example 3 / 例题 3 · Radius of an electron path
+
+Electron 的 charge-to-mass ratio 为 $1.8\times10^{11}\ \mathrm{C\,kg^{-1}}$，在 $B=6.2\ \mathrm{mT}$ 的 perpendicular magnetic field 中以 $3.0\times10^7\ \mathrm{m\,s^{-1}}$ 运动。求 orbit radius。
+
+**Solution / 解**
+
+由 $r=mv/(BQ)$，写成 charge-to-mass ratio 的形式：
+
+$$r=\frac{v}{B(Q/m)}.$$
+
+$$r=\frac{3.0\times10^7}{(6.2\times10^{-3})(1.8\times10^{11})}
+=2.7\times10^{-2}\ \mathrm{m}.$$
+
+**Answer / 答案：** $r=2.7\ \mathrm{cm}$。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/particle-track-cloud-chamber.png){fig-alt="Original independently extracted cloud chamber image showing particle tracks"}
+
+Particle track 的 curvature 用来推断 momentum 和 charge；radius decreasing 表示 particle 正在失去 kinetic energy。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/particle-track-directions.png){fig-alt="Original independently extracted diagrams showing directions of particle tracks in a magnetic field"}
+
+配合 Fleming's Left Hand Rule，可以由 field direction、track curvature 和 conventional current 判断 charge sign 与 particle motion direction。
+:::
+
+## High Energy Particle Collisions / 高能粒子碰撞
+
+::: {.study-card}
+### De Broglie wavelength and resolution
+
+High-energy electron beams 可以用来 probe nucleon structure。Electron 的 **de Broglie wavelength** 为
+
+$$\lambda=\frac{h}{p}.$$
+
+要 resolve 某个 object 的 internal structure，probe wavelength 必须与 object size 相近或更小。加速 electrons 到更高 energy 会增加 momentum，使 $\lambda$ 变短，因此可以探测 proton 内部的 quarks。
+
+Electrons 不参与 strong nuclear force，因此能靠近 nucleon 而不被 strong interaction 直接吸收，适合用作 probe。
+:::
+
+## Annihilation and Pair Production / 湮灭与成对产生
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/annihilation-pair-production.png){fig-alt="Original independently extracted diagram showing electron-positron annihilation into two photons"}
+
+Electron 与 positron 相遇时会 **annihilate**；mass 转换为 energy，通常产生 two gamma-ray photons，并沿 opposite directions 发射以 conserve momentum。
+:::
+
+::: {.study-card}
+### Matter-antimatter processes / 物质-反物质过程
+
+**Annihilation**：particle 与 antiparticle 相遇，两者消失，rest mass 转化成 energy，常见结果是 two photons。
+
+**Pair production**：一个 high-energy photon 在 nearby nucleus 附近转化为 particle-antiparticle pair，例如 electron-positron pair。Nearby nucleus 必须参与，以 conserve momentum；single photon 在空旷空间不能单独产生 pair。
+
+根据 Einstein mass-energy relation：
+
+$$E=mc^2.$$
+
+Pair production 的 minimum photon energy 至少是两个 particle rest-mass energies 之和：
+
+$$E_{\gamma,\min}=2m_ec^2.$$
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/pair-production-nucleus.png){fig-alt="Original independently extracted diagram showing pair production near a nucleus"}
+
+Nearby nucleus 用来承担 recoil momentum；这同时满足 energy conservation 和 momentum conservation。
+:::
+
+::: {.example-card}
+### Worked example 4 / 例题 4 · Pair-production threshold
+
+求 electron-positron pair production 所需的 minimum photon energy。Electron rest-mass energy 为 $0.511\ \mathrm{MeV}$。
+
+**Solution / 解**
+
+$$E_{\gamma,\min}=2m_ec^2=2(0.511)=1.022\ \mathrm{MeV}.$$
+
+**Answer / 答案：** minimum photon energy 为 $1.022\ \mathrm{MeV}$，实际 photon energy 若更高，多余 energy 会成为 particles 的 kinetic energy。
+:::
+
+## Energy and Mass Units / 能量与质量单位
+
+::: {.formula-panel}
+### Electronvolt and mass-energy
+
+一个 electron 被 $1\ \mathrm{V}$ potential difference 加速时获得的 energy 定义为 $1\ \mathrm{eV}$：
+
+$$1\ \mathrm{eV}=1.60\times10^{-19}\ \mathrm{J}.$$
+
+常见 units：
+
+$$1\ \mathrm{MeV}=10^6\ \mathrm{eV}=1.60\times10^{-13}\ \mathrm{J},$$
+
+$$1\ \mathrm{GeV}=10^9\ \mathrm{eV}=1.60\times10^{-10}\ \mathrm{J}.$$
+
+Particle physics 中常用 $\mathrm{MeV}/c^2$ 或 $\mathrm{GeV}/c^2$ 作为 mass unit，因为 $E=mc^2$ 可在 mass 与 energy 之间转换。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/rest-mass-table.png){fig-alt="Original independently extracted table of particle and antiparticle rest masses and rest-mass energies"}
+
+Particle 与 antiparticle 的 mass 和 rest-mass energy 相同；它们的 electric charge signs 相反。
+:::
+
+## Relativistic Situations / 相对论情境
+
+::: {.study-card}
+### Time dilation and length contraction
+
+当 accelerated particles 的 speed 接近 speed of light，relativistic effects 变得重要：
+
+- **Time dilation**：moving unstable particle 的 observed lifetime 变长，因此它能在 detector 中 travel farther；
+- **Length contraction**：在 particle frame 中，沿运动方向的 distance 变短。
+
+例如 muons 在 upper atmosphere 产生时，rest-frame lifetime 很短；但它们以接近 $c$ 的 speed 运动，time dilation 使其在到达 sea level 前仍可能被 detector 观察到。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/atom-structure.png){fig-alt="Atomic scale diagram used as a comparison for structure and scale"}
+
+Scale comparison 是 particle physics 的重要概念：更短 wavelength 的 probe 才能 resolve 更小 structures。
+:::
+
+## 4.41 The Standard Model / 标准模型
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/standard-model-table.png){fig-alt="Original independently extracted Standard Model table showing generations of quarks and leptons"}
+
+Standard Model 按 charge、mass 和 interaction 把 elementary particles 分成 quarks、leptons 和 exchange particles。
+:::
+
+### Quarks and Hadrons / 夸克与强子
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/hadrons-baryons-mesons.png){fig-alt="Original independently extracted diagram classifying hadrons into baryons and mesons"}
+
+**Hadrons** 由 quarks 组成，并参与 strong nuclear interaction：
+
+- **Baryons** 由 3 quarks 组成；proton 是 $uud$，neutron 是 $udd$；
+- **Mesons** 由 quark-antiquark pair 组成；常见 examples 是 pions 和 kaons。
+:::
+
+Quark charges：
+
+$$u,c,t=+\frac23e,\qquad d,s,b=-\frac13e.$$
+
+Baryon 的 total charge 必须是 integer multiple of $e$。Quarks 从未以 free particle 单独被观察到。
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/quark-generations.png){fig-alt="Original independently extracted diagram showing quark generations and charges"}
+
+Quarks 分成 three generations：up/down、charm/strange、top/bottom；每个 quark 都有对应的 antiquark。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/anti-quark-generations.png){fig-alt="Original independently extracted diagram showing antiquark generations"}
+
+Antiquarks 的 properties 与对应 quarks 相似，但 electric charge 相反。
+:::
+
+### Leptons and Photons / 轻子与光子
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/leptons.png){fig-alt="Original independently extracted diagram showing electron, muon and neutrino leptons"}
+
+**Leptons** 是 fundamental particles，不由 quarks 组成，因此不参与 strong nuclear interaction。常见 leptons 包括 electron、muon、electron neutrino 和 muon neutrino。
+:::
+
+- electron 和 muon 带 $-e$；
+- neutrinos 没有 electric charge，mass 很小；
+- leptons 通过 weak、electromagnetic 或 gravitational interactions 参与过程；
+- **Photons** 没有 charge 和 rest mass，是 electromagnetic interaction 的 exchange particles。
+
+Photon energy：
+
+$$E=hf=\frac{hc}{\lambda}.$$
+
+## Antimatter / 反物质
+
+::: {.knowledge-figure}
+![](assets/notes/exploring-structure/antimatter-table.png){fig-alt="Original independently extracted table comparing matter particles and antiparticles"}
+
+Antiparticle 与 matter particle 具有相同 mass，但 electric charge 相反。Neutral particle（例如 photon；某些情况下 neutrino）可能是自己的 antiparticle。
+:::
+
+::: {.study-card}
+### Matter-antimatter summary / 总结
+
+| Matter particle | Antiparticle | Charge relation | Mass relation |
+|---|---|---|---|
+| electron $e^-$ | positron $e^+$ | opposite signs | same mass |
+| proton $p$ | antiproton $\bar p$ | opposite signs | same mass |
+| neutron $n$ | antineutron $\bar n$ | both neutral but internal quantum numbers differ | same mass |
+| neutrino | antineutrino | different lepton number | approximately same mass |
+
+做 particle reaction analysis 时，必须同时检查 electric charge、baryon number、lepton number、energy 和 momentum 是否 conserved。
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Nuclear notation
+
+对于 $^{14}_{6}\mathrm{C}$，有多少 protons、neutrons 和 electrons？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+6 protons、$14-6=8$ neutrons；如果 atom neutral，则有 6 electrons。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Rutherford scattering
+
+为什么只有少数 alpha particles backscatter 就说明 nucleus 很小且很 dense？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Large-angle deflection 需要 alpha particle 接近一个高度集中的 positive charge 和 mass；但事件很少，说明该 region 占 atom 的体积比例极小。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Particle tracks
+
+在同一个 $B$ field 中，两个 charged particles 的 momentum 相同，但 particle A 的 $|Q|$ 是 particle B 的 twice。哪一个 track radius 更小？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+由 $r=p/(BQ)$，radius 与 $1/|Q|$ 成正比。Particle A 的 radius 是 B 的 $1/2$，所以 A 的 track 更弯。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Standard Model
+
+Proton 的 quark composition 是 $uud$。使用 $u=+2e/3$、$d=-e/3$，验证 proton charge 为 $+e$。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$Q_p=\frac23e+\frac23e-\frac13e=+e.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Pair production
+
+为什么 single photon 不能在 empty space 中直接产生 electron-positron pair？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+虽然 photon energy 可以转化为 rest mass，但 single photon process 无法同时 conserve momentum；nearby nucleus 可以承担 recoil momentum。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- $A$ 是 nucleon number，$Z$ 是 proton number，neutrons $=A-Z$。
+- Rutherford scattering：most straight through、some small deflections、very few backscatter。
+- LINAC 主要使用 electric fields；cyclotron 使用 electric fields 加速、magnetic fields 改变方向。
+- $r=p/(BQ)$；track radius 可用来判断 momentum、charge sign 和 energy loss。
+- $\lambda=h/p$；更高 particle energy 意味着更短 wavelength、更高 resolution。
+- Annihilation 将 rest mass 转化为 photons；pair production 需要至少 $2mc^2$ 的 photon energy。
+- Baryon = 3 quarks；meson = quark-antiquark；leptons 是 fundamental particles。
+- Particle 与 antiparticle mass 相同、charge 相反；反应必须检查 conservation laws。
+
+## Source note / 来源说明
+
+::: {.source-card}
+本页面基于本地 Edexcel revision note 的 **Exploring the Structure of Matter** 部分（原讲义第 119-156 页）：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/4. Further Mechanics, Fields - Particles.pdf`
+
+页面中的 20 张插图均来自该 PDF 第 119-156 页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。
+:::

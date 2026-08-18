@@ -1,0 +1,314 @@
+---
+title: "4.2 Circular Motion"
+subtitle: "Radians, angular velocity, centripetal acceleration and centripetal force / 弧度、角速度、向心加速度与向心力"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- 定义 **radian**，并在 degrees 与 radians 之间转换；
+- 使用 $\theta=\dfrac{s}{r}$ 描述 angular displacement；
+- 使用 $\omega=\dfrac{\Delta\theta}{\Delta t}=\dfrac{2\pi}{T}=2\pi f$；
+- 联系 angular speed、linear speed、period 和 frequency：$v=r\omega$；
+- 推导并使用 **centripetal acceleration**：$a_c=\dfrac{v^2}{r}=r\omega^2$；
+- 解释 **centripetal force** 是指向圆心的 resultant force，而不是一种新的 force；
+- 对 horizontal circle、orbital motion 和 vertical circle 写出正确的 force equation。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+在 **uniform circular motion** 中，object 的 speed 可以保持 constant，但 velocity 的 direction 不断改变，因此 object 一直在 accelerating。这个 acceleration 指向 circle 的 centre，称为 **centripetal acceleration**。
+
+根据 Newton's Second Law，必须有指向 centre 的 resultant force 才能维持圆周运动。这个 resultant force 叫 **centripetal force**；它可能由 friction、tension、gravity、electric force 或 magnetic force 提供。
+
+<span class="tag">Radian</span>
+<span class="tag">Angular velocity</span>
+<span class="tag">Centripetal acceleration</span>
+<span class="tag">Centripetal force</span>
+<span class="tag">Uniform circular motion</span>
+:::
+
+## 4.7 Radians and angular displacement / 弧度与角位移
+
+::: {.formula-panel}
+### Radian definition / 弧度定义
+
+One **radian** 是由一段 length 等于 circle radius 的 arc 在 centre subtend 的 angle。
+
+如果 arc length 为 $s$，circle radius 为 $r$，angular displacement 为 $\theta$，则
+
+$$\theta=\frac{s}{r}.$$
+
+因为完整圆周的 circumference 是 $2\pi r$，所以一整圈为
+
+$$\theta=\frac{2\pi r}{r}=2\pi\ \mathrm{rad}=360^\circ.$$
+
+常用 conversion：
+
+$$\theta_{\mathrm{rad}}=\theta_{\mathrm{deg}}\frac{\pi}{180},\qquad
+\theta_{\mathrm{deg}}=\theta_{\mathrm{rad}}\frac{180}{\pi}.$$
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/circular-motion/radian-conversions.png){fig-alt="Original independently extracted table of common degree and radian conversions"}
+
+常见 **degree-radian conversions**。考试中看到 $\pi$、$\pi/2$、$2\pi$ 等 exact values 时，优先保留 exact form，再在最后一步取 decimal。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/circular-motion/angular-displacement.png){fig-alt="Original independently extracted diagram showing angular displacement, arc length and radius"}
+
+图中显示 $s=r\theta$：当 $\theta=1\ \mathrm{rad}$ 时，arc length $s$ 等于 radius $r$。
+:::
+
+::: {.study-card}
+### Calculator mode / 计算器模式
+
+使用 $\sin$、$\cos$、$\tan$ 前，确认 calculator 处于正确的 **Deg** 或 **Rad** mode。含有 $\pi$ 的 circular motion calculation 通常使用 radians；mode 错误会导致整道题的 numerical answer 错误。
+:::
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Converting an angle
+
+将 $240^\circ$ 转换为 radians。
+
+**Solution / 解**
+
+$$\theta=240\frac{\pi}{180}=\frac{4\pi}{3}\ \mathrm{rad}=4.19\ \mathrm{rad}\quad(3\ \mathrm{s.f.}).$$
+
+**Answer / 答案：** $\dfrac{4\pi}{3}\ \mathrm{rad}$。
+:::
+
+## 4.8 Angular velocity / 角速度
+
+::: {.formula-panel}
+### Definition and equations / 定义与公式
+
+**Angular velocity** 是 angular displacement 的 rate of change：
+
+$$\omega=\frac{\Delta\theta}{\Delta t}.$$
+
+Angular velocity 是 vector quantity；其 magnitude 称为 **angular speed**，单位为 $\mathrm{rad\,s^{-1}}$。
+
+对于 uniform circular motion，一个完整 revolution 的 angular displacement 是 $2\pi$，因此
+
+$$\omega=\frac{2\pi}{T}=2\pi f,$$
+
+其中 $T$ 是 period，$f$ 是 frequency。Angular speed 与 linear speed 的关系为
+
+$$v=r\omega.$$
+
+同一个 rigid body 上各点的 angular speed 相同，但距离 centre 越远，linear speed $v$ 越大。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/circular-motion/angular-velocity.png){fig-alt="Original independently extracted diagram showing angular velocity, angular displacement, radius and linear velocity"}
+
+**Angular velocity** 描述 angle swept per second；图中同时标出 radius、angular displacement 和 linear velocity。
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Bird in a horizontal circle
+
+一只 bird 在半径 $650\ \mathrm{m}$ 的 horizontal circle 中飞行，angular speed 为 $5.25\ \mathrm{rad\,s^{-1}}$。求其 linear speed 和 frequency。
+
+**Solution / 解**
+
+Linear speed：
+
+$$v=r\omega=(650)(5.25)=3.41\times10^3\ \mathrm{m\,s^{-1}}.$$
+
+由 $\omega=2\pi f$：
+
+$$f=\frac{\omega}{2\pi}=\frac{5.25}{2\pi}=0.836\ \mathrm{Hz}.$$
+
+**Answer / 答案：** $v=3.41\times10^3\ \mathrm{m\,s^{-1}}$，$f=0.836\ \mathrm{Hz}$。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/circular-motion/angular-velocity-example.png){fig-alt="Original independently extracted worked-example calculation for linear speed and angular frequency"}
+
+原讲义的 worked example calculation；注意 $v=r\omega$ 中的 $v$ 是 linear speed 的 magnitude，$\omega$ 的单位是 $\mathrm{rad\,s^{-1}}$，而 $f$ 的单位是 Hz。
+:::
+
+## 4.9 Centripetal acceleration / 向心加速度
+
+::: {.study-card}
+### Why is there acceleration? / 为什么会有加速度？
+
+在 uniform circular motion 中，speed 不变，但 velocity vector 的 direction 每时每刻都在改变。由于 acceleration 定义为 change in velocity per unit time，所以 object 一直有 acceleration。
+
+这个 acceleration 指向 circle centre，并且与 instantaneous linear velocity 垂直。它叫 **centripetal acceleration**，不是“速度变快”的 tangential acceleration。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/circular-motion/centripetal-derivation.png){fig-alt="Original independently extracted vector diagram used to derive centripetal acceleration"}
+
+推导中比较 points A 与 B 的 velocity vectors；当 angular displacement 很小时，velocity change 的方向指向 centre。
+:::
+
+::: {.formula-panel}
+### Derivation result / 推导结果
+
+由 small-angle approximation $\sin\theta\approx\theta$（其中 $\theta$ 必须用 radians），可以得到 instantaneous centripetal acceleration：
+
+$$a_c=\frac{v^2}{r}.$$
+
+使用 $v=r\omega$，也可以写成
+
+$$a_c=r\omega^2.$$
+
+因此：
+
+- fixed $v$ 时，$a_c\propto1/r$；
+- fixed $r$ 时，$a_c\propto v^2$；
+- fixed $r$ 时，$a_c\propto\omega^2$。
+
+Acceleration direction 永远 towards the centre，通常写作 inward direction；若定义 radial outward 为 positive，centripetal acceleration 可写为 negative。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/circular-motion/centripetal-acceleration.png){fig-alt="Original independently extracted diagram showing centripetal acceleration, linear speed, angular speed and radius"}
+
+快速记忆：$a_c=v^2/r=r\omega^2$。提高 angular speed 会使 centripetal acceleration 按 $\omega^2$ 增长。
+:::
+
+::: {.example-card}
+### Worked example 3 / 例题 3 · Scaling centripetal acceleration
+
+一个 object 的 radius 和 angular speed 都分别变为原来的 twice。centripetal acceleration 变为原来的多少倍？
+
+**Solution / 解**
+
+使用 $a_c=r\omega^2$：
+
+$$a'_c=(2r)(2\omega)^2=8r\omega^2=8a_c.$$
+
+**Answer / 答案：** centripetal acceleration 变为 $8$ times。
+:::
+
+## 4.10 Maintaining circular motion / 维持圆周运动
+
+::: {.formula-panel}
+### Centripetal force / 向心力
+
+物体作 circular motion 时，velocity direction 持续改变，所以物体不处于 equilibrium，需要一个指向 centre 的 resultant force。
+
+这个 resultant force 就是 **centripetal force**：
+
+$$F_c=ma_c=\frac{mv^2}{r}=mr\omega^2=mv\omega.$$
+
+Centripetal force 与 centripetal acceleration direction 相同，并且永远 perpendicular to instantaneous velocity。
+
+重要：**centripetal force 不是一种独立的 force**。它只是所有真实 forces 的 resultant inward component。题目必须根据 situation 判断由哪一种 force 提供。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/circular-motion/centripetal-force-examples.png){fig-alt="Original independently extracted table of situations and the forces that provide centripetal force"}
+
+常见 examples：car 在 roundabout 上由 tyre-road **friction** 提供；ball on a rope 由 **tension** 提供；Earth orbiting the Sun 由 **gravitational force** 提供。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/circular-motion/centripetal-force.png){fig-alt="Original independently extracted diagram showing centripetal force, centripetal acceleration, angular speed, linear speed and radius"}
+
+写 force equation 时，要把所有实际 forces 画在 free-body diagram 上，再令它们的 inward resultant 等于 $F_c$。
+:::
+
+::: {.study-card}
+### Typical force situations / 典型情境
+
+| Situation | Source of centripetal force | Useful equation |
+|---|---|---|
+| Car on a flat roundabout | friction between tyres and road | $F_{\mathrm{friction}}=mv^2/r$ |
+| Ball on a horizontal string | tension in string | $T=mv^2/r$ |
+| Satellite orbiting a planet | gravitational force | $GMm/r^2=mv^2/r$ |
+| Charged particle in a magnetic field | magnetic force | magnetic force is perpendicular to $v$ |
+| Object in a vertical circle | combination of weight and tension | inward resultant $=mv^2/r$ |
+
+同一个 real force 也可能在不同题目中扮演不同作用；例如 gravity 可以提供 centripetal force，也可以改变 object 的 potential energy。
+:::
+
+::: {.example-card}
+### Worked example 4 / 例题 4 · Minimum speed at the top of a vertical circle
+
+一个 bucket of water 质量为 $8.0\ \mathrm{kg}$，由 length $0.50\ \mathrm{m}$ 的 string 连接，在 vertical circle 中运动。求 bucket 在 circle top 不使 water spill out 所需的 minimum speed。
+
+**Solution / 解**
+
+在 minimum speed 情况，string tension $T=0$；此时唯一指向 centre 的 force 是 weight $mg$：
+
+$$mg=\frac{mv^2}{r}.$$
+
+Cancel $m$ 并 rearrange：
+
+$$v=\sqrt{gr}=\sqrt{(9.81)(0.50)}=2.21\ \mathrm{m\,s^{-1}}.$$
+
+**Answer / 答案：** top of the circle 的 minimum speed 是 $2.21\ \mathrm{m\,s^{-1}}$。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/circular-motion/centripetal-free-body.png){fig-alt="Original independently extracted free-body diagram for a bucket at the top of a vertical circle"}
+
+在 top position，inward direction 是 downward；free-body diagram 中的 $mg$ 与 $T$ 都必须按 downward radial direction 处理。Minimum speed 时 $T=0$。
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Radians
+
+为什么 circular motion calculation 中通常要求 angular displacement 使用 radians，而不能直接使用 degrees？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+因为 $\theta=s/r$ 只有在 $\theta$ 使用 radians 时成立；同时 $\omega=2\pi f$ 与 $v=r\omega$ 也把 angular measure 定义为 radians。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Angular speed
+
+一个 wheel 的 frequency 是 $4.0\ \mathrm{Hz}$，radius 是 $0.25\ \mathrm{m}$。求 angular speed 和 linear speed。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$\omega=2\pi f=8\pi=25.1\ \mathrm{rad\,s^{-1}},$$
+
+$$v=r\omega=(0.25)(25.1)=6.28\ \mathrm{m\,s^{-1}}.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Centripetal force
+
+一个 $2.0\ \mathrm{kg}$ object 以 $5.0\ \mathrm{m\,s^{-1}}$ 在 radius $4.0\ \mathrm{m}$ 的 circle 中运动。求 centripetal acceleration 和 centripetal force。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$a_c=\frac{v^2}{r}=\frac{25}{4.0}=6.25\ \mathrm{m\,s^{-2}},$$
+
+$$F_c=ma_c=(2.0)(6.25)=12.5\ \mathrm{N}.$$
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- 含有 $s=r\theta$、$v=r\omega$、$\omega=2\pi f$ 时，angle 使用 radians。
+- Distinguish angular velocity $\omega$ from angular speed：前者是 vector，后者是 magnitude。
+- Uniform circular motion 中 speed constant，但 velocity 仍然改变，因此有 centripetal acceleration。
+- $a_c=v^2/r=r\omega^2$；centripetal acceleration 指向 centre。
+- Centripetal force 是 inward resultant，不是一种新的 force。
+- 先画 free-body diagram，再令 inward resultant 等于 $mv^2/r$。
+- Vertical circle 的 top/bottom positions 要先判断 inward direction，再决定每个 force 的 sign。
+
+## Source note / 来源说明
+
+::: {.source-card}
+本页面基于本地 Edexcel revision note 的 **Circular Motion 4.7-4.11** 部分：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/4. Further Mechanics, Fields - Particles.pdf`
+
+页面中的 9 张插图均来自该 PDF 第 25-41 页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。
+:::

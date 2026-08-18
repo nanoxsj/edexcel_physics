@@ -1,0 +1,396 @@
+---
+title: "4.1 Momentum & Impulse"
+subtitle: "Impulse, conservation of linear momentum, collisions and the energy-momentum relation / 冲量、动量守恒、碰撞与能量-动量关系"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- 定义 **Momentum** 和 **Impulse**，写出它们的 vector direction 与 SI units；
+- 使用 $F=\dfrac{\Delta p}{\Delta t}$ 和 $I=F\Delta t=\Delta p$；
+- 将 force-time graph 下的 area 解释为 impulse；
+- 在 one-dimensional 和 two-dimensional collisions 中应用 **Conservation of Linear Momentum**；
+- 计划、处理和评价 Edexcel 的 Core Practical 9 与 Core Practical 10；
+- 用 kinetic energy 区分 **Elastic** 与 **Inelastic Collision**；
+- 推导并使用非 relativistic 条件下的 **Energy-Momentum Relation**：$E_k=\dfrac{p^2}{2m}$。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+**Momentum** 表示物体运动状态的“运动量”，物体的 mass 越大、velocity 越大，越难被停止。**Force** 会改变 momentum，而改变的大小取决于 force 的大小以及作用时间。
+
+在没有 significant external impulse 的 system 中，物体之间的 internal forces 只能转移动量，不能改变 total momentum。这就是 collision、explosion 和 trolley experiment 背后的统一思路。
+
+<span class="tag">Momentum</span>
+<span class="tag">Impulse</span>
+<span class="tag">Collision</span>
+<span class="tag">Conservation law</span>
+<span class="tag">Core Practical</span>
+:::
+
+## 4.1 Impulse / 冲量
+
+::: {.formula-panel}
+### Momentum, Force and Impulse
+
+物体的 **Momentum** 为
+
+$$p=mv,$$
+
+其中 $m$ 是 mass，$v$ 是 velocity。Momentum 是 **vector quantity**，因此在代入数值前必须先规定 positive direction。
+
+对于 constant resultant force：
+
+$$F=\frac{\Delta p}{\Delta t},\qquad \Delta p=p_f-p_i=m(v-u).$$
+
+Force 在一段时间内产生的 **Impulse** 为
+
+$$I=F\Delta t=\Delta p=m(v-u).$$
+
+Units：
+
+$$\mathrm{N\,s}=\mathrm{kg\,m\,s^{-1}}.$$
+
+Impulse 也是 vector，方向与 change in momentum 相同。当该 force 是唯一的 resultant force 时，Impulse 的方向就是 force 的方向。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/momentum-impulse/impulse-concept.png){fig-alt="Original independently extracted diagram showing force, change in time, change in momentum and impulse"}
+
+原讲义中的 **Impulse concept** 图示：$F=\Delta p/\Delta t$，以及 $\Delta p=p_{final}-p_{before}$。图中专业标签保留 English，便于与 Edexcel mark scheme 对照。
+:::
+
+::: {.knowledge-figure}
+<svg viewBox="0 0 760 245" role="img" aria-label="Force-time graph with shaded area representing impulse">
+  <rect x="0" y="0" width="760" height="245" rx="12" fill="#f8fbff"/>
+  <line x1="85" y1="195" x2="700" y2="195" stroke="#475569" stroke-width="2"/>
+  <line x1="85" y1="195" x2="85" y2="35" stroke="#475569" stroke-width="2"/>
+  <polygon points="700,195 688,189 688,201" fill="#475569"/>
+  <polygon points="85,35 79,47 91,47" fill="#475569"/>
+  <path d="M 145 195 L 145 80 L 600 80 L 600 195 Z" fill="#93c5fd" opacity=".7"/>
+  <path d="M 145 195 L 145 80 L 600 80 L 600 195" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <text x="705" y="202" font-size="18" fill="#334155">t</text>
+  <text x="57" y="37" font-size="18" fill="#334155">F</text>
+  <text x="340" y="128" font-size="20" fill="#123b78" font-weight="700">area = FΔt = impulse</text>
+  <text x="140" y="222" font-size="16" fill="#64748b">0</text>
+  <text x="592" y="222" font-size="16" fill="#64748b">Δt</text>
+</svg>
+
+在 **force-time graph** 中，曲线下的 area 就是 impulse。若 force 不是 constant，应计算图形面积，而不能直接使用 $F\Delta t$ 中的某个瞬时 force。
+:::
+
+::: {.study-card}
+### Impulse in context / 生活中的冲量
+
+Small force acting for a long time，可能产生与 large force acting for a short time 相同的 impulse。这就是 airbags、crash mats、helmet padding 能够降低 injury risk 的原因：它们 increase the stopping time，使相同的 change in momentum 在更长时间内发生，从而减小 average force。
+
+如果 object reverses direction，final velocity 必须改变 sign。不能只把 final speed 当作正值代入 $m(v-u)$。
+:::
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · A tennis ball changes direction
+
+一个 $58\ \mathrm{g}$ tennis ball 以 $30\ \mathrm{m\,s^{-1}}$ 向左运动，被 racket 以 $20\ \mathrm{m\,s^{-1}}$ 向右击回。取 left 为 positive direction，求 racket 对球的 impulse，并说明方向。
+
+**Solution / 解**
+
+$$m=0.058\ \mathrm{kg},\qquad u=+30\ \mathrm{m\,s^{-1}},\qquad v=-20\ \mathrm{m\,s^{-1}}.$$
+
+$$I=\Delta p=m(v-u)=0.058(-20-30)=-2.90\ \mathrm{N\,s}.$$
+
+Negative sign 表示 impulse direction 与 left 相反。
+
+**Answer / 答案：** $2.90\ \mathrm{N\,s}$ to the right。
+:::
+
+## 4.2 Core Practical 9 / 核心实验 9 · Investigating Impulse
+
+::: {.knowledge-figure}
+![](assets/notes/momentum-impulse/practical-9-apparatus.png){fig-alt="Original independently extracted apparatus diagram for Core Practical 9, investigating impulse with a trolley and light gates"}
+
+**Core Practical 9 apparatus**：trolley、slightly tilted ramp、pulley、suspended mass、two light gates 和 data logger。图中 labels 保留 English。
+:::
+
+::: {.practical-card}
+### Aim and variables / 实验目的与变量
+
+用 trolley、slightly tilted runway、pulley、hanging mass 和 two light gates，检验 hanging weight 提供的 impulse 等于 trolley system 的 change in momentum。
+
+| Quantity | Role in the experiment |
+|---|---|
+| Hanging mass $m$ | independent variable；改变 pulling force |
+| Time between gates $t$ | measured dependent variable |
+| Total system mass $M$ | control variable；移动 masses 时保持不变 |
+| Ramp angle、trolley、interrupter card | control variables |
+
+Hanging mass 对 system 提供的 impulse 近似为 $mgt$。如果 trolley system 从 $v_A$ 变为 $v_B$：
+
+$$mgt=M(v_B-v_A).$$
+
+整理为 straight-line form：
+
+$$mt=\frac{M}{g}(v_B-v_A).$$
+
+Plot $mt$ on the vertical axis against $(v_B-v_A)$ on the horizontal axis。若 relationship 成立，应得到接近 straight line 的图像；gradient 应为 $M/g$。
+:::
+
+::: {.study-card}
+### Evaluation and safety / 评价与安全
+
+- Repeat readings 并取 mean；若 trolley 撞到 light gate 或没有沿直线运动，应 reject 该 reading。
+- 仔细测量 interrupter card width 和 total mass；多次测量 mass 可减小 random uncertainty。
+- Moving mass 时，要把从 trolley 取下的 mass 放到 hanger 上，保持 total system mass $M$ constant。
+- Ramp 只作 slight tilt 以 compensate friction，整个 experiment 中 angle 保持不变。
+- 在 falling masses 下方放 crash mat 或 soft surface，并让 electronic equipment 远离 liquids。
+:::
+
+## 4.3 Conservation of Linear Momentum / 线性动量守恒
+
+::: {.formula-panel}
+### Conservation law / 守恒定律
+
+当 system 的 resultant external force 为 zero，或 external impulse 可忽略时：
+
+$$\text{total momentum before}=\text{total momentum after}.$$
+
+对于 one-dimensional collision：
+
+$$m_1u_1+m_2u_2=m_1v_1+m_2v_2.$$
+
+Momentum 在 kinetic energy 转移为 sound、thermal energy 或 deformation 时仍然 conserved。必须先定义 positive direction，opposite direction 的 velocity 使用 negative sign。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/momentum-impulse/conservation-1d.png){fig-alt="Original independently extracted one-dimensional conservation of momentum diagram"}
+
+**One-dimensional momentum** 的 diagram：先写 before，再写 after；若物体改变 direction，after velocity 必须带相反 sign。
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · A sticking collision
+
+Trolley A 的 mass 为 $0.80\ \mathrm{kg}$，以 $3.0\ \mathrm{m\,s^{-1}}$ 运动并撞上 stationary trolley B。Trolley B 的 mass 是 A 的 twice，碰撞后两者 stick together。求 common velocity。
+
+**Solution / 解**
+
+$$m_B=1.60\ \mathrm{kg},\qquad u_A=3.0\ \mathrm{m\,s^{-1}},\qquad u_B=0.$$
+
+$$m_Au_A+m_Bu_B=(m_A+m_B)v,$$
+
+$$v=\frac{(0.80)(3.0)+(1.60)(0)}{0.80+1.60}=1.0\ \mathrm{m\,s^{-1}}.$$
+
+**Answer / 答案：** joined trolleys 以 $1.0\ \mathrm{m\,s^{-1}}$ 沿 A 原来的方向运动。
+:::
+
+### Two-dimensional momentum / 二维动量
+
+::: {.knowledge-figure}
+![](assets/notes/momentum-impulse/momentum-2d-components.png){fig-alt="Original independently extracted diagram showing resolution of a momentum vector into components"}
+
+Momentum 是 vector；在 two-dimensional collision 中，必须分别 conserve horizontal component 与 vertical component。图中使用的 vector resolution labels 保留 English。
+:::
+
+因此要写两条 equation：
+
+$$\sum p_{x,\ \mathrm{before}}=\sum p_{x,\ \mathrm{after}},\qquad
+\sum p_{y,\ \mathrm{before}}=\sum p_{y,\ \mathrm{after}}.$$
+
+Resolve an angled velocity 时，紧邻 angle 的 component 用 cosine，opposite component 用 sine。两个 axes 的 signs 必须保持一致。
+
+::: {.example-card}
+### Worked example 3 / 例题 3 · A two-dimensional collision
+
+一个 red snooker ball 以 $2.5\ \mathrm{m\,s^{-1}}$ 水平运动，撞上 identical stationary green ball。Red ball 以 $1.8\ \mathrm{m\,s^{-1}}$、低于 horizontal $28^\circ$ 的方向离开；green ball 以高于 horizontal $55^\circ$ 的方向、speed $v$ 离开。使用 horizontal momentum 求 $v$。
+
+**Solution / 解**
+
+因为两球 mass 相同，可以 cancel $m$：
+
+$$2.5=1.8\cos28^\circ+v\cos55^\circ.$$
+
+$$v=\frac{2.5-1.8\cos28^\circ}{\cos55^\circ}=1.6\ \mathrm{m\,s^{-1}}.$$
+
+若题目要求完整分析，还应使用 vertical momentum equation 检查结果或求未知 angle。
+:::
+
+## 4.4 Core Practical 10 / 核心实验 10 · Investigating Collisions using ICT
+
+::: {.knowledge-figure}
+![](assets/notes/momentum-impulse/practical-10-tracker.png){fig-alt="Original independently extracted Tracker setup diagram for investigating two-dimensional collisions"}
+
+**Tracker** setup：from the side 与 from the top 两种 view 用于 video analysis；ruler、graph paper、stationary ball 和 camera 是关键 elements。
+:::
+
+::: {.practical-card}
+### Tracker method / 实验流程
+
+使用 video analysis 研究 two-dimensional momentum，并判断 collision 是否 elastic。
+
+1. 在 collision region 下方放 graph paper，并标出 central reference point。
+2. 用 balance 测量每个 sphere 的 mass，用 micrometer 或 calipers 测量 diameter。
+3. 使用 top-down camera 记录 video，并在 motion plane 中放 ruler 作 scale。
+4. 让一个 sphere 撞向 stationary sphere；在 Tracker 中逐帧标出每个 sphere 的 centre。
+5. 求 before 与 after 的 velocity vectors，resolve 成 components，比较 horizontal 和 vertical total momentum。
+6. 分别计算 before 与 after 的 kinetic energy，判断 collision 的 elasticity。
+
+重复实验时改变 approach angle。检查 calibration、frame rate 和 parallax，并给出 measured velocity 与 mass 的 uncertainty。
+:::
+
+## 4.5 Elastic and Inelastic Collisions / 弹性与非弹性碰撞
+
+::: {.knowledge-figure}
+![](assets/notes/momentum-impulse/elastic-inelastic.png){fig-alt="Original independently extracted diagram comparing elastic and inelastic collisions"}
+
+**Elastic collision** 中物体通常分开运动；**Inelastic collision** 中物体可能 stick together。判断 collision type 时，应以 kinetic energy 是否 conserved 为准，而不是只看运动结果。
+:::
+
+::: {.study-card}
+### What is conserved? / 哪些量守恒？
+
+Momentum 在 isolated system 的 elastic 与 inelastic collision 中都 conserved。
+
+| Collision | Momentum | Kinetic energy | Typical outcome |
+|---|---|---|---|
+| Elastic | conserved | conserved | objects separate；无 net loss of kinetic energy |
+| Inelastic | conserved | not conserved | energy 转移到 heat、sound 或 deformation |
+
+当两个物体 stick together 时，这是 **perfectly inelastic collision**。判断 collision type，需要计算：
+
+$$E_{k,\ \mathrm{before}}=\frac12m_1u_1^2+\frac12m_2u_2^2,$$
+
+$$E_{k,\ \mathrm{after}}=\frac12m_1v_1^2+\frac12m_2v_2^2.$$
+
+不要因为 kinetic energy 减少，就断定 momentum 没有 conserved。
+:::
+
+::: {.example-card}
+### Worked example 4 / 例题 4 · Classifying a collision
+
+一个 $0.80\ \mathrm{kg}$ trolley 以 $3.0\ \mathrm{m\,s^{-1}}$ 撞上 stationary 的 $1.60\ \mathrm{kg}$ trolley。两者 stick together，以 $1.0\ \mathrm{m\,s^{-1}}$ 运动。判断 collision type。
+
+**Solution / 解**
+
+Before：
+
+$$E_{k,i}=\frac12(0.80)(3.0)^2=3.6\ \mathrm{J}.$$
+
+After：
+
+$$E_{k,f}=\frac12(0.80+1.60)(1.0)^2=1.2\ \mathrm{J}.$$
+
+Kinetic energy 减少，但 momentum conserved，因此这是 **inelastic collision**。
+:::
+
+## 4.6 Energy-Momentum Relation / 能量-动量关系
+
+::: {.knowledge-figure}
+![](assets/notes/momentum-impulse/energy-momentum.png){fig-alt="Original independently extracted diagram linking kinetic energy, mass, velocity and momentum"}
+
+原讲义中的 **Energy-Momentum Relation** 图示：$E_k=\frac12mv^2$，并把 kinetic energy 与 mass、velocity、momentum 联系起来。
+:::
+
+::: {.formula-panel}
+### Derivation and use / 推导与使用
+
+对于 non-relativistic particle：
+
+$$E_k=\frac12mv^2,\qquad p=mv.$$
+
+由 $v=p/m$：
+
+$$E_k=\frac12m\left(\frac{p}{m}\right)^2
+=\frac{p^2}{2m}.$$
+
+这个 relation 适用于 speed 远小于 speed of light 的 subatomic particles，以及 projectile 和 collision calculations。它不是 relativistic total-energy equation。
+:::
+
+::: {.example-card}
+### Worked example 5 / 例题 5 · Alpha-particle kinetic energy
+
+一个 alpha particle 的 momentum 为 $1.1\times10^{-19}\ \mathrm{kg\,m\,s^{-1}}$。取 proton 和 neutron 的 mass 均为 $1.67\times10^{-27}\ \mathrm{kg}$，求 kinetic energy in MeV。
+
+**Solution / 解**
+
+Alpha particle 含有 two protons 和 two neutrons：
+
+$$m_\alpha=4(1.67\times10^{-27})=6.68\times10^{-27}\ \mathrm{kg}.$$
+
+$$E_k=\frac{p^2}{2m_\alpha}
+=\frac{(1.1\times10^{-19})^2}{2(6.68\times10^{-27})}
+=9.1\times10^{-13}\ \mathrm{J}.$$
+
+使用 $1\ \mathrm{MeV}=1.60\times10^{-13}\ \mathrm{J}$：
+
+$$E_k=\frac{9.1\times10^{-13}}{1.60\times10^{-13}}=5.7\ \mathrm{MeV}.$$
+
+**Answer / 答案：** $E_k\approx5.7\ \mathrm{MeV}$。
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Units and vectors
+
+为什么 impulse 同时可以用 $\mathrm{N\,s}$ 和 $\mathrm{kg\,m\,s^{-1}}$ 表示？当 object reverses direction 时必须怎样处理？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+因为 $I=F\Delta t$，所以 unit 是 $\mathrm{N\,s}$；又因为 $I=\Delta p$，而 momentum 的 unit 是 $\mathrm{kg\,m\,s^{-1}}$，两者等价。Reversal 时必须使用 signed final velocity，而不是只使用 final speed。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Force-time graph
+
+一个 constant force $120\ \mathrm{N}$ 作用 $0.25\ \mathrm{s}$。求 impulse 和 change in momentum。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$I=F\Delta t=(120)(0.25)=30\ \mathrm{N\,s}=30\ \mathrm{kg\,m\,s^{-1}}.$$
+
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Isolated system
+
+一个 $2.0\ \mathrm{kg}$ trolley 以 $4.0\ \mathrm{m\,s^{-1}}$ 运动，stick 到 stationary 的 $6.0\ \mathrm{kg}$ trolley 上。求 common velocity。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$v=\frac{(2.0)(4.0)+(6.0)(0)}{2.0+6.0}=1.0\ \mathrm{m\,s^{-1}}.$$
+
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Elasticity
+
+一个 collision conserve momentum，但 total kinetic energy 从 $80\ \mathrm{J}$ 降到 $65\ \mathrm{J}$。它是 elastic 还是 inelastic？失去的 kinetic energy 可能去了哪里？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+这是 **inelastic collision**。Kinetic energy 转移成 internal energy、sound、vibration 和/或 permanent deformation。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- 写 momentum equation 前先选择 positive direction。
+- 涉及 direction change 时使用 velocity，不要只使用 speed。
+- 应用 conservation of momentum 前确认 external impulse 可忽略。
+- Two-dimensional collision 要分别写 horizontal 和 vertical equations。
+- Sticking objects 使用 combined mass 与一个 final velocity。
+- 用 before/after kinetic energy 判断 elastic 或 inelastic。
+- 统一 units，尤其注意 J、eV 与 MeV 的换算。
+
+## Source note / 来源说明
+
+::: {.source-card}
+本页面基于本地 Edexcel revision note 的 **Momentum & Impulse 4.1-4.6** 部分：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/4. Further Mechanics, Fields - Particles.pdf`
+
+页面中的 7 张插图均来自该 PDF 前 24 页中的 independently extractable image objects；对应的 smask 已合成到 white background，并按章节用途重新编排。正文为中文讲解，Edexcel 常用的专业词汇保留 English。
+:::

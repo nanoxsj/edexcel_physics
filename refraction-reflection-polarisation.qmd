@@ -1,0 +1,366 @@
+---
+title: "2.3 Refraction, Reflection & Polarisation"
+subtitle: "Refractive index, Snell's law, total internal reflection and plane polarisation / refractive index、Snell's law、total internal reflection 与 plane polarisation"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- describe reflection and refraction at a boundary;
+- use refractive index equations and **Snell's law**;
+- explain **critical angle** and **total internal reflection**;
+- plan an investigation to determine the refractive index of a transparent block;
+- distinguish unpolarised light from plane-polarised light;
+- explain why polarisation is evidence that light is a transverse wave。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Light 到达 two media 的 boundary 时，能量可以被 reflected、refracted 或部分 transmitted。判断 ray path 的关键是比较两个 media 的 **refractive index**：
+
+$$
+\text{boundary}
+\rightarrow
+\text{change in speed and wavelength}
+\rightarrow
+\text{change in direction}
+\rightarrow
+\text{reflection / refraction / TIR}
+$$
+
+Polarisation 则从另一个角度检验 wave model：只有 **transverse wave** 才能被限制到某一个 oscillation direction。
+
+<span class="tag">Refraction</span>
+<span class="tag">Snell's law</span>
+<span class="tag">Critical angle</span>
+<span class="tag">Total internal reflection</span>
+<span class="tag">Polarisation</span>
+:::
+
+## 2.3.1 Reflection and refraction / reflection 与 refraction
+
+### Reflection / reflection 定律
+
+当 ray 到达 boundary 并返回原 medium 时，发生 **reflection**。Angles 必须从 **normal** 测量，而不是从 surface 测量：
+
+$$
+\boxed{\text{angle of incidence}=\text{angle of reflection}}
+$$
+
+通常记为 $i=r$。The incident ray、reflected ray 和 normal lie in the same plane。
+
+### Refraction / refraction
+
+当 light 从一个 medium 进入另一个 medium 时，wave speed 改变，传播方向一般也会改变，这称为 **refraction**。
+
+- 从 low refractive index medium 进入 high refractive index medium：ray bends **towards the normal**；
+- 从 high refractive index medium 进入 low refractive index medium：ray bends **away from the normal**；
+- 若 ray 沿 normal 入射，direction 不变，但 speed 和 wavelength 仍然可能改变。
+
+::: {.knowledge-figure}
+![](assets/notes/refraction-reflection-polarisation/refraction-diagram.png){fig-alt="Original independently extracted diagram showing light bending towards or away from the normal during refraction"}
+
+Angles of incidence 和 refraction 都从 normal 测量；不要从 boundary surface 量角度。
+:::
+
+在 boundary 两侧，**frequency 不变**，因为它由 source 决定；但 speed 与 wavelength 会改变：
+
+$$
+v=f\lambda.
+$$
+
+因此，若 light 进入 a medium with higher refractive index：$v$ 减小、$f$ 不变、$\lambda$ 减小。
+
+## 2.3.2 Refractive index and Snell's law / refractive index 与 Snell's law
+
+### Absolute refractive index / absolute refractive index
+
+某 medium 的 absolute refractive index 定义为 vacuum 中 light speed 与该 medium 中 speed 的比值：
+
+$$
+\boxed{n=\frac{c}{v}}
+$$
+
+其中 $c=3.00\times10^8\ \mathrm{m\,s^{-1}}$。Refractive index $n$ 没有 unit。$n$ 越大，medium 中的 light speed 越小。
+
+::: {.knowledge-figure}
+![](assets/notes/refraction-reflection-polarisation/refractive-index-equation.png){fig-alt="Original independently extracted equation defining refractive index as c divided by v"}
+:::
+
+若 ray 从 medium 1 进入 medium 2，Snell's law 为：
+
+$$
+\boxed{n_1\sin\theta_1=n_2\sin\theta_2}
+$$
+
+其中 $\theta_1$、$\theta_2$ 都是相对于 normal 的 angles。也可以写成：
+
+$$
+\frac{\sin\theta_1}{\sin\theta_2}=\frac{n_2}{n_1}=\frac{v_1}{v_2}.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/refraction-reflection-polarisation/snells-law-diagram.png){fig-alt="Original independently extracted diagram showing Snell's law at a boundary between two materials"}
+
+先确定 ray 的方向与各 medium 的 refractive index，再决定 ray bends towards 还是 away from the normal。
+:::
+
+### Worked example / 例题 · Finding an angle of refraction
+
+Light 从 air（$n_1=1.00$）进入 glass（$n_2=1.50$），angle of incidence 是 $40^\circ$。求 angle of refraction。
+
+$$
+n_1\sin\theta_1=n_2\sin\theta_2
+$$
+
+$$
+\sin\theta_2=\frac{1.00\sin40^\circ}{1.50}=0.4285
+$$
+
+$$
+\theta_2=\sin^{-1}(0.4285)\approx25.4^\circ.
+$$
+
+Angle 变小，符合 light 进入 higher refractive index medium 时 bends towards the normal。
+
+### Glass block / rectangular block 中的 lateral displacement
+
+如果 ray 进入并离开 two parallel faces 的 rectangular glass block：
+
+- emergent ray 与 incident ray 平行；
+- 但 emergent ray 相对于原路径发生 **lateral displacement**；
+- 进入与离开时 frequency 始终不变，回到 air 后 speed 和 wavelength 恢复。
+
+## 2.3.3 Critical angle and total internal reflection / critical angle 与 TIR
+
+### Critical angle / critical angle
+
+当 light 从 optically denser medium（$n_1$ 较大）射向 optically less dense medium（$n_2$ 较小）时，随着 angle of incidence 增大，refracted ray 会逐渐靠近 boundary。当 refracted ray 沿 boundary 传播，即 $\theta_2=90^\circ$，incident angle 称为 **critical angle $C$**。
+
+由 Snell's law：
+
+$$
+n_1\sin C=n_2\sin90^\circ=n_2
+$$
+
+所以：
+
+$$
+\boxed{\sin C=\frac{n_2}{n_1}}
+\qquad(n_1>n_2).
+$$
+
+如果 less dense medium 是 air，$n_2\approx1$：
+
+$$
+\boxed{\sin C=\frac{1}{n}}.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/refraction-reflection-polarisation/critical-angle-example.png){fig-alt="Original independently extracted diagram showing refraction in a glass cube and a critical-angle calculation"}
+
+Critical angle 只适用于 light 从 higher $n$ medium 射向 lower $n$ medium；不能随意对任意 boundary 使用 $\sin C=1/n$。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/refraction-reflection-polarisation/critical-angle-equation.png){fig-alt="Original independently extracted equation relating critical angle to refractive index"}
+:::
+
+### Total internal reflection / total internal reflection
+
+当以下两个条件同时满足时，发生 **total internal reflection (TIR)**：
+
+1. light travels from a higher refractive index medium to a lower refractive index medium；
+2. angle of incidence $i>C$。
+
+三种情况要区分：
+
+| Incident angle | Result |
+|---:|---|
+| $i<C$ | refraction into the second medium，通常伴随 partial reflection |
+| $i=C$ | refracted ray travels along the boundary |
+| $i>C$ | no refracted ray，全部 reflected back inside the denser medium |
+
+::: {.knowledge-figure}
+![](assets/notes/refraction-reflection-polarisation/critical-angle-diagram.png){fig-alt="Original independently extracted diagram showing refraction, critical angle and total internal reflection"}
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/refraction-reflection-polarisation/total-internal-reflection.png){fig-alt="Original independently extracted diagram showing critical angle and total internal reflection in water"}
+
+在 TIR 中，reflection 仍然遵守 $i=r$；变化的是没有 transmitted refracted ray。
+:::
+
+### Applications / applications
+
+TIR 的应用包括：
+
+- optical fibres：light 在 glass core 内多次 TIR，用于 telecommunications 和 endoscopy；
+- prisms：利用适当的 angles 让 light 发生 TIR，替代 mirrors；
+- binoculars、periscopes 和其他 optical instruments。
+
+## 2.3.4 Measuring refractive index / 测量 refractive index
+
+### Core practical method / 实验方法
+
+可以使用 ray tracing 测量透明 glass 或 Perspex block 的 refractive index。
+
+::: {.knowledge-figure}
+![](assets/notes/refraction-reflection-polarisation/refractive-index-practical.png){fig-alt="Original independently extracted apparatus diagram for measuring refractive index of a transparent block"}
+
+在 paper 上固定 block，描出 block boundary 和 incident/emergent rays，再移走 block 画出 normal 和 refracted ray。
+:::
+
+### Method / 步骤
+
+1. 将 transparent block 放在 paper 上，沿 block 边缘描线。
+2. 画一条 incident ray，并标出 point of incidence；画 normal。
+3. 用 ray box 或 narrow light beam 通过 block，沿 incident ray 和 emergent ray 标记若干 points。
+4. 移走 block，连接 marks 画出 refracted ray。
+5. 用 protractor 测量 $i$ 和 $r$，不要从 block surface 测量。
+6. 对多个 incident angles 重复测量，每个 angle 至少 repeat 并取 mean。
+
+### Analysis / 数据分析
+
+若 light 从 air 进入 block，$n_1\approx1$：
+
+$$
+n=\frac{\sin i}{\sin r}.
+$$
+
+可以直接对每一组 readings 计算 $n$，再取 mean；也可以画：
+
+$$
+\sin i\ \text{against}\ \sin r.
+$$
+
+由
+
+$$
+\sin i=n\sin r
+$$
+
+可知 straight-line graph 的 gradient 是 refractive index $n$。若把 $\sin r$ 画 against $\sin i$，gradient 则是 $1/n$，轴的选择必须写清楚。
+
+### Uncertainties and improvements / uncertainty 与改进
+
+- ray 的宽度使 exact path 不易确定；使用 narrow beam 并在 ray 上标记多个 points；
+- protractor 的 resolution 限制 angle readings；尽量扩大 angle range，但避免 ray 接近 block edge；
+- block 放回原位置会产生 alignment error；沿边缘仔细描线并固定 block；
+- 对同一 angle repeat readings，取 mean，并报告 graph gradient 的 uncertainty。
+
+## 2.3.5 Plane polarisation / plane polarisation
+
+### Unpolarised and plane-polarised light
+
+Light 是 transverse electromagnetic wave，electric field oscillation direction 垂直于 propagation direction。
+
+- **Unpolarised light**：electric field 在多个 perpendicular directions 随机 oscillate；
+- **Plane-polarised light**：electric field 只在一个固定 transverse direction oscillate。
+
+::: {.knowledge-figure}
+![](assets/notes/refraction-reflection-polarisation/polarisation-directions.png){fig-alt="Original independently extracted diagram comparing unpolarised and vertically or horizontally polarised light"}
+
+Polarisation 只限制 oscillation direction，并不改变 wave 的 propagation direction。
+:::
+
+### Polariser and analyser / polariser 与 analyser
+
+A **polariser** 只允许某一 direction 的 oscillations 通过，使 unpolarised light 变为 plane-polarised light。第二个 polariser 可以作为 **analyser**：
+
+- transmission axes parallel：light transmission maximum；
+- axes perpendicular，即 analyser rotated $90^\circ$：理想情况下 no light transmitted；
+- intermediate angle：transmitted intensity 位于 maximum 与 zero 之间。
+
+::: {.knowledge-figure}
+![](assets/notes/refraction-reflection-polarisation/polarising-filters.png){fig-alt="Original independently extracted diagram showing a polariser and the effect of rotating it by 90 degrees"}
+
+第二个 filter 的 transmission axis 决定有多少 amplitude component 可以通过。
+:::
+
+### Why polarisation matters / polarisation 的意义
+
+Longitudinal waves 的 oscillations 只能沿 propagation direction，因此不能通过普通 polariser 被限制到某一个 perpendicular direction。Light 可以被 polarised，是 light 具有 transverse nature 的 evidence。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Refraction
+
+What happens to speed, frequency and wavelength when light enters a medium with higher refractive index?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Speed decreases，frequency stays constant，wavelength decreases because $v=f\lambda$。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Angles
+
+From where should angles of incidence and refraction be measured?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+From the normal to the boundary，not from the surface。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Snell's law
+
+Write Snell's law for a ray travelling from medium 1 to medium 2。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$n_1\sin\theta_1=n_2\sin\theta_2.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · TIR
+
+What two conditions are needed for total internal reflection?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Light must travel from higher $n$ to lower $n$，and $i>C$。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Critical angle
+
+For a glass-air boundary with $n=1.50$，what is the approximate critical angle?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$C=\sin^{-1}\left(\frac{1}{1.50}\right)\approx41.8^\circ.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 6 / 检查 6 · Polarisation
+
+Why does polarisation show that light is a transverse wave?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Only transverse waves have oscillations that can be restricted to one direction perpendicular to the direction of propagation。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- 所有 angles 都从 **normal** 测量，并在 diagram 上画出 normal。
+- Refraction 改变 speed 和 wavelength，但 source frequency 不变。
+- 使用 Snell's law 时明确 $n_1, n_2, \theta_1, \theta_2$ 的对应 medium。
+- $\sin C=n_2/n_1$ 只在 higher $n$ 到 lower $n$ 的 direction 使用。
+- TIR 必须同时满足 direction 条件和 $i>C$；$i=C$ 只是 refracted ray 沿 boundary。
+- Practical graph 的 gradient 要和坐标轴顺序一致：$\sin i$ against $\sin r$ 的 gradient 是 $n$。
+- Polariser 的 transmission axis parallel 时 transmission maximum，perpendicular 时 idealised transmission zero。
+
+## Source note / 资料说明
+
+本页依据 `2. Waves - Electricity.pdf` 中 **Refraction, Reflection & Polarisation**（PDF pp.45–58）整理。页面中的 diagrams 均从原始 PDF 独立提取并保存为可单独引用的 PNG；正文以中文解释，专业词汇保留 English。

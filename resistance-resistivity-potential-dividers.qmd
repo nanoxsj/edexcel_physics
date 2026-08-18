@@ -1,0 +1,393 @@
+---
+title: "2.7 Resistance, Resistivity & Potential Dividers"
+subtitle: "Resistivity, Core Practical 7, drift velocity, potential dividers and variable resistance / resistivity、Core Practical 7、drift velocity、potential dividers 与 variable resistance"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- distinguish resistance from resistivity;
+- use $R=\rho L/A$ and explain the effect of length、cross-sectional area、material and temperature;
+- plan and analyse **Core Practical 7: Investigating Resistivity**;
+- use current density and drift velocity equations;
+- explain potential difference along a uniform conductor;
+- calculate output voltage from a potential divider;
+- use LDR、thermistor and variable resistor circuits。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Resistance 是某一个 component 的 electrical opposition；resistivity 是 material 的 intrinsic property。Potential divider 则把 supply p.d. 按 resistances 的比例分配：
+
+$$
+\text{material and geometry}
+\rightarrow
+\text{resistance}
+\rightarrow
+\text{potential division}
+\rightarrow
+\text{sensing and control}
+$$
+
+<span class="tag">Resistivity</span>
+<span class="tag">Drift velocity</span>
+<span class="tag">Potential divider</span>
+<span class="tag">LDR</span>
+<span class="tag">Thermistor</span>
+:::
+
+## 2.7.1 Resistivity / resistivity
+
+### Resistance and resistivity / resistance 与 resistivity
+
+For a uniform conductor：
+
+$$
+\boxed{R=\rho\frac{L}{A}}
+$$
+
+其中：
+
+- $R$ 是 resistance，unit $\Omega$；
+- $\rho$ 是 resistivity，unit $\Omega\,\mathrm{m}$；
+- $L$ 是 conductor length，unit m；
+- $A$ 是 cross-sectional area，unit $\mathrm{m^2}$。
+
+因此：
+
+$$
+\boxed{\rho=\frac{RA}{L}}.
+$$
+
+Resistivity 是 material 的 property；同一 material 在相同 temperature 下，改变 wire 的 length 或 thickness 会改变 $R$，但不会改变 $\rho$。
+
+::: {.knowledge-figure}
+![](assets/notes/resistance-resistivity-potential-dividers/resistivity-model.png){fig-alt="Original independently extracted diagram showing electrons colliding with metal ions in a conductor"}
+
+在 microscopic model 中，electron 与 metal ions 的 collisions 造成 resistance；material 和 temperature 会影响 collision frequency。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/resistance-resistivity-potential-dividers/resistivity-equation.png){fig-alt="Original independently extracted diagram showing the resistivity equation R equals rho L divided by A"}
+:::
+
+### Trends / 变化规律
+
+在 material 和 temperature constant 时：
+
+- $R\propto L$：wire 越长，resistance 越大；
+- $R\propto1/A$：wire 越粗，resistance 越小；
+- circular wire 的 area：
+  $$A=\pi r^2=\frac{\pi d^2}{4}.$$
+
+Temperature 改变时，resistivity 也可能改变。大多数 metals 是 **positive temperature coefficient**：temperature 增加，resistivity 增加；semiconductors 通常有相反趋势。
+
+### Worked example / 例题 · Wire resistance
+
+一根 copper wire 的 $\rho=1.7\times10^{-8}\ \Omega\,\mathrm{m}$，length $L=2.0\ \mathrm{m}$，diameter $d=0.50\ \mathrm{mm}$。求 resistance。
+
+$$
+A=\frac{\pi d^2}{4}
+ =\frac{\pi(0.50\times10^{-3})^2}{4}
+ =1.96\times10^{-7}\ \mathrm{m^2}.
+$$
+
+$$
+R=\rho\frac{L}{A}
+ =\frac{(1.7\times10^{-8})(2.0)}{1.96\times10^{-7}}
+ \approx0.17\ \Omega.
+$$
+
+## 2.7.2 Core Practical 7: Investigating Resistivity / 探究 resistivity
+
+### Aim / 实验目的
+
+用不同 lengths 的 uniform wire 测量 resistance，并由 graph 求 wire material 的 resistivity。
+
+### Apparatus and circuit / apparatus 与 circuit
+
+常见 apparatus 包括 test wire、power supply、ammeter、voltmeter、metre ruler、micrometer、flying lead 和 crocodile clips。
+
+::: {.knowledge-figure}
+![](assets/notes/resistance-resistivity-potential-dividers/resistivity-practical.png){fig-alt="Original independently extracted apparatus diagram for measuring resistance at different wire lengths"}
+
+Flying lead 改变 effective length；ammeter 测 current，voltmeter 测 wire 两端的 p.d.。
+:::
+
+### Method / 步骤
+
+1. 用 micrometer 在多个 positions 测量 wire diameter，取 mean $d$。
+2. 用 ruler 量出 wire 的 total length，并用 flying lead 选择不同 effective lengths $L$。
+3. 对每一个 $L$，记录 current $I$ 和 potential difference $V$。
+4. 计算每个 length 的 resistance：
+   $$R=\frac{V}{I}.$$
+5. 画 $R$ against $L$ graph，并求 best-fit gradient。
+6. 由
+   $$R=\rho\frac{L}{A}$$
+   可知：
+   $$\boxed{\text{gradient}=\frac{\rho}{A}}\qquad\Rightarrow\qquad\boxed{\rho=\text{gradient}\times A}.$$
+
+### Controls and evaluation / 控制与评价
+
+- 使用同一 wire 和相同 material，使 $\rho$ 保持一致；
+- 保持 wire temperature 尽量 constant；current 太大时会 heating，改变 resistivity；
+- 用较长 lengths 和较大的 range，减少 percentage uncertainty；
+- 直径 uncertainty 对 area 很敏感，因为 $A\propto d^2$；
+- 多次测量 diameter，并在 wire 的不同位置测量；
+- 让 wire 平直并避免 crocodile clip contact resistance 进入 measured length；
+- 关闭 power supply between readings，避免 wire 过热。
+
+## 2.7.3 Resistance against length / $R$ against $L$
+
+若 $A$ 和 $\rho$ constant：
+
+$$
+R=\left(\frac{\rho}{A}\right)L.
+$$
+
+所以 $R$ against $L$ 应是 through the origin 的 straight line：
+
+- gradient 是 $\rho/A$；
+- intercept 理想情况下是 zero；
+- non-zero intercept 可能来自 lead resistance、contact resistance 或 zero error。
+
+::: {.knowledge-figure}
+![](assets/notes/resistance-resistivity-potential-dividers/resistivity-graph.png){fig-alt="Original independently extracted graph showing resistance against conductor length and the gradient used to determine resistivity"}
+
+用 best-fit gradient，而不是只使用某一个 reading 计算 $\rho$。
+:::
+
+### Worked example / 例题 · Finding resistivity from a graph
+
+一根 wire 的 cross-sectional area 为 $2.0\times10^{-7}\ \mathrm{m^2}$，$R$ against $L$ graph 的 gradient 是 $0.085\ \Omega\,\mathrm{m^{-1}}$。求 resistivity。
+
+$$
+\rho=(\text{gradient})A
+ =(0.085)(2.0\times10^{-7})
+ =1.7\times10^{-8}\ \Omega\,\mathrm{m}.
+$$
+
+## 2.7.4 Drift velocity / drift velocity
+
+### Random motion and net drift / random motion 与 net drift
+
+Conduction electrons 在 metal 中有 random thermal motion，但没有 electric field 时，平均 velocity 为 zero。加上 potential difference 后，electric field 使 electrons 产生很小的 **drift velocity**；electron flow direction 与 conventional current 相反。
+
+若 charge carrier number density 是 $n$，cross-sectional area 是 $A$，charge per carrier 是 $q$，drift velocity 是 $v_d$：
+
+$$
+\boxed{I=nAqv_d}.
+$$
+
+因此：
+
+$$
+\boxed{v_d=\frac{I}{nAq}}.
+$$
+
+对 electrons，$q=e=1.60\times10^{-19}\ \mathrm{C}$。Drift velocity 通常远小于 individual electrons 的 random speeds；switch 打开后 circuit response 很快，是因为 electric field 沿 circuit 建立，而不是因为一个 electron 从 battery 立刻跑完整条 wire。
+
+::: {.knowledge-figure}
+![](assets/notes/resistance-resistivity-potential-dividers/drift-velocity.png){fig-alt="Original independently extracted diagram comparing positive and negative charge carriers and their drift directions"}
+:::
+
+### Worked example / 例题 · Drift velocity
+
+若 $I=2.0\ \mathrm{A}$，$n=8.5\times10^{28}\ \mathrm{m^{-3}}$，$A=1.0\times10^{-6}\ \mathrm{m^2}$：
+
+$$
+v_d=\frac{2.0}{(8.5\times10^{28})(1.0\times10^{-6})(1.60\times10^{-19})}
+ \approx1.5\times10^{-4}\ \mathrm{m\,s^{-1}}.
+$$
+
+## 2.7.5 Potential difference and conductor length / p.d. 与 conductor length
+
+对于 uniform wire：
+
+$$
+R=\rho\frac{L}{A}.
+$$
+
+若 $\rho$、$A$ 和 current constant：
+
+$$
+V=IR=I\rho\frac{L}{A}
+\qquad\Rightarrow\qquad
+\boxed{V\propto L}.
+$$
+
+因此，uniform conductor 上的 potential drop per unit length 是 constant；wire 越长，累计 potential difference 越大。若 wire 中间没有 current，沿该 section 没有对应的 resistive potential drop。
+
+::: {.knowledge-figure}
+![](assets/notes/resistance-resistivity-potential-dividers/potential-divider.png){fig-alt="Original independently extracted variable-resistance circuit with a voltmeter connected across a selected section"}
+:::
+
+一个 sliding contact 可以选择 wire 的不同 length，从而改变 resistance 和 measured p.d.。
+
+## 2.7.6 Potential dividers / potential dividers
+
+### Two-resistor divider / two-resistor divider
+
+两个 resistors $R_1$ 和 $R_2$ series connected across supply voltage $V_{in}$。相同 current 通过它们：
+
+$$
+I=\frac{V_{in}}{R_1+R_2}.
+$$
+
+若 output voltage $V_{out}$ 跨在 $R_2$ 两端：
+
+$$
+V_{out}=IR_2
+ =\boxed{V_{in}\frac{R_2}{R_1+R_2}}.
+$$
+
+因此 p.d. 按 resistance ratio 分配：较大的 resistor 得到较大的 p.d.。
+
+::: {.knowledge-figure}
+![](assets/notes/resistance-resistivity-potential-dividers/sensor-dividers.png){fig-alt="Original independently extracted LDR and thermistor potential divider circuits"}
+
+Sensor 通常与 fixed resistor 组成 potential divider，voltmeter 读取 output voltage。
+:::
+
+### Loading / loading effect
+
+若 voltmeter 或 external load 的 resistance 不够大，它会与 output resistor 并联，改变 effective resistance 和 $V_{out}$。理想 analysis 通常假设 voltmeter resistance 很大，使 loading negligible；实际 circuit 要选择高-resistance voltmeter 或使用 buffer。
+
+### Worked example / 例题 · Divider output
+
+一个 $9.0\ \mathrm{V}$ supply 连接 $R_1=2.0\ \mathrm{k\Omega}$ 和 $R_2=1.0\ \mathrm{k\Omega}$。若 output 跨在 $R_2$：
+
+$$
+V_{out}=9.0\frac{1.0}{2.0+1.0}=3.0\ \mathrm{V}.
+$$
+
+## 2.7.7 Variable resistance and sensors / variable resistance 与 sensors
+
+### Variable resistor / variable resistor
+
+Variable resistor 可以连续改变 resistance，用作：
+
+- **rheostat**：调节 series current；
+- **potentiometer**：作为 potential divider，连续调节 output voltage。
+
+::: {.knowledge-figure}
+![](assets/notes/resistance-resistivity-potential-dividers/variable-resistance.png){fig-alt="Original independently extracted variable resistor apparatus"}
+
+滑动 contact 改变 effective length of wire，因此改变 resistance。
+:::
+
+### LDR / light-dependent resistor
+
+**LDR** 的 resistance 随 light intensity 增大而减小：
+
+$$
+\text{light intensity}\uparrow
+\Rightarrow
+R_{\text{LDR}}\downarrow.
+$$
+
+把 LDR 放在 divider 的 upper 或 lower section，会改变 light 增强时 $V_{out}$ 增大还是减小；必须结合 divider equation 判断，不能只凭记忆。
+
+### Thermistor / thermistor
+
+常见 NTC thermistor 的 resistance 随 temperature 增大而减小：
+
+$$
+\text{temperature}\uparrow
+\Rightarrow
+R_{\text{thermistor}}\downarrow.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/resistance-resistivity-potential-dividers/thermistor-characteristic.png){fig-alt="Original independently extracted characteristic showing thermistor resistance increasing as temperature decreases"}
+:::
+
+Thermistor divider 可用于 temperature sensor、overheat protection 或 automatic control。分析 output 时先写：
+
+1. physical quantity 改变；
+2. sensor resistance 如何改变；
+3. $R_2/(R_1+R_2)$ 如何改变；
+4. $V_{out}$ 最终增大还是减小。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Resistivity
+
+What is the difference between resistance and resistivity?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Resistance depends on component geometry and material；resistivity is a property of the material at a given temperature。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Geometry
+
+What happens to resistance if the length of a uniform wire doubles while area stays constant?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Resistance doubles because $R\propto L$。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Practical graph
+
+What is the gradient of an $R$ against $L$ graph?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$\text{gradient}=\rho/A.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Drift velocity
+
+How does drift velocity change if current doubles and $n$ and $A$ are unchanged?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+It doubles because $v_d=I/(nAq)$。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Potential divider
+
+In a two-resistor divider, which resistor receives the larger p.d.?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The resistor with the larger resistance，because p.d. divides in proportion to resistance。
+</details>
+:::
+
+::: {.question-card}
+### Check 6 / 检查 6 · Thermistor
+
+For an NTC thermistor, what happens to resistance when temperature rises?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Resistance decreases；the sensor must then be analysed within its potential-divider position。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- $R$ 是 component quantity；$\rho$ 是 material property，unit 是 $\Omega\,\mathrm{m}$。
+- 用 $R=\rho L/A$ 时，diameter 要先转成 m，并用 $A=\pi d^2/4$。
+- Core Practical 7 中保持 wire temperature、测量多个 lengths、取 diameter mean，并用 gradient 求 $\rho$。
+- Drift velocity 使用 $I=nAqv_d$，注意 $n$ 是 charge-carrier number density，不是 order number。
+- Potential divider output 取决于 output resistor 的位置：$V_{out}=V_{in}R_{out}/(R_1+R_2)$。
+- LDR、NTC thermistor 的 resistance trend 要和 divider equation 连续分析。
+- variable resistor 作 rheostat 与作 potentiometer 时，circuit connection 和功能不同。
+
+## Source note / 资料说明
+
+本页依据 `2. Waves - Electricity.pdf` 中 **Resistance, Resistivity & Potential Dividers**（2.40–2.45，PDF pp.131–156）整理。页面中的 diagrams 均从原始 PDF 独立提取并保存为可单独引用的 PNG；正文以中文解释，专业词汇保留 English。

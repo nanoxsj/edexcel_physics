@@ -1,0 +1,372 @@
+---
+title: "2.5 The Photoelectric Effect & Atomic Spectra"
+subtitle: "Photons, work function, photoelectric equation, electronvolt and atomic line spectra / photons、work function、photoelectric equation、electronvolt 与 atomic line spectra"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- describe the **photoelectric effect** and identify the role of photons;
+- explain threshold frequency、work function 和 maximum kinetic energy;
+- use Einstein's **photoelectric equation**;
+- interpret stopping-potential graphs and determine Planck's constant;
+- use the electronvolt and relate electron energy to accelerating potential;
+- explain emission and absorption line spectra using discrete atomic energy levels。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Photoelectric effect 说明 electromagnetic radiation 的 energy 是以 photons 的 discrete packets 传递的；atomic line spectra 则说明 atoms 的 electron energy levels 是 discrete 的：
+
+$$
+\text{photon energy}
+\rightarrow
+\text{electron transition or ejection}
+\rightarrow
+\text{measurable spectrum / kinetic energy}
+$$
+
+<span class="tag">Photon</span>
+<span class="tag">Work function</span>
+<span class="tag">Threshold frequency</span>
+<span class="tag">Electronvolt</span>
+<span class="tag">Atomic line spectra</span>
+:::
+
+## 2.5.1 The photoelectric effect / photoelectric effect
+
+### Definition / 定义
+
+当 electromagnetic radiation 照射在 metal surface 上，并且 radiation frequency 足够高时，metal 会发射 electrons，这种现象称为 **photoelectric effect**。发射出来的 electrons 称为 **photoelectrons**。
+
+::: {.knowledge-figure}
+![](assets/notes/photoelectric-atomic-spectra/photoelectric-effect.png){fig-alt="Original independently extracted diagram showing photons ejecting electrons from a metal surface"}
+
+一个 photon 把 energy 传给一个 electron；部分 energy 用来克服 metal 对 electron 的束缚，剩余 energy 成为 photoelectron 的 kinetic energy。
+:::
+
+### Observations / 实验观察
+
+Photoelectric effect 的关键 observations：
+
+- 对给定 metal，存在 **threshold frequency $f_0$**；当 $f<f_0$ 时，不论 intensity 多高，都没有 electron emission；
+- 当 $f\ge f_0$ 时，emission 几乎 instantaneous，不需要积累时间；
+- 增加 light intensity（在 $f\ge f_0$ 时）会增加 photoelectrons emitted per second，因此 photoelectric current 增大；
+- 增加 frequency 会增加 maximum kinetic energy $E_{k\max}$；
+- 不同 metals 有不同 threshold frequencies，因为它们的 electron binding 不同。
+
+这些 observations 不能由 classical continuous-wave model 完整解释，但可以由 photon model 解释。
+
+### Work function / work function
+
+Metal surface 释放一个 electron 所需的 minimum energy 称为 **work function $\phi$**：
+
+$$
+\boxed{\phi=hf_0}.
+$$
+
+若 photon energy 小于 work function，electron 无法 escape；若 photon energy 大于 work function，多余 energy 变为 electron kinetic energy。
+
+::: {.knowledge-figure}
+![](assets/notes/photoelectric-atomic-spectra/photoelectric-electroscope.png){fig-alt="Original independently extracted diagram showing a zinc plate and electroscope experiment for the photoelectric effect"}
+
+实验中可用 charged electroscope 观察 photoelectrons 离开 zinc plate；要注意 metal、light frequency 和 charge polarity。
+:::
+
+## 2.5.2 Einstein's photoelectric equation / Einstein photoelectric equation
+
+### Energy balance / energy balance
+
+一个 photon 的 energy 是 $hf$。根据 conservation of energy：
+
+$$
+\boxed{hf=\phi+E_{k\max}}
+$$
+
+因此：
+
+$$
+\boxed{E_{k\max}=hf-\phi}
+$$
+
+又因为 $\phi=hf_0$：
+
+$$
+\boxed{E_{k\max}=h(f-f_0)}.
+$$
+
+这些 equations 中：
+
+- $h$ 是 Planck's constant，约为 $6.63\times10^{-34}\ \mathrm{J\,s}$；
+- $f$ 是 incident radiation frequency；
+- $f_0$ 是 threshold frequency；
+- $\phi$ 是 work function，unit 可以是 J 或 eV；
+- $E_{k\max}$ 是 emitted photoelectron 的 maximum kinetic energy。
+
+### Stopping potential / stopping potential
+
+在 photoelectric cell 中加一个 reverse potential difference，使 photoelectrons 被减速。刚好使 maximum-energy electrons 停止时的 potential difference 称为 **stopping potential $V_s$**：
+
+$$
+\boxed{E_{k\max}=eV_s}
+$$
+
+所以：
+
+$$
+\boxed{hf=\phi+eV_s}.
+$$
+
+这里 $e=1.60\times10^{-19}\ \mathrm{C}$，并且 $V_s$ 的 numerical value 与 electron kinetic energy 的 eV value 相同。
+
+### Effect of intensity and frequency / intensity 与 frequency 的影响
+
+| Change | Photoelectric current | $E_{k\max}$ / stopping potential |
+|---|---:|---:|
+| Increase intensity, same $f\ge f_0$ | increases | unchanged |
+| Increase frequency, same intensity | may change photon rate depending on source | increases |
+| Increase frequency above threshold | generally more energetic photons | increases linearly with $f$ |
+| Use $f<f_0$ | zero | no photoelectrons |
+
+重要区分：**intensity 主要决定 photons per second；frequency 决定每个 photon 的 energy**。
+
+### Worked example / 例题 · Maximum kinetic energy
+
+某 metal 的 work function 是 $2.20\ \mathrm{eV}$，incident light frequency 为 $8.00\times10^{14}\ \mathrm{Hz}$。求 maximum kinetic energy 和 stopping potential。
+
+先求 photon energy：
+
+$$
+hf=(6.63\times10^{-34})(8.00\times10^{14})
+ =5.30\times10^{-19}\ \mathrm{J}.
+$$
+
+将 work function 转换为 J：
+
+$$
+\phi=2.20(1.60\times10^{-19})=3.52\times10^{-19}\ \mathrm{J}.
+$$
+
+所以：
+
+$$
+E_{k\max}=hf-\phi
+ =1.78\times10^{-19}\ \mathrm{J}.
+$$
+
+$$
+V_s=\frac{E_{k\max}}{e}
+ \approx1.11\ \mathrm{V}.
+$$
+
+## 2.5.3 Experimental graph and Planck's constant / graph 与 Planck's constant
+
+由
+
+$$
+E_{k\max}=hf-\phi
+$$
+
+画 $E_{k\max}$ against $f$，应得到 straight-line graph：
+
+- gradient 是 $h$；
+- vertical intercept 是 $-\phi$；
+- horizontal intercept 是 threshold frequency $f_0$。
+
+::: {.knowledge-figure}
+![](assets/notes/photoelectric-atomic-spectra/stopping-potential-graph.png){fig-alt="Original independently extracted graph of maximum kinetic energy against frequency with gradient h and threshold frequency f0"}
+
+若画 $eV_s$ against $f$，gradient 同样是 $h$；若画 $V_s$ against $f$，gradient 是 $h/e$。
+:::
+
+实验分析注意事项：
+
+- 用 multiple frequencies，覆盖较宽的 frequency range；
+- 每个 frequency 重复测量 stopping potential 并取 mean；
+- graph 的 best-fit line 应使用 gradient，而不是单个点的 ratio；
+- distance from the origin 不一定是 zero，因为 vertical intercept 是 $-\phi$；
+- graph 的 x-intercept 可用于求 $f_0$，再用 $\phi=hf_0$ 求 work function。
+
+## 2.5.4 Electronvolt and electron energy / electronvolt 与 electron energy
+
+### Definition / 定义
+
+一个 electron 通过 potential difference $1\ \mathrm{V}$ 时，电场对它做的 work 定义为 **one electronvolt**：
+
+$$
+\boxed{1\ \mathrm{eV}=1.60\times10^{-19}\ \mathrm{J}}.
+$$
+
+带电 particle 通过 potential difference $V$ 获得的 energy change magnitude 为：
+
+$$
+\boxed{\Delta E=QV}.
+$$
+
+对一个 electron：
+
+$$
+\boxed{E=eV\quad\text{(in eV, the numerical value is }V\text{)}}.
+$$
+
+如果 electron 从 rest 被 potential difference $V$ 加速，non-relativistic approximation 下：
+
+$$
+eV=\frac12m_ev^2
+\qquad\Rightarrow\qquad
+\boxed{v=\sqrt{\frac{2eV}{m_e}}}.
+$$
+
+### Worked example / 例题 · Converting energy units
+
+一个 photon energy 是 $4.0\ \mathrm{eV}$。转换成 joules：
+
+$$
+E=4.0(1.60\times10^{-19})
+ =6.4\times10^{-19}\ \mathrm{J}.
+$$
+
+若一个 electron 被 $250\ \mathrm{V}$ 加速，则它获得 $250\ \mathrm{eV}$ 的 kinetic energy，忽略 relativistic effects。
+
+::: {.knowledge-figure}
+![](assets/notes/photoelectric-atomic-spectra/photon-energy-equation.png){fig-alt="Original independently extracted equation relating photon energy to frequency and wavelength"}
+:::
+
+## 2.5.5 Particle nature of electromagnetic radiation / EM radiation 的 particle nature
+
+Photoelectric effect 提供了 photons 存在的 evidence：
+
+- radiation energy 以 discrete packets 传递，而不是 continuously distributed；
+- 一个 photon 与一个 electron interaction，能量为 $hf$；
+- threshold frequency 表明单个 photon energy 必须达到 minimum value；
+- photoelectron emission 是 instantaneous，符合 single-photon interaction；
+- intensity 改变时主要改变 photon number per second，而不是 photon energy。
+
+这也是 wave-particle duality 的一部分：同一 electromagnetic radiation 在 diffraction、interference 中表现为 wave，在 photoelectric effect 中表现为 photon particles。
+
+## 2.5.6 Atomic line spectra / atomic line spectra
+
+### Discrete energy levels / discrete energy levels
+
+Atom 中的 electrons 只能占据 certain allowed **energy levels**，不能处于任意 energy。通常用 principal quantum number $n=1,2,3,\ldots$ 表示 levels。
+
+- electron 吸收恰好等于两个 energy levels 差值的 photon 时，可被 promoted 到 higher level；
+- electron 从 higher level 回到 lower level 时，释放一个 photon；
+- photon energy 等于 energy difference：
+
+$$
+\boxed{hf=\Delta E=E_{\text{higher}}-E_{\text{lower}}}.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/photoelectric-atomic-spectra/atomic-energy-levels.png){fig-alt="Original independently extracted diagram showing electron promotion and photon release during an atomic transition"}
+
+每个 transition 对应一个确定的 $\Delta E$，所以对应一个确定的 frequency 和 wavelength。
+:::
+
+### Emission and absorption spectra / emission 与 absorption spectra
+
+热的 low-pressure gas 会发出 **emission line spectrum**：黑色背景上出现若干 discrete bright lines。每条 line 对应一个 allowed transition。
+
+当 continuous spectrum 通过较冷的 gas 时，gas 会吸收特定 wavelengths，形成 **absorption line spectrum**：连续背景上出现 dark lines。
+
+同一种 element 的 emission lines 和 absorption lines 位于相同 wavelengths，因为它们由相同 energy-level differences 决定。
+
+::: {.knowledge-figure}
+![](assets/notes/photoelectric-atomic-spectra/hydrogen-emission-spectrum.png){fig-alt="Original independently extracted diagram showing the visible hydrogen emission spectrum and corresponding wavelengths"}
+
+Hydrogen 的 visible emission lines 不是 continuous rainbow，而是对应 specific transitions 的 discrete wavelengths。
+:::
+
+### Identifying elements / identifying elements
+
+Atomic line spectrum 像元素的 fingerprint：
+
+1. 测量未知 gas 的 line wavelengths；
+2. 与 known spectra comparison；
+3. 根据 unique pattern identify element。
+
+这也是 astronomy 中判断 stars chemical composition 的基础：观察到的 spectral lines 可以说明恒星中存在的 elements。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Threshold frequency
+
+What happens when incident light has frequency below the threshold frequency?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+No photoelectrons are emitted，regardless of intensity。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Intensity
+
+What happens to photoelectric current and maximum kinetic energy when intensity increases at fixed frequency above threshold?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Photoelectric current increases；maximum kinetic energy and stopping potential remain unchanged。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Photoelectric equation
+
+Write Einstein's photoelectric equation。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$hf=\phi+E_{k\max}.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Electronvolt
+
+Convert $3.0\ \mathrm{eV}$ into joules。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$E=3.0(1.60\times10^{-19})=4.8\times10^{-19}\ \mathrm{J}.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Atomic transitions
+
+What determines the wavelength of a photon emitted by an atom?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The energy difference between the two allowed electron levels：$hf=\Delta E$。
+</details>
+:::
+
+::: {.question-card}
+### Check 6 / 检查 6 · Spectra
+
+Why can an emission spectrum be used to identify an element?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Each element has a unique set of allowed energy levels and therefore a unique pattern of spectral lines。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Threshold frequency 是 no-emission boundary；不是 maximum frequency。
+- 增加 intensity 不会增加 $E_{k\max}$；增加 frequency 才会增加 photon energy。
+- 写清楚 $hf=\phi+E_{k\max}$，并在 eV 与 J 之间正确转换。
+- Stopping potential 使用 $E_{k\max}=eV_s$；$eV_s$ 的 unit 是 J。
+- $E_{k\max}$ against $f$ 的 gradient 是 $h$，x-intercept 是 $f_0$。
+- Atomic line 的 wavelength 由 $\Delta E$ 决定：$\Delta E=hf=hc/\lambda$。
+- Emission spectrum 是 bright lines on dark background；absorption spectrum 是 dark lines on continuous background。
+
+## Source note / 资料说明
+
+本页依据 `2. Waves - Electricity.pdf` 中 **The Photoelectric Effect & Atomic Spectra**（2.27–2.31，PDF pp.88–101）整理。页面中的 diagrams 均从原始 PDF 独立提取并保存为可单独引用的 PNG；正文以中文解释，专业词汇保留 English。

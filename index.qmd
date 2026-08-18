@@ -1,0 +1,306 @@
+---
+title: "Edexcel Physics Study Hub"
+subtitle: "International A Level · Units 1-2, 4-6"
+page-layout: full
+body-class: home-page
+---
+
+::: {.home-hero}
+<div class="home-kicker">Edexcel International A Level · Physics Study</div>
+
+# Edexcel Physics Study Hub
+
+一条清晰的 Edexcel International A Level Physics 学习路径：每章结合核心概念、worked examples、exam checklist，以及从原始笔记中独立提取的专业图像。正文以中文讲解，关键专业词汇保留 English。
+
+<div class="home-actions">
+<a class="home-action primary" href="motion.qmd">Explore Unit 1</a>
+<a class="home-action" href="transverse-longitudinal-waves.qmd">Explore Unit 2</a>
+<a class="home-action" href="momentum-and-impulse.qmd">Explore Unit 4</a>
+<a class="home-action" href="thermal-energy-transfer.qmd">Explore Unit 5</a>
+<a class="home-action" href="practical-skills-planning.qmd">Explore Unit 6</a>
+</div>
+:::
+
+## Unit 1 · Mechanics & Materials
+
+从 Motion 的 equations、graphs 与 vectors 开始，建立后续 mechanics 学习所需的运动描述与受力分析基础。
+
+::: {.course-grid .unit-one}
+
+::: {.topic-card}
+### [1.1 Motion](motion.qmd)
+
+- SUVAT、motion graphs and graph gradient / area
+- Scalars、vectors、projectiles and free-body diagrams
+:::
+
+::: {.topic-card}
+### [1.2 Force & Momentum](force-and-momentum.qmd)
+
+- Newton's laws、mass、weight and freefall
+- Momentum、collisions and conservation of linear momentum
+:::
+
+::: {.topic-card}
+### [1.3 Moments](moments.qmd)
+
+- Moment、couple and the principle of moments
+- Centre of gravity、stability and equilibrium
+:::
+
+::: {.topic-card}
+### [1.4 Work, Energy & Power](work-energy-power.qmd)
+
+- Work done、kinetic / gravitational potential energy
+- Conservation、power and efficiency
+:::
+
+::: {.topic-card}
+### [1.5 Density, Upthrust & Viscous Drag](density-upthrust-viscous-drag.qmd)
+
+- Density、Archimedes' principle and upthrust
+- Viscosity、terminal velocity and Core Practical 2
+:::
+
+::: {.topic-card}
+### [1.6 Stretching Materials](stretching-materials.qmd)
+
+- Hooke's Law、stress、strain and Young's modulus
+- Elastic / plastic behaviour and elastic strain energy
+:::
+
+:::
+
+## Unit 2 · Waves & Electricity
+
+从 wave properties 与 wave equation 开始，建立后续 interference、refraction、electricity 与 photons 学习所需的 wave model。
+
+::: {.course-grid .unit-two}
+
+::: {.topic-card}
+### [2.1 Transverse & Longitudinal Waves](transverse-longitudinal-waves.qmd)
+
+- Wave equation、amplitude、wavelength、frequency and phase
+- Transverse / longitudinal waves and wave graphs
+:::
+
+::: {.topic-card}
+### [2.2 Interference & Stationary Waves](interference-stationary-waves.qmd)
+
+- Superposition、phase/path difference and interference
+- Nodes、antinodes、wave speed and Core Practical 5
+:::
+
+::: {.topic-card}
+### [2.3 Refraction, Reflection & Polarisation](refraction-reflection-polarisation.qmd)
+
+- Refractive index、Snell's law、critical angle and TIR
+- Plane polarisation、polarising filters and refractive-index practical
+:::
+
+::: {.topic-card}
+### [2.4 Waves, Electrons & Photons](waves-electrons-photons.qmd)
+
+- Diffraction、diffraction gratings and Core Practical 6
+- de Broglie wavelength、pulse-echo and photon energy
+:::
+
+::: {.topic-card}
+### [2.5 The Photoelectric Effect & Atomic Spectra](photoelectric-atomic-spectra.qmd)
+
+- Photons、work function、threshold frequency and stopping potential
+- Electronvolt、photoelectric equation and atomic line spectra
+:::
+
+::: {.topic-card}
+### [2.6 Current, Potential Difference, Resistance & Power](current-potential-resistance-power.qmd)
+
+- Charge flow、circuit rules、Ohm's law and series/parallel resistance
+- Electrical power、energy transfer and I-V characteristics
+:::
+
+::: {.topic-card}
+### [2.7 Resistance, Resistivity & Potential Dividers](resistance-resistivity-potential-dividers.qmd)
+
+- Resistivity、Core Practical 7、drift velocity and conductor length
+- Potential dividers、variable resistance、LDR and thermistor sensors
+:::
+
+::: {.topic-card}
+### [2.8 E.M.F & Modelling Resistance](emf-modelling-resistance.qmd)
+
+- E.m.f.、internal resistance、lost volts and Core Practical 8
+- Resistance models、temperature effects、thermistors and LDRs
+:::
+
+:::
+
+## Unit 4 · Further Mechanics, Fields - Particles
+
+从 Momentum & Impulse 到 Particle Interaction & Conservation，覆盖 Further Mechanics、Fields 与 Particle Physics 的核心学习页面。
+
+::: {.course-grid .unit-four}
+
+::: {.topic-card}
+### [4.1 Momentum & Impulse](momentum-and-impulse.qmd)
+
+- Momentum、impulse and conservation
+- Collisions、energy transfer and Core Practical 9-10
+:::
+
+::: {.topic-card}
+### [4.2 Circular Motion](circular-motion.qmd)
+
+- Radians、angular velocity and centripetal acceleration
+- Centripetal force and circular motion models
+:::
+
+::: {.topic-card}
+### [4.3 Electric Field](electric-field.qmd)
+
+- Field strength、Coulomb's Law and point charges
+- Electric potential、equipotentials and parallel plates
+:::
+
+::: {.topic-card}
+### [4.4 Capacitance](capacitance.qmd)
+
+- $C=Q/V$、stored energy and capacitor graphs
+- Charging/discharging、time constant and Core Practical 11
+:::
+
+::: {.topic-card}
+### [4.5 Magnetic Field](magnetic-field.qmd)
+
+- Flux density、flux linkage and charged particles
+- Force on conductors、Fleming's Left-Hand Rule
+:::
+
+::: {.topic-card}
+### [4.6 Exploring the Structure of Matter](exploring-structure.qmd)
+
+- Atomic structure、scattering and particle detectors
+- Standard Model、antimatter and pair production
+:::
+
+::: {.topic-card}
+### [4.7 Particle Interaction & Conservation](particle-interaction.qmd)
+
+- Charge、baryon number and lepton number
+- Particle interactions、decay equations and conservation laws
+:::
+
+:::
+
+## Unit 5 · Thermodynamics, Radiation, Oscillations - Cosmology
+
+从 Thermal Energy Transfer 到 Cosmology，建立 thermodynamics、radiation、oscillations、astronomy 与 cosmology 的完整学习路径。
+
+::: {.course-grid .unit-five}
+
+::: {.topic-card}
+### [5.1 Thermal Energy Transfer](thermal-energy-transfer.qmd)
+
+- Specific heat capacity、latent heat and heating curves
+- Thermistor and latent heat Core Practicals
+:::
+
+::: {.topic-card}
+### [5.2 Kinetic Theory & Ideal Gas](kinetic-theory.qmd)
+
+- Internal energy、absolute zero and gas laws
+- Ideal gas equation、Core Practical 14 and molecular kinetic energy
+:::
+
+::: {.topic-card}
+### [5.3 Nuclear Fusion & Fission](nuclear-fusion-fission.qmd)
+
+- Mass defect、binding energy and nuclear stability
+- Fusion、fission and binding energy per nucleon
+:::
+
+::: {.topic-card}
+### [5.4 Radioactivity Decay](radioactivity-decay.qmd)
+
+- Background radiation、Alpha/Beta/Gamma and decay equations
+- Activity、random decay、half-life and Gamma absorption practical
+:::
+
+::: {.topic-card}
+### [5.5 Simple Harmonic Motion](simple-harmonic-motion.qmd)
+
+- SHM conditions、restoring force and equations
+- Pendulum/mass-spring periods and motion graphs
+:::
+
+::: {.topic-card}
+### [5.6 Resonance](resonance.qmd)
+
+- Natural/driving frequency and resonance curves
+- Damping、free/forced oscillations and Core Practical 16
+:::
+
+::: {.topic-card}
+### [5.7 Gravitational Fields](gravitational-fields.qmd)
+
+- Field strength、Newton's Law and gravitational potential
+- Electric/gravitational comparison and orbital motion
+:::
+
+::: {.topic-card}
+### [5.8 Black Body Radiation](black-body-radiation.qmd)
+
+- Thermal spectra and perfect black bodies
+- Stefan-Boltzmann Law、Wien's Law and star colour
+:::
+
+::: {.topic-card}
+### [5.9 Astronomy](astronomy.qmd)
+
+- Flux、parallax、standard candles and the distance ladder
+- HR diagram and low/high mass star life cycles
+:::
+
+::: {.topic-card}
+### [5.10 Cosmology](cosmology.qmd)
+
+- Doppler shift、redshift and Hubble's Law
+- Expanding universe and evidence for dark matter
+:::
+
+:::
+
+## Unit 6 · Practical Skills in Physics II
+
+从实验 apparatus 的选择开始，建立 range、resolution、uncertainty 与 practical planning 的基础。
+
+::: {.course-grid .unit-six}
+
+::: {.topic-card}
+### [6.1 Practical Skills: Planning](practical-skills-planning.qmd)
+
+- Identifying appropriate apparatus、range and resolution
+- Young's modulus planning example and measurement choices
+:::
+
+::: {.topic-card}
+### [6.2 Practical Skills: Implementation & Measurements](practical-skills-implementation.qmd)
+
+- Evaluating setups、number and range of readings
+- Significant figures、units and anomalous readings
+:::
+
+::: {.topic-card}
+### [6.3 Practical Skills: Analysis](practical-skills-analysis.qmd)
+
+- Calculations、graphs、trends and physical constants
+- Precision、accuracy、error reduction and uncertainties
+:::
+
+:::
+
+::: {.home-note}
+### Study format / 页面结构
+
+每个学习页面都提供 bilingual explanation、formula panels、worked examples、quick self-check、exam checklist 和独立图像。可使用右侧 sidebar 或页面底部的 previous/next navigation 按章节顺序学习。
+:::

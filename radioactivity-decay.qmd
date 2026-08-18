@@ -1,0 +1,422 @@
+---
+title: "5.4 Radioactivity Decay"
+subtitle: "Background radiation, nuclear decay, gamma absorption and half-life / 背景辐射、核衰变、Gamma 吸收与半衰期"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- identify natural and man-made sources of **background radiation**;
+- calculate corrected count rate and explain how radiation is detected;
+- compare Alpha, Beta-minus, Beta-plus and Gamma radiation;
+- write and balance nuclear decay equations;
+- plan and evaluate Core Practical 15: investigating Gamma radiation absorption;
+- explain why nuclear decay is spontaneous and random;
+- use activity, decay constant, exponential decay and half-life equations.
+
+::: {.study-card}
+### The big picture / 核心思路
+
+An unstable nucleus changes into a more stable nucleus by emitting a particle or electromagnetic radiation. The exact time at which an individual nucleus decays cannot be predicted, but the behaviour of a large sample follows a predictable statistical pattern.
+
+The chain of ideas is:
+
+$$
+\text{unstable nucleus}\rightarrow\text{random decay}\rightarrow\text{activity decreases}\rightarrow\text{exponential decay and half-life}.
+$$
+
+<span class="tag">Background Radiation</span>
+<span class="tag">Alpha / Beta / Gamma</span>
+<span class="tag">Nuclear Equations</span>
+<span class="tag">Activity</span>
+<span class="tag">Half-life</span>
+:::
+
+## 5.13 Background Radiation / 背景辐射
+
+**Background radiation** is the low level of radiation from environmental sources that is always present around us. It is measured as a count rate, commonly in counts per second or counts per minute. The SI unit of activity is the **Becquerel**:
+
+$$
+1\ \mathrm{Bq}=1\ \text{decay per second}.
+$$
+
+### Sources of background radiation / 背景辐射来源
+
+Natural sources include:
+
+- radon gas from rocks and soil, produced by the decay of uranium and thorium;
+- cosmic rays from the Sun, supernovae and other high-energy events;
+- Carbon-14 in living and biological material;
+- radioactive isotopes in food and drink, such as Potassium-40.
+
+Man-made sources include medical X-rays, CT scans, radioactive tracers, radiation therapy, nuclear waste, nuclear fallout and nuclear accidents.
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/background-sources.png){fig-alt="Original independently extracted chart showing the main sources of background radiation"}
+
+Radon gas is an important natural source. The exact background level varies with location and geology.
+:::
+
+### Corrected count rate / 修正计数率
+
+The detector records both the source radiation and background radiation. First measure the count rate with no source present, then subtract it from the count rate measured with the source:
+
+$$
+\text{corrected count rate}
+=\text{measured count rate}-\text{background count rate}.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/background-count-graph.png){fig-alt="Original independently extracted results table and graph used to determine background count rate"}
+
+If the count rate stops falling when the source is moved farther away, the remaining count rate is likely to be background radiation. In the example, the background count is $15$ counts per minute.
+:::
+
+### Detecting radiation / 辐射探测
+
+Alpha and Beta particles can ionise atoms by knocking out electrons. Detectors can measure the ions or the chemical/physical changes caused by ionisation. Examples include:
+
+- Geiger-Muller tube and counter;
+- ionisation chamber;
+- scintillation counter;
+- photographic film and radiation badges;
+- spark counter.
+
+## 5.14 Alpha, Beta & Gamma Radiation / Alpha、Beta 与 Gamma 辐射
+
+Radioactive nuclei are unstable because their proton-neutron balance or energy state is not favourable. They emit radiation to become more stable.
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/radiation-properties-detail.png){fig-alt="Original independently extracted table comparing Alpha, Beta-minus, Beta-plus and Gamma radiation properties"}
+
+The comparison table gives composition, approximate mass, charge and speed. Remember that $e$ means the magnitude of the elementary charge, $1.60\times10^{-19}\ \mathrm{C}$.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/radiation-properties-table.png){fig-alt="Original independently extracted diagram showing radiation ionising an atom by removing electrons"}
+
+Ionisation can cause chemical changes and damage living cells. Alpha is strongly ionising but has low penetration; Gamma is weakly ionising but highly penetrating.
+:::
+
+| Radiation | Composition | Charge | Relative ionising power | Relative penetration |
+|---|---|---:|---|---|
+| Alpha $\alpha$ | 2 protons + 2 neutrons, a Helium nucleus | $+2e$ | Very high | Very low; stopped by paper or a few cm of air |
+| Beta-minus $\beta^-$ | High-energy electron | $-e$ | Moderate | Moderate; stopped by a few mm of Aluminium |
+| Beta-plus $\beta^+$ | High-energy positron | $+e$ | Moderate | Moderate; stopped by a few mm of Aluminium |
+| Gamma $\gamma$ | High-energy electromagnetic wave | $0$ | Low | Very high; reduced by thick Lead or concrete |
+
+### Alpha particles / Alpha 粒子
+
+An Alpha particle is equivalent to a Helium nucleus:
+
+$$
+{}^4_2\alpha\quad\text{or}\quad{}^4_2\mathrm{He}.
+$$
+
+Alpha emission is common for very large nuclei. The nucleus loses two protons and two neutrons.
+
+### Beta particles / Beta 粒子
+
+Beta-minus radiation is a high-energy electron emitted when a neutron changes into a proton. The nucleon number stays the same, while the proton number increases by one.
+
+Beta-plus radiation is a positron emitted when a proton changes into a neutron. The nucleon number stays the same, while the proton number decreases by one.
+
+### Gamma rays / Gamma 射线
+
+Gamma radiation is electromagnetic radiation emitted when an excited nucleus loses energy. It does not change the number of protons or neutrons, so it does not change the nucleon number or proton number.
+
+## 5.15 Nuclear Decay Equations / 核衰变方程
+
+Use nuclear notation ${}^A_ZX$, where $A$ is the nucleon number and $Z$ is the proton number. Nuclear equations must conserve total nucleon number and total charge.
+
+### Alpha decay / Alpha 衰变
+
+$$
+{}^A_ZX\rightarrow{}^{A-4}_{Z-2}Y+{}^4_2\alpha.
+$$
+
+The parent loses 4 nucleons and 2 protons.
+
+### Beta-minus decay / Beta-minus 衰变
+
+$$
+{}^A_ZX\rightarrow{}^A_{Z+1}Y+{}^0_{-1}\beta^-.
+$$
+
+The mass number is unchanged and the atomic number increases by 1. The $-1$ lower number represents the electron charge in the equation.
+
+### Beta-plus decay / Beta-plus 衰变
+
+$$
+{}^A_ZX\rightarrow{}^A_{Z-1}Y+{}^0_{+1}\beta^+.
+$$
+
+The mass number is unchanged and the atomic number decreases by 1.
+
+### Gamma decay / Gamma 衰变
+
+$$
+{}^A_ZX^*\rightarrow{}^A_ZX+{}^0_0\gamma.
+$$
+
+The nucleus loses energy, but its mass number and atomic number remain unchanged.
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/alpha-beta-equations.png){fig-alt="Original independently extracted equations for Alpha and Beta-minus nuclear decay"}
+
+Check both rows of numbers separately: upper numbers must balance, and lower numbers must balance.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/gamma-decay-equation.png){fig-alt="Original independently extracted Gamma decay equation showing mass number and atomic number unchanged"}
+
+Gamma decay changes the energy state only; it does not change the identity of the nuclide.
+:::
+
+### Decay chain strategy / 连续衰变解题方法
+
+For a sequence of decays, apply one emission at a time:
+
+1. Identify Alpha, Beta-minus, Beta-plus or Gamma.
+2. Change $A$ and $Z$ using the rules above.
+3. Write the new nuclide before moving to the next decay.
+4. Check conservation of mass number and charge after every step.
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/decay-chain-solution.png){fig-alt="Original independently extracted worked solution showing successive Beta-minus, Alpha and Beta-minus decays"}
+
+In a chain, two Beta-minus changes and one Alpha change give a net change of $\Delta A=-4$ and $\Delta Z=0$.
+:::
+
+## 5.16 Core Practical 15 / 核心实验 15 · Investigating Gamma Radiation Absorption
+
+### Aim and variables / 实验目的与变量
+
+Investigate how the count rate changes as the thickness of Lead absorber is increased.
+
+| Quantity | Role |
+|---|---|
+| Thickness of Lead | independent variable |
+| Count rate from the GM tube | dependent variable |
+| Source, source-detector distance, location and background conditions | control variables |
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/gamma-practical-apparatus.png){fig-alt="Original independently extracted equipment table for investigating Gamma radiation absorption"}
+
+Required equipment includes a Gamma source, GM tube and counter, ruler, source holder, tongs, different Lead thicknesses and a Lead-lined storage container.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/gamma-practical-equipment.png){fig-alt="Original independently extracted apparatus diagram showing a GM tube, Gamma source and Lead absorbers"}
+:::
+
+::: {.practical-card}
+### Method, analysis and evaluation / 方法、分析与评价
+
+1. With no source present, measure background radiation for five minutes and calculate the average background count rate.
+2. Measure each Lead sheet at three points using Vernier calipers, then calculate the mean thickness.
+3. Place the source a fixed distance, for example $10\ \mathrm{cm}$, from the GM tube.
+4. Record the count rate for one minute and repeat each reading three times.
+5. Place the thinnest Lead sheet directly in front of the source, then repeat the measurements for increasing thicknesses.
+6. Subtract the background count rate from each measured count rate and compare the corrected count rate with Lead thickness.
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/gamma-practical-setup.png){fig-alt="Original independently extracted setup diagram for measuring Gamma absorption with Lead sheets"}
+:::
+
+**Analysis / 分析：** when the count rate falls to the background level, allowing for random variation, the Gamma radiation has been effectively absorbed.
+
+**Reliability / 可靠性：** repeat readings, use a source with a long half-life and activity well above the background level, and calculate mean values.
+
+**Systematic errors / 系统误差：** keep all runs in the same location, maintain the same source-detector distance and store other sources away from the counter.
+
+**Safety / 安全：** keep the source in a Lead-lined container when not in use, handle it with tongs, keep it pointed away from people, maximise distance and minimise handling time.
+:::
+
+## 5.17 The Random Nature of Nuclear Decay / 核衰变的随机性
+
+**Radioactive decay** is the spontaneous disintegration of an unstable nucleus to form a more stable nucleus, with emission of an Alpha, Beta or Gamma particle.
+
+Decay is both **spontaneous** and **random**:
+
+- spontaneous means the decay cannot be affected by environmental conditions such as temperature, pressure or chemical state;
+- random means the exact time at which a particular nucleus decays cannot be predicted;
+- each nucleus has a constant probability of decaying in a given time interval;
+- a large sample can still show predictable average behaviour.
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/random-decay-graph.png){fig-alt="Original independently extracted graph showing irregular count rate fluctuations caused by random nuclear decay"}
+
+The irregular fluctuations in GM tube count rate provide evidence that individual decays occur randomly.
+:::
+
+## 5.18 Equations for Nuclear Physics / 核物理方程
+
+### Activity and decay constant / 活度与衰变常数
+
+**Activity** $A$ is the average number of decays per unit time:
+
+$$
+A=-\frac{\Delta N}{\Delta t}=\lambda N.
+$$
+
+Here $N$ is the number of undecayed nuclei and $\lambda$ is the **decay constant**, the probability per second that a particular nucleus will decay. The unit of $\lambda$ is $\mathrm{s^{-1}}$ and the unit of activity is Bq.
+
+The minus sign in $-\Delta N/\Delta t$ shows that the number of undecayed nuclei decreases. For calculations, $A=\lambda N$ is normally used.
+
+If the sample mass $m$ and molar mass $M$ are known:
+
+$$
+N=\frac{m}{M}N_A,
+$$
+
+where units of $m$ and $M$ must be consistent and $N_A=6.02\times10^{23}\ \mathrm{mol^{-1}}$.
+
+### Exponential decay / 指数衰变
+
+The number of undecayed nuclei and activity decrease exponentially:
+
+$$
+N=N_0e^{-\lambda t},
+\qquad
+A=A_0e^{-\lambda t}.
+$$
+
+The curve approaches zero but never reaches zero. A larger $\lambda$ produces a steeper curve and a faster decay.
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/exponential-decay-graph.png){fig-alt="Original independently extracted graph comparing exponential decay curves for different decay constants"}
+:::
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Activity after time $t$
+
+Strontium-90 has decay constant $\lambda=0.025\ \mathrm{year^{-1}}$. Find the fraction of the initial activity remaining after $5.0$ years.
+
+**Solution / 解**
+
+$$
+\frac{A}{A_0}=e^{-\lambda t}=e^{-(0.025)(5.0)}=0.88.
+$$
+
+**Answer / 答案：** $A=0.88A_0$; the activity has decreased by about $12\%$.
+:::
+
+### Half-life / 半衰期
+
+**Half-life** $t_{1/2}$ is the time taken for half the original number of unstable nuclei to decay. Equivalently, after one half-life, the number of undecayed nuclei and the activity are both half their initial values.
+
+Starting from $N=N_0e^{-\lambda t}$:
+
+$$
+t_{1/2}=\frac{\ln 2}{\lambda}=\frac{0.693}{\lambda}.
+$$
+
+Short half-life means a larger decay constant and a faster decay.
+
+::: {.knowledge-figure}
+![](assets/notes/radioactivity-decay/half-life-graph.png){fig-alt="Original independently extracted activity-time graph showing one and two half-lives"}
+
+After one half-life, $A=A_0/2$; after two half-lives, $A=A_0/4$; after three half-lives, $A=A_0/8$.
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Half-life and decay constant
+
+Strontium-90 has a half-life of $28.0$ years. Calculate its decay constant in $\mathrm{s^{-1}}$.
+
+**Solution / 解**
+
+Convert the half-life to seconds:
+
+$$
+t_{1/2}=28.0(365)(24)(60)(60)=8.83\times10^8\ \mathrm{s}.
+$$
+
+Then
+
+$$
+\lambda=\frac{\ln2}{t_{1/2}}
+=\frac{0.693}{8.83\times10^8}
+=7.85\times10^{-10}\ \mathrm{s^{-1}}.
+$$
+
+**Answer / 答案：** $\lambda=7.85\times10^{-10}\ \mathrm{s^{-1}}$.
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Corrected count rate
+
+Why must background radiation be subtracted from a detector reading?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The detector measures both source radiation and background radiation. Subtracting the background gives the count rate due to the source only.
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Radiation comparison
+
+Which radiation is most ionising, and which is most penetrating?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Alpha is the most ionising; Gamma is the most penetrating.
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Nuclear equations
+
+What happens to $A$ and $Z$ in Alpha decay?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The nucleon number $A$ decreases by 4 and the proton number $Z$ decreases by 2.
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Randomness
+
+Can the exact time of decay of a particular nucleus be predicted?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+No. Individual decay is random, although the average behaviour of a large sample is predictable.
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Half-life
+
+If $\lambda$ doubles, what happens to the half-life?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Since $t_{1/2}=0.693/\lambda$, the half-life becomes half as large.
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Corrected count rate = measured count rate - background count rate。
+- Alpha: $A-4$, $Z-2$; Beta-minus: $A$ unchanged, $Z+1$; Beta-plus: $A$ unchanged, $Z-1$; Gamma: $A$ and $Z$ unchanged。
+- Alpha is strongly ionising and weakly penetrating; Gamma is weakly ionising and highly penetrating。
+- $A=\lambda N$，单位为 Bq；$1\ \mathrm{Bq}=1\ \mathrm{s^{-1}}$。
+- $N=N_0e^{-\lambda t}$ and $A=A_0e^{-\lambda t}$。
+- $t_{1/2}=\ln2/\lambda=0.693/\lambda$；time and $\lambda$ units must match。
+- Core Practical 15: vary Lead thickness, measure count rate, keep source-detector distance constant and subtract background。
+- Radioactive decay is spontaneous and random; it is not affected by temperature, pressure or chemical conditions。
+
+## Source note / 来源说明
+
+本页面基于：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/5. Thermodynamics, Radiation, Oscillations - Cosmology.pdf`
+
+对应其中 **Radioactivity Decay 5.13-5.18**（第 47-70 页）。页面中的 13 张插图均来自这些页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。

@@ -1,0 +1,290 @@
+---
+title: "6.1 Practical Skills: Planning"
+subtitle: "Identifying apparatus, range, resolution and measurement planning / 选择 apparatus、range、resolution 与 measurement planning"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- identify the apparatus needed to measure a physical quantity;
+- match an instrument's range and resolution to the measurement;
+- distinguish resolution from absolute uncertainty;
+- plan the measurements needed for a practical investigation;
+- explain how measurements can be combined to determine a physical quantity such as Young's modulus.
+
+::: {.study-card}
+### The big picture / 核心思路
+
+一个高质量的 practical plan 不只是列出器材名称，而是要说明：
+
+$$
+\text{quantity to measure}
+\longrightarrow
+\text{suitable apparatus}
+\longrightarrow
+\text{range and resolution}
+\longrightarrow
+\text{measurements and calculation}.
+$$
+
+选择 apparatus 时，要同时考虑 measurement 的大小、需要的 precision、instrument 的 range，以及读数带来的 uncertainty。
+
+<span class="tag">Apparatus</span>
+<span class="tag">Range</span>
+<span class="tag">Resolution</span>
+<span class="tag">Uncertainty</span>
+<span class="tag">Planning</span>
+:::
+
+## 6.1.1 Identifying Appropriate Apparatus / 选择合适的 apparatus
+
+**Apparatus** 是完成 experiment 所需要的 equipment，包括实际进行 measurement 的 instrument，也包括提供、固定或连接系统的辅助器材。计划实验时，先写出要测的 physical quantities，再为每个 quantity 选择合适的 instrument。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-planning/apparatus-overview.png){fig-alt="Original independently extracted diagram showing common physics apparatus including a micrometer, Vernier calipers, ruler, thermometer, voltmeter, ammeter and stopwatch"}
+
+常见的 apparatus 与它们测量的 quantities。
+:::
+
+| Physical quantity | Suitable apparatus | Planning point |
+|---|---|---|
+| Length / distance | metre ruler、Vernier calipers、micrometer screw gauge | 根据 object 的大小和所需 resolution 选择；小直径通常用 micrometer。 |
+| Mass | top-pan balance | 先确认 balance 的 range 能覆盖 object 的 mass。 |
+| Angle | protractor | 读取刻度时注意 line of sight 与 zero mark。 |
+| Time | stopwatch | 对短时间间隔，考虑 reaction time 以及 stopwatch 的 resolution。 |
+| Temperature | thermometer | 检查 temperature range；读数前等待 thermal equilibrium。 |
+| Potential difference | voltmeter | voltmeter 要并联在被测 component 两端。 |
+| Current | ammeter | ammeter 要串联在 circuit 中，并确认 current range。 |
+| Frequency / waveform | oscilloscope | 选择合适的 time-base、voltage scale 与 frequency range。 |
+
+### Example: measuring specific heat capacity / 测量 specific heat capacity
+
+如果要测一个 aluminium block 的 specific heat capacity，需要测量输入的 energy、block 的 mass 以及 temperature change。一个合理的 apparatus list 包括：
+
+- aluminium block with a known mass;
+- thermometer，用来测量 initial and final temperature；
+- heater and power supply；
+- voltmeter，测 potential difference；
+- ammeter，测 current；
+- stopwatch，测 heating time；
+- wires and connectors；
+- insulation，减少 thermal energy loss。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-planning/specific-heat-apparatus.png){fig-alt="Original independently extracted apparatus diagram for measuring the specific heat capacity of an aluminium block with a heater, thermometer, voltmeter and ammeter"}
+
+这个 arrangement 让 voltage、current 与 time 用于计算 electrical energy input，再结合 mass 与 temperature change 求 specific heat capacity。
+:::
+
+若 heater 的 power 近似恒定，则
+
+$$
+E=VIt,
+\qquad
+c=\frac{E}{m\Delta T}
+=\frac{VIt}{m\Delta T}.
+$$
+
+这里的 calculation 也说明了为什么 apparatus list 必须包括 voltmeter、ammeter 和 stopwatch；只列出 thermometer 与 block 并不能完成 experiment。
+
+## 6.1.2 Range and Resolution / range 与 resolution
+
+每一个 measuring instrument 都有两个重要的 specifications：
+
+- **Range**：instrument 能测量的 lowest value 到 highest value；
+- **Resolution**：instrument 能显示或区分的最小 increment。
+
+例如，一个 digital thermometer 显示 `80.13 °C`，它的 resolution 是 `0.01 °C`；显示 `42.0 °C` 的 thermometer 的 resolution 是 `0.1 °C`。前者的 resolution 更好，但这并不自动保证它的 calibration 或 accuracy 更好。
+
+| Instrument | Typical resolution | Example range |
+|---|---:|---:|
+| Metre ruler | $1\ \mathrm{mm}$ | $0$-$1\ \mathrm{m}$ |
+| Vernier calipers | $0.1\ \mathrm{mm}$ | $0$-$300\ \mathrm{mm}$ |
+| Micrometer screw gauge | $0.01\ \mathrm{mm}$ | $0$-$25\ \mathrm{mm}$ |
+| Top-pan balance | $0.01\ \mathrm{g}$ | instrument-dependent |
+| Protractor | $1^\circ$ | $0$-$180^\circ$ |
+| Stopwatch | $0.01\ \mathrm{s}$ | instrument-dependent |
+| Thermometer | $1^\circ\mathrm{C}$ | $-10^\circ\mathrm{C}$ to $110^\circ\mathrm{C}$ |
+| Voltmeter | $1\ \mathrm{mV}$-$0.1\ \mathrm{V}$ | up to the selected voltage range |
+| Ammeter | $1\ \mathrm{mA}$-$0.1\ \mathrm{A}$ | up to the selected current range |
+| Oscilloscope | $1\ \mathrm{Hz}$ | up to the selected frequency range |
+
+表中的 values 是常见的 example specifications；考试题如果给出仪器的 scale 或 display，应以题目数据为准，不能机械套用表格。
+
+### Resolution and absolute uncertainty / resolution 与 absolute uncertainty
+
+在没有额外 information 时，可以使用以下 exam convention：
+
+- 对 **digital instrument**，absolute uncertainty 通常取 ±1 resolution；
+- 对带连续刻度的 **analogue instrument**，absolute uncertainty 通常取 ±half the smallest scale division。
+
+例如：
+
+$$
+\text{digital reading}=12.4\ \mathrm{V}
+\quad\Rightarrow\quad
+V=(12.4\pm0.1)\ \mathrm{V}
+$$
+
+若 analogue ruler 的最小刻度为 $1\ \mathrm{mm}$，则单次长度读数的 uncertainty 通常为 ±$0.5\ \mathrm{mm}$。若长度由两个位置相减得到，两个端点的读数 uncertainty 需要一并考虑，除非题目明确规定其他 convention。
+
+::: {.example-card}
+### Worked example / 例题 · Comparing thermometer resolution
+
+Thermometer 1 显示 `80.13 °C`，Thermometer 2 显示 `42.0 °C`。哪一个 thermometer 有更好的 resolution？
+
+Thermometer 1 的最小 increment 是 $0.01\ ^\circ\mathrm{C}$，Thermometer 2 的最小 increment 是 $0.1\ ^\circ\mathrm{C}$。
+
+**Answer / 答案：** Thermometer 1，因为它能区分更小的 temperature change。
+:::
+
+## 6.1.3 Worked planning example: Young's modulus / Young's modulus 的 planning
+
+考虑用一根 metal wire 测定该材料的 **Young's modulus**。一个合适的 apparatus arrangement 如下：
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-planning/young-modulus-setup.png){fig-alt="Original independently extracted apparatus diagram for a Young's modulus experiment using a clamped metal wire, pulley, marker and hanging masses"}
+
+加载不同的 masses，使 wire 承受不同的 force，并测量相应的 extension。
+:::
+
+### Step 1: list the required measurements / 列出 measurements
+
+需要测量或确定：
+
+1. wire 的 diameter $d$；
+2. wire 的 original length $L$；
+3. wire 在每个 load 下的 extension $\Delta L$；
+4. hanging mass $m$，或直接测量 applied force $F$。
+
+由 diameter 求 cross-sectional area：
+
+$$
+A=\frac{\pi d^2}{4}.
+$$
+
+### Step 2: choose apparatus and justify it / 选择并解释 apparatus
+
+| Measurement | Suitable apparatus | Why it is suitable |
+|---|---|---|
+| Wire diameter $d$ | micrometer screw gauge | wire 很细，需要较好的 resolution；可在不同位置、不同方向测量。 |
+| Original length $L$ | metre ruler or tape measure | wire 的长度较大，ruler 的 range 足够。 |
+| Small extension $\Delta L$ | travelling microscope | 能测量很小的 change in length，减少相对 uncertainty。 |
+| Mass $m$ | top-pan balance | 直接测量 load 的 mass。 |
+| Force $F$ | Newton-meter，或用 $F=mg$ | 直接读 force，或由已知 mass 计算 weight。 |
+
+选择时要写出 **apparatus + reason**，例如 “a micrometer screw gauge because the wire has a small diameter and a higher resolution is required”。仅写 “use a ruler” 通常不足以获得 planning 的完整分数。
+
+### Step 3: connect measurements to the model / 从 measurements 得到 Young's modulus
+
+Tensile stress 与 tensile strain 分别为
+
+$$
+\text{stress}=\frac{F}{A},
+\qquad
+\text{strain}=\frac{\Delta L}{L}.
+$$
+
+因此
+
+$$
+E=\frac{\text{stress}}{\text{strain}}
+=\frac{F/A}{\Delta L/L}
+=\frac{FL}{A\Delta L}.
+$$
+
+也可以绘制 **stress-strain graph**。在 elastic、linear region 中，Young's modulus 等于 graph 的 gradient。如果绘制 $F$ against $\Delta L$，则
+
+$$
+E=\text{gradient}\times\frac{L}{A}.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-planning/young-modulus-formula.png){fig-alt="Original independently extracted formula diagram linking Young's modulus to stress, strain, force, wire length, extension and cross-sectional area"}
+
+公式中的每一个 symbol 都对应一个需要测量或计算的 quantity；这正是 planning answer 必须先列 measurements 的原因。
+:::
+
+### A strong planning answer / 高分 planning answer 的结构
+
+遇到 “describe how to determine …” 时，可以按以下顺序作答：
+
+1. 写出要测的 quantities，以及每个 quantity 的 apparatus；
+2. 为关键 apparatus 说明 range、resolution 或选择理由；
+3. 说明如何改变 independent variable，并记录 dependent variable；
+4. 说明如何重复 readings、计算平均值并绘制 graph；
+5. 写出连接 measurements 与目标 quantity 的 equation；
+6. 提及固定 apparatus、避免超过 safe operating range，并减少 parallax 或 reaction-time error。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Apparatus
+
+Which instrument is most suitable for measuring the diameter of a thin metal wire?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+A **micrometer screw gauge**，因为 thin wire 需要较高的 resolution；若题目给出不同 specifications，还要检查 range 是否覆盖 wire diameter。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Range
+
+What does the range of an instrument describe?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+它描述 instrument 能测量的 lowest value 到 highest value。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Resolution
+
+Which has the better resolution: a display reading `3.42 V` or `3.4 V`?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+显示 `3.42 V` 的 instrument，resolution 为 $0.01\ \mathrm{V}$；显示 `3.4 V` 的 instrument，resolution 为 $0.1\ \mathrm{V}$。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Young's modulus
+
+For a wire experiment, why must the diameter be measured carefully?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+因为 $A=\pi d^2/4$，diameter 的 uncertainty 会影响 cross-sectional area，并进一步影响 $E=FL/(A\Delta L)$。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Planning quality
+
+Why is an apparatus list alone not a complete practical plan?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+完整 plan 还必须说明要测哪些 quantities、如何改变 variables、如何记录 readings，以及如何用 equation 或 graph 得到最终结果。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- 先列出 **quantities to measure**，再选择对应的 apparatus。
+- 用 apparatus 的 **range** 覆盖 expected value，用 **resolution** 控制 measurement uncertainty。
+- Digital instrument 常用 ±1 resolution；analogue instrument 常用 ±half the smallest division，除非题目另有说明。
+- 写出 apparatus 的选择理由：size、range、resolution、sensitivity 或减少 relative uncertainty。
+- Young's modulus：$A=\pi d^2/4$，$E=FL/(A\Delta L)$；stress-strain graph 的 linear-region gradient 等于 $E$。
+- Planning answer 要包括 measurements、apparatus、variables、repeated readings、graph / calculation 与 safety。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页依据 `6. Practical Skills in Physics II.pdf` 中 **Practical Skills II: Planning** 的 `6.1 Identifying Appropriate Apparatus`（PDF pp. 2-6）整理。页面中的 4 张 apparatus / formula 图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。
+:::

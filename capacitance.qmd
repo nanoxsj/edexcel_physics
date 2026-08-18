@@ -1,0 +1,391 @@
+---
+title: "4.4 Capacitance"
+subtitle: "Charge storage, energy, charge-discharge curves, time constant and Core Practical 11 / 电荷储存、能量、充放电曲线、时间常数与核心实验 11"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- 定义 **Capacitance**，并使用 $C=Q/V$；
+- 解释 parallel-plate capacitor 如何 store charge 和 electrical energy；
+- 使用 $W=\frac12QV=\frac12CV^2=\frac{Q^2}{2C}$；
+- 解释 charging 和 discharging 时 current、charge、potential difference 的变化；
+- 使用 **Time Constant** $\tau=RC$；
+- 使用 $Q=Q_0e^{-t/RC}$、$V=V_0e^{-t/RC}$ 和 $I=I_0e^{-t/RC}$；
+- 通过 $\ln V$ against $t$ graph 求 capacitance，并评价 Core Practical 11。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+**Capacitor** 是一种储存 charge 和 electrical energy 的 device。它通常由两个 conductive plates 构成，中间有 dielectric insulator。给 capacitor 接上 power supply 后，电子被推到一块 plate，同时从另一块 plate 被移走，形成 equal and opposite charges 和 potential difference。
+
+Capacitance 描述 capacitor 在每 unit potential difference 下能够储存多少 charge；charging/discharging 的快慢由 resistor 与 capacitor 共同决定。
+
+<span class="tag">Capacitance</span>
+<span class="tag">Charge storage</span>
+<span class="tag">Energy stored</span>
+<span class="tag">Time constant</span>
+<span class="tag">Exponential decay</span>
+:::
+
+## 4.20 Capacitance / 电容
+
+::: {.formula-panel}
+### Definition and units / 定义与单位
+
+**Capacitance** 是 capacitor 储存的 charge 与 plates 间 potential difference 的 ratio：
+
+$$C=\frac{Q}{V}.$$
+
+因此
+
+$$Q=CV.$$
+
+其中 $C$ 的 unit 是 **farad**：
+
+$$1\ \mathrm{F}=1\ \mathrm{C\,V^{-1}}.$$
+
+实际 capacitor 很少使用 Farad 的完整量级，常见 prefixes 包括 $\mu\mathrm{F}$、$\mathrm{nF}$ 和 $\mathrm{pF}$。
+
+对于 parallel-plate capacitor，$Q$ 指每块 plate 上 charge 的 magnitude，不是“整个 capacitor 的 net charge”。两块 plates 的 charges 大小相等、sign 相反。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/capacitance/capacitor-symbol.png){fig-alt="Original independently extracted circuit symbol for a capacitor"}
+
+Circuit diagram 中，capacitor symbol 是两条 parallel lines；有 polarity 的 capacitor 还可能标出 positive terminal。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/capacitance/capacitor-energy-storage.png){fig-alt="Original independently extracted diagram showing electron movement and charge storage in a capacitor"}
+
+Charging 时，power supply 对 electrons 做 work；一块 plate 变成 positive，另一块 plate 变成 negative，energy 以 electric potential energy 的形式储存。
+:::
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Charge stored
+
+一个 parallel-plate capacitor 的 capacitance 为 $1.0\ \mathrm{nF}$，连接到 $0.30\ \mathrm{kV}$ power supply。求每块 plate 上 charge 的 magnitude。
+
+**Solution / 解**
+
+$$C=1.0\times10^{-9}\ \mathrm{F},\qquad V=0.30\times10^3\ \mathrm{V}.$$
+
+$$Q=CV=(1.0\times10^{-9})(0.30\times10^3)
+=3.0\times10^{-7}\ \mathrm{C}=300\ \mathrm{nC}.$$
+
+**Answer / 答案：** $Q=300\ \mathrm{nC}$。
+:::
+
+## 4.21 Energy stored by a Capacitor / 电容器储存的能量
+
+::: {.formula-panel}
+### Work done during charging / 充电过程中的功
+
+Charging capacitor 时，potential difference 会随 charge 增加。$V-Q$ graph 的 area 表示 power supply 对 capacitor 做的 work，也就是 capacitor 储存的 electrical energy：
+
+$$W=\frac12QV.$$
+
+结合 $Q=CV$，可以得到三种 equivalent forms：
+
+$$W=\frac12QV=\frac12CV^2=\frac{Q^2}{2C}.$$
+
+不要漏掉 factor $\frac12$；它来自 $V-Q$ graph 下的 triangle area，而不是 rectangle area。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/capacitance/charge-potential-graph.png){fig-alt="Original independently extracted graph showing energy stored as the area under a potential difference-charge graph"}
+
+在 **potential difference-charge graph** 中，gradient 给出 capacitance $C$，triangle area 给出 energy stored $W$。
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Change in stored energy
+
+一个 capacitor 的 capacitance 为 $1500\ \mu\mathrm{F}$，potential difference 从 $10\ \mathrm{V}$ 增加到 $30\ \mathrm{V}$。求 energy stored 的 change。
+
+**Solution / 解**
+
+$$\Delta W=\frac12C(V_2^2-V_1^2).$$
+
+$$\Delta W=\frac12(1500\times10^{-6})(30^2-10^2)
+=0.60\ \mathrm{J}.$$
+
+**Answer / 答案：** energy 增加 $0.60\ \mathrm{J}$。
+:::
+
+## 4.22 Charge and Discharge Curves / 充放电曲线
+
+::: {.knowledge-figure}
+![](assets/notes/capacitance/charging-plates.png){fig-alt="Original independently extracted diagram showing charging of a parallel-plate capacitor"}
+
+Charging 时 electrons gradually accumulate；随着 negative plate 越来越 negative，repulsion 增强，继续推入 electrons 所需的 work 增大。
+:::
+
+::: {.study-card}
+### Charging curves / 充电曲线
+
+一个 initially uncharged capacitor 通过 resistor 连接到 battery 时：
+
+- 起始时 capacitor p.d. 为 zero，charging current 最大；
+- charge $Q$ 与 p.d. $V$ 从 zero 开始，上升并渐近到 maximum value；
+- current $I$ 从 initial maximum 开始 exponential decay，最终趋近 zero；
+- 充电结束时，capacitor p.d. 等于 power supply p.d.，steady-state current 为 zero。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/capacitance/charging-curves.png){fig-alt="Original independently extracted charging curves for current, potential difference and charge"}
+
+Charging 时 current 是 exponential decay；potential difference 和 charge 是从 zero 向 maximum value 上升的 exponential curves。
+:::
+
+::: {.study-card}
+### Discharging curves / 放电曲线
+
+把 fully charged capacitor 与 power supply 断开，并通过 resistor 形成 closed circuit：
+
+- charge 从 negative plate 流回 positive side；
+- current、p.d. 和 stored charge 都随 time exponential decay；
+- current direction 与 charging 时相反；
+- resistance 越大，discharge 越慢；resistance 越小，discharge 越快。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/capacitance/charge-discharge-switch.png){fig-alt="Original independently extracted switch circuit for charging and discharging a capacitor"}
+
+Switch 接到 charging terminal 时由 battery charge；接到 discharge terminal 时，capacitor 通过 resistor 放电。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/capacitance/discharge-curves.png){fig-alt="Original independently extracted exponential discharge curves for current, potential difference and charge"}
+
+Discharging 时 $I$、$V$、$Q$ 都是 exponential decay curves，且 initial gradient 最大，之后 gradient 的 magnitude 逐渐变小。
+:::
+
+## 4.23 Time Constant / 时间常数
+
+::: {.formula-panel}
+### Definition and meaning / 定义与意义
+
+RC circuit 的 **Time Constant** 为
+
+$$\tau=RC,$$
+
+其中 $R$ 是 resistance，$C$ 是 capacitance，$\tau$ 的 unit 是 seconds。
+
+对于 discharging capacitor，经过一个 time constant 后：
+
+$$Q=0.37Q_0,\qquad V=0.37V_0,\qquad I=0.37I_0.$$
+
+对于 charging capacitor，经过一个 time constant 后，charge 与 p.d. 达到 maximum value 的 $63\%$：
+
+$$Q=0.63Q_{\mathrm{max}},\qquad V=0.63V_{\mathrm{max}}.$$
+
+$37\%=1/e$，而 $63\%=1-1/e$。Time constant 越大，charging 或 discharging 越慢。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/capacitance/time-constant.png){fig-alt="Original independently extracted graph showing the time constant on charging and discharging curves"}
+
+图中 charging curve 在 $0.63V_{\mathrm{max}}$ 处和 discharging curve 在 $0.37V_0$ 处对应同一个 time constant $\tau$。
+:::
+
+::: {.example-card}
+### Worked example 3 / 例题 3 · Finding resistance from the time constant
+
+一个 $7.0\ \mathrm{nF}$ capacitor 的 discharge time constant 为 $5.6\times10^{-3}\ \mathrm{s}$。求 resistor resistance。
+
+**Solution / 解**
+
+$$R=\frac{\tau}{C}
+=\frac{5.6\times10^{-3}}{7.0\times10^{-9}}
+=8.0\times10^5\ \Omega.$$
+
+**Answer / 答案：** $R=800\ \mathrm{k\Omega}$。
+:::
+
+## 4.24 Core Practical 11 / 核心实验 11 · Investigating Capacitor Charge and Discharge
+
+::: {.knowledge-figure}
+![](assets/notes/capacitance/practical-circuit.png){fig-alt="Original independently extracted circuit diagram for the capacitor charging and discharging practical"}
+
+实验使用 battery pack、capacitor、resistor、voltmeter 和 switch，记录 capacitor p.d. 随 time 的变化。
+:::
+
+::: {.practical-card}
+### Aim, variables and method / 实验目的、变量与方法
+
+实验目标是由 discharge data 求 capacitor 的 capacitance。
+
+| Quantity | Role |
+|---|---|
+| Time $t$ | independent variable |
+| Potential difference $V$ | dependent variable |
+| Resistance $R$、current、apparatus | control variables |
+
+基本流程：
+
+1. 按 circuit diagram 连接 apparatus，先确保 switch 不接通。
+2. 使用已知 battery voltage（例如 $10\ \mathrm{V}$）给 capacitor fully charge。
+3. 把 switch 转到 discharge position，让 capacitor 通过 known resistor 放电。
+4. 每隔固定 time interval 读取 voltmeter，直到 p.d. 接近 $0\ \mathrm{V}$。
+5. 记录至少 8-10 组 readings，重复实验并检查 anomalous results。
+
+安全：capacitor 在 power supply 移除后仍可能 retain charge；实验结束时要安全 discharge。不要让 wires short circuit，也不要让 liquids 接触 electronic equipment。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/capacitance/results-table.png){fig-alt="Original independently extracted results table for a capacitor discharge experiment"}
+
+Results table 至少应包含 time $t$、potential difference $V$；后续计算可加入 $\ln(V)$ 一列。
+:::
+
+::: {.formula-panel}
+### Linearising the discharge equation / 线性化放电方程
+
+Discharging capacitor 的 p.d. equation：
+
+$$V=V_0e^{-t/RC}.$$
+
+两边取 natural logarithm：
+
+$$\ln V=-\frac{1}{RC}t+\ln V_0.$$
+
+这符合 $y=mx+c$：
+
+| Straight-line quantity | Capacitor quantity |
+|---|---|
+| $y$ | $\ln V$ |
+| $x$ | $t$ |
+| gradient $m$ | $-1/(RC)$ |
+| intercept $c$ | $\ln V_0$ |
+
+Plot $\ln V$ against $t$，draw line of best fit。若 gradient 为 $m$，则
+
+$$C=-\frac{1}{Rm}.$$
+
+Gradient 必须是 negative；gradient 的 magnitude 越大，discharge 越快。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/capacitance/lnv-analysis-graph.png){fig-alt="Original independently extracted straight-line graph of ln V against time for capacitor discharge"}
+
+如果 $\ln V$ against $t$ 接近 straight line，说明 exponential discharge model 合理；gradient 给出 $-1/(RC)$。
+:::
+
+::: {.study-card}
+### Evaluation / 实验评价
+
+- 使用 large resistance 使 discharge 足够慢，便于准确读取 fixed time intervals。
+- Digital voltmeter 要等 reading settle；analogue voltmeter 要避免 parallax error。
+- 确认 voltmeter zero reading，检查 wires 和 connections。
+- 使用 datalogger 可以减少 stopwatch reaction time error。
+- 通过 line of best fit 计算 gradient，避免只使用两组 readings。
+- 由 gradient 得到 capacitance 后，与 labelled value 比较 relative percentage error。
+:::
+
+## Exponential Discharge / 指数放电
+
+::: {.formula-panel}
+### Charge, potential difference and current
+
+Charge：
+
+$$Q=Q_0e^{-t/RC}.$$
+
+Potential difference：
+
+$$V=V_0e^{-t/RC}.$$
+
+Current：
+
+$$I=I_0e^{-t/RC},\qquad I_0=\frac{V_0}{R}.$$
+
+三个 quantities 使用相同的 time constant $RC$；它们的 initial values 不同，但 decay shape 相同。
+:::
+
+::: {.example-card}
+### Worked example 4 / 例题 4 · Discharge current
+
+一个 $10\ \mathrm{mF}$ capacitor 由 $12\ \mathrm{V}$ supply fully charge，随后通过 $1.0\ \mathrm{k\Omega}$ resistor 放电。求 $t=5.0\ \mathrm{s}$ 时的 discharge current。
+
+**Solution / 解**
+
+$$C=0.010\ \mathrm{F},\qquad R=1000\ \Omega,\qquad \tau=RC=10\ \mathrm{s}.$$
+
+Initial current magnitude：
+
+$$I_0=\frac{V_0}{R}=\frac{12}{1000}=0.012\ \mathrm{A}.$$
+
+$$I=I_0e^{-t/RC}=0.012e^{-5/10}=7.3\times10^{-3}\ \mathrm{A}.$$
+
+**Answer / 答案：** current magnitude 为 $7.3\ \mathrm{mA}$，direction 与 charging current 相反。
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Capacitance
+
+一个 $5.0\ \mu\mathrm{F}$ capacitor 两端 p.d. 为 $12\ \mathrm{V}$。求 stored charge。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$Q=CV=(5.0\times10^{-6})(12)=6.0\times10^{-5}\ \mathrm{C}=60\ \mu\mathrm{C}.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Energy
+
+为什么 capacitor 的 stored energy 不是 $QV$，而是 $\frac12QV$？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Charging 过程中 p.d. 从 zero 逐渐升高到 $V$，所以 $V-Q$ graph 下是 triangle，area 为 $\frac12QV$。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Time constant
+
+一个 discharging capacitor 初始 p.d. 为 $10\ \mathrm{V}$。一个 time constant 后 p.d. 约为多少？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$V=0.37V_0=0.37(10)=3.7\ \mathrm{V}.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Linear graph
+
+在 $\ln V$ against $t$ graph 中，gradient 为 $-0.025\ \mathrm{s^{-1}}$，resistance 为 $40\ \mathrm{k\Omega}$。求 capacitance。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$C=-\frac{1}{Rm}=-\frac{1}{(4.0\times10^4)(-0.025)}=1.0\times10^{-3}\ \mathrm{F}=1.0\ \mathrm{mF}.$$
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- $C=Q/V$；charge 是每块 plate 上 charge 的 magnitude。
+- Stored energy 使用 $\frac12QV=\frac12CV^2=Q^2/(2C)$。
+- Charging：$I$ decay，$Q$ 与 $V$ rise；discharging：$I$、$Q$、$V$ 全部 decay。
+- $\tau=RC$；charging 到 $63\%$，discharging 降到 $37\%$。
+- Exponential equations 中的 time 必须使用 seconds，$R$ 使用 ohms，$C$ 使用 farads。
+- $\ln V$ against $t$ 的 gradient 是 $-1/(RC)$，因此 gradient 必须为 negative。
+- 实验中先 fully charge，再通过 known resistor discharge，并记录 $V$ 随 $t$ 的变化。
+- Capacitor 即使断开 power supply 仍可能 retain charge，实验后要安全 discharge。
+
+## Source note / 来源说明
+
+::: {.source-card}
+本页面基于本地 Edexcel revision note 的 **Capacitance 4.20-4.24** 部分：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/4. Further Mechanics, Fields - Particles.pdf`
+
+页面中的 11 张插图均来自该 PDF 第 64-88 页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。
+:::

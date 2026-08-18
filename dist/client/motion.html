@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>1.1 Motion – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./force-and-momentum.html" rel="next">
+<link href="./index.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./motion.html">1.1 Motion</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">学习首页</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">1.1 Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./force-and-momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Force &amp; Momentum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./moments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Moments</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-energy-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Work, Energy &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./density-upthrust-viscous-drag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.5 Density, Upthrust &amp; Viscous Drag</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./stretching-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.6 Stretching Materials</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./transverse-longitudinal-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Transverse &amp; Longitudinal Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./interference-stationary-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Interference &amp; Stationary Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refraction-reflection-polarisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Refraction, Reflection &amp; Polarisation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./waves-electrons-photons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.4 Waves, Electrons &amp; Photons</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./photoelectric-atomic-spectra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./current-potential-resistance-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.6 Current, Potential Difference, Resistance &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resistance-resistivity-potential-dividers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./emf-modelling-resistance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.8 E.M.F &amp; Modelling Resistance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cosmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.10 Cosmology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Practical Skills: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Practical Skills: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Practical Skills: Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-big-picture-核心思路" id="toc-the-big-picture-核心思路" class="nav-link" data-scroll-target="#the-big-picture-核心思路">The big picture / 核心思路</a></li>
+  </ul></li>
+  <li><a href="#equations-of-motion-equations-of-motion" id="toc-equations-of-motion-equations-of-motion" class="nav-link" data-scroll-target="#equations-of-motion-equations-of-motion">1.1.1 Equations of motion / equations of motion</a>
+  <ul class="collapse">
+  <li><a href="#sign-convention-sign-convention" id="toc-sign-convention-sign-convention" class="nav-link" data-scroll-target="#sign-convention-sign-convention">Sign convention / sign convention</a></li>
+  <li><a href="#worked-example-例题-braking-distance" id="toc-worked-example-例题-braking-distance" class="nav-link" data-scroll-target="#worked-example-例题-braking-distance">Worked example / 例题 · Braking distance</a></li>
+  <li><a href="#average-and-instantaneous-quantities-average-与-instantaneous-quantities" id="toc-average-and-instantaneous-quantities-average-与-instantaneous-quantities" class="nav-link" data-scroll-target="#average-and-instantaneous-quantities-average-与-instantaneous-quantities">Average and instantaneous quantities / average 与 instantaneous quantities</a></li>
+  </ul></li>
+  <li><a href="#motion-graphs-motion-graphs" id="toc-motion-graphs-motion-graphs" class="nav-link" data-scroll-target="#motion-graphs-motion-graphs">1.1.2 Motion graphs / motion graphs</a>
+  <ul class="collapse">
+  <li><a href="#displacement-time-graph-displacement-time-graph" id="toc-displacement-time-graph-displacement-time-graph" class="nav-link" data-scroll-target="#displacement-time-graph-displacement-time-graph">Displacement-time graph / displacement-time graph</a></li>
+  <li><a href="#velocity-time-graph-velocity-time-graph" id="toc-velocity-time-graph-velocity-time-graph" class="nav-link" data-scroll-target="#velocity-time-graph-velocity-time-graph">Velocity-time graph / velocity-time graph</a></li>
+  <li><a href="#acceleration-time-graph-acceleration-time-graph" id="toc-acceleration-time-graph-acceleration-time-graph" class="nav-link" data-scroll-target="#acceleration-time-graph-acceleration-time-graph">Acceleration-time graph / acceleration-time graph</a></li>
+  </ul></li>
+  <li><a href="#slope-and-area-of-motion-graphs-graph-的-slope-与-area" id="toc-slope-and-area-of-motion-graphs-graph-的-slope-与-area" class="nav-link" data-scroll-target="#slope-and-area-of-motion-graphs-graph-的-slope-与-area">1.1.3 Slope and area of motion graphs / graph 的 slope 与 area</a>
+  <ul class="collapse">
+  <li><a href="#worked-example-例题-velocity-time-area" id="toc-worked-example-例题-velocity-time-area" class="nav-link" data-scroll-target="#worked-example-例题-velocity-time-area">Worked example / 例题 · Velocity-time area</a></li>
+  </ul></li>
+  <li><a href="#scalars-and-vectors-scalars-与-vectors" id="toc-scalars-and-vectors-scalars-与-vectors" class="nav-link" data-scroll-target="#scalars-and-vectors-scalars-与-vectors">1.1.4 Scalars and vectors / scalars 与 vectors</a></li>
+  <li><a href="#resolving-vectors-resolving-vectors" id="toc-resolving-vectors-resolving-vectors" class="nav-link" data-scroll-target="#resolving-vectors-resolving-vectors">1.1.5 Resolving vectors / resolving vectors</a>
+  <ul class="collapse">
+  <li><a href="#worked-example-例题-resolving-a-force" id="toc-worked-example-例题-resolving-a-force" class="nav-link" data-scroll-target="#worked-example-例题-resolving-a-force">Worked example / 例题 · Resolving a force</a></li>
+  </ul></li>
+  <li><a href="#adding-vectors-adding-vectors" id="toc-adding-vectors-adding-vectors" class="nav-link" data-scroll-target="#adding-vectors-adding-vectors">1.1.6 Adding vectors / adding vectors</a>
+  <ul class="collapse">
+  <li><a href="#head-to-tail-method-head-to-tail-method" id="toc-head-to-tail-method-head-to-tail-method" class="nav-link" data-scroll-target="#head-to-tail-method-head-to-tail-method">Head-to-tail method / head-to-tail method</a></li>
+  <li><a href="#components-method-components-method" id="toc-components-method-components-method" class="nav-link" data-scroll-target="#components-method-components-method">Components method / components method</a></li>
+  <li><a href="#worked-example-例题-adding-perpendicular-vectors" id="toc-worked-example-例题-adding-perpendicular-vectors" class="nav-link" data-scroll-target="#worked-example-例题-adding-perpendicular-vectors">Worked example / 例题 · Adding perpendicular vectors</a></li>
+  </ul></li>
+  <li><a href="#components-of-velocity-and-projectile-motion-velocity-components-与-projectile-motion" id="toc-components-of-velocity-and-projectile-motion-velocity-components-与-projectile-motion" class="nav-link" data-scroll-target="#components-of-velocity-and-projectile-motion-velocity-components-与-projectile-motion">1.1.7 Components of velocity and projectile motion / velocity components 与 projectile motion</a>
+  <ul class="collapse">
+  <li><a href="#horizontal-motion" id="toc-horizontal-motion" class="nav-link" data-scroll-target="#horizontal-motion">Horizontal motion</a></li>
+  <li><a href="#vertical-motion" id="toc-vertical-motion" class="nav-link" data-scroll-target="#vertical-motion">Vertical motion</a></li>
+  </ul></li>
+  <li><a href="#free-body-force-diagrams-free-body-force-diagrams" id="toc-free-body-force-diagrams-free-body-force-diagrams" class="nav-link" data-scroll-target="#free-body-force-diagrams-free-body-force-diagrams">1.1.8 Free-body force diagrams / free-body force diagrams</a></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#check-1-检查-1-suvat" id="toc-check-1-检查-1-suvat" class="nav-link" data-scroll-target="#check-1-检查-1-suvat">Check 1 / 检查 1 · SUVAT</a></li>
+  <li><a href="#check-2-检查-2-graph-gradient" id="toc-check-2-检查-2-graph-gradient" class="nav-link" data-scroll-target="#check-2-检查-2-graph-gradient">Check 2 / 检查 2 · Graph gradient</a></li>
+  <li><a href="#check-3-检查-3-graph-area" id="toc-check-3-检查-3-graph-area" class="nav-link" data-scroll-target="#check-3-检查-3-graph-area">Check 3 / 检查 3 · Graph area</a></li>
+  <li><a href="#check-4-检查-4-scalars-and-vectors" id="toc-check-4-检查-4-scalars-and-vectors" class="nav-link" data-scroll-target="#check-4-检查-4-scalars-and-vectors">Check 4 / 检查 4 · Scalars and vectors</a></li>
+  <li><a href="#check-5-检查-5-components" id="toc-check-5-检查-5-components" class="nav-link" data-scroll-target="#check-5-检查-5-components">Check 5 / 检查 5 · Components</a></li>
+  <li><a href="#check-6-检查-6-projectile-motion" id="toc-check-6-检查-6-projectile-motion" class="nav-link" data-scroll-target="#check-6-检查-6-projectile-motion">Check 6 / 检查 6 · Projectile motion</a></li>
+  <li><a href="#check-7-检查-7-force-diagram" id="toc-check-7-检查-7-force-diagram" class="nav-link" data-scroll-target="#check-7-检查-7-force-diagram">Check 7 / 检查 7 · Force diagram</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试清单" id="toc-exam-checklist-考试清单" class="nav-link" data-scroll-target="#exam-checklist-考试清单">Exam checklist / 考试清单</a>
+  <ul class="collapse">
+  <li><a href="#source-note-来源说明" id="toc-source-note-来源说明" class="nav-link" data-scroll-target="#source-note-来源说明">Source note / 来源说明</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">1.1 Motion</h1>
+<p class="subtitle lead">Equations of motion, graphs, vectors, projectiles and force diagrams / equations of motion、graphs、vectors、projectiles 与 force diagrams</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>use the equations of motion for constant acceleration;</li>
+<li>interpret displacement-time、velocity-time and acceleration-time graphs;</li>
+<li>distinguish scalar quantities from vector quantities;</li>
+<li>resolve and add vectors using components;</li>
+<li>analyse projectile motion by separating horizontal and vertical components;</li>
+<li>draw and interpret free-body force diagrams。</li>
+</ul>
+<section id="the-big-picture-核心思路" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-big-picture-核心思路">The big picture / 核心思路</h3>
+<p>Motion problems usually become easier when they are separated into three layers：</p>
+<p><span class="math display">\[
+\text{describe motion}
+\rightarrow
+\text{choose a graph or equation}
+\rightarrow
+\text{resolve vectors and apply signs}.
+\]</span></p>
+<p>先判断题目给出的 quantities 是 displacement、distance、velocity、speed 还是 acceleration，再决定使用 SUVAT、graph gradient/area，或 vector components。</p>
+<p><span class="tag">SUVAT</span> <span class="tag">Motion Graphs</span> <span class="tag">Vectors</span> <span class="tag">Projectiles</span> <span class="tag">Free-body Diagrams</span></p>
+</section>
+</section>
+<section id="equations-of-motion-equations-of-motion" class="level2">
+<h2 class="anchored" data-anchor-id="equations-of-motion-equations-of-motion">1.1.1 Equations of motion / equations of motion</h2>
+<p>对于 <strong>constant acceleration</strong>，五个常用 quantities 是：</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Symbol</th>
+<th>Meaning</th>
+<th>SI unit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(s\)</span></td>
+<td>displacement</td>
+<td>m</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(u\)</span></td>
+<td>initial velocity</td>
+<td>m s<span class="math inline">\(^{-1}\)</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(v\)</span></td>
+<td>final velocity</td>
+<td>m s<span class="math inline">\(^{-1}\)</span></td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(a\)</span></td>
+<td>acceleration</td>
+<td>m s<span class="math inline">\(^{-2}\)</span></td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">\(t\)</span></td>
+<td>time</td>
+<td>s</td>
+</tr>
+</tbody>
+</table>
+<p>常用的 SUVAT equations：</p>
+<p><span class="math display">\[
+v=u+at
+\]</span></p>
+<p><span class="math display">\[
+s=ut+\frac{1}{2}at^2
+\]</span></p>
+<p><span class="math display">\[
+v^2=u^2+2as
+\]</span></p>
+<p><span class="math display">\[
+s=\frac{u+v}{2}t
+\]</span></p>
+<p>选择 equation 的方法是找出题目给出的三个 quantities，并选择不包含未知量以外其他 quantities 的 equation。所有 symbols 必须使用同一个 sign convention。</p>
+<section id="sign-convention-sign-convention" class="level3">
+<h3 class="anchored" data-anchor-id="sign-convention-sign-convention">Sign convention / sign convention</h3>
+<p>先规定正方向，再保持一致：</p>
+<ul>
+<li>向右或向上可定义为 positive；</li>
+<li>相反方向的 velocity、displacement 或 acceleration 写成 negative；</li>
+<li>减速并不意味着 acceleration 一定是负，关键是 acceleration 与 chosen positive direction 的关系；</li>
+<li>equation 中的 <span class="math inline">\(s\)</span> 是 displacement，不是 total distance。</li>
+</ul>
+</section>
+<section id="worked-example-例题-braking-distance" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-例题-braking-distance">Worked example / 例题 · Braking distance</h3>
+<p>一辆 car 以 <span class="math inline">\(u=40\ \mathrm{m\,s^{-1}}\)</span> 行驶，匀减速至静止，<span class="math inline">\(a=-2.0\ \mathrm{m\,s^{-2}}\)</span>。求 braking distance。</p>
+<p>已知 <span class="math inline">\(u\)</span>、<span class="math inline">\(v=0\)</span> 与 <span class="math inline">\(a\)</span>，没有 <span class="math inline">\(t\)</span>，使用</p>
+<p><span class="math display">\[
+v^2=u^2+2as.
+\]</span></p>
+<p><span class="math display">\[
+0^2=40^2+2(-2.0)s
+\quad\Rightarrow\quad
+s=400\ \mathrm{m}.
+\]</span></p>
+<p><strong>Answer / 答案：</strong> braking distance 为 <span class="math inline">\(400\ \mathrm{m}\)</span>。</p>
+</section>
+<section id="average-and-instantaneous-quantities-average-与-instantaneous-quantities" class="level3">
+<h3 class="anchored" data-anchor-id="average-and-instantaneous-quantities-average-与-instantaneous-quantities">Average and instantaneous quantities / average 与 instantaneous quantities</h3>
+<p><span class="math display">\[
+\text{average velocity}=\frac{\text{displacement}}{\text{time}},
+\qquad
+\text{average speed}=\frac{\text{distance}}{\text{time}}.
+\]</span></p>
+<p>当 time interval 趋近于 zero 时，average velocity 趋近于 <strong>instantaneous velocity</strong>。在 graph 上，instantaneous velocity 是 displacement-time curve 在该点的 tangent gradient。</p>
+</section>
+</section>
+<section id="motion-graphs-motion-graphs" class="level2">
+<h2 class="anchored" data-anchor-id="motion-graphs-motion-graphs">1.1.2 Motion graphs / motion graphs</h2>
+<section id="displacement-time-graph-displacement-time-graph" class="level3">
+<h3 class="anchored" data-anchor-id="displacement-time-graph-displacement-time-graph">Displacement-time graph / displacement-time graph</h3>
+<p>displacement-time graph 的 gradient 是 velocity：</p>
+<p><span class="math display">\[
+v=\frac{\Delta s}{\Delta t}.
+\]</span></p>
+<ul>
+<li>horizontal line：stationary；</li>
+<li>straight line with positive gradient：constant positive velocity；</li>
+<li>straight line with negative gradient：constant negative velocity；</li>
+<li>curve：velocity changing；</li>
+<li>gradient 越陡，speed 越大。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/motion/motion-graph-types.png" class="img-fluid" alt="Original independently extracted diagram showing displacement-time graphs for constant velocity, increasing velocity and increasing acceleration"></p>
+<p><img src="assets/notes/motion/displacement-time-worked.png" class="img-fluid" alt="Original independently extracted worked displacement-time graph showing how gradient represents velocity"></p>
+<p>对 displacement-time graph，读 tangent 的 gradient，而不是曲线下的 area。</p>
+</div>
+</section>
+<section id="velocity-time-graph-velocity-time-graph" class="level3">
+<h3 class="anchored" data-anchor-id="velocity-time-graph-velocity-time-graph">Velocity-time graph / velocity-time graph</h3>
+<p>velocity-time graph 的 gradient 是 acceleration：</p>
+<p><span class="math display">\[
+a=\frac{\Delta v}{\Delta t}.
+\]</span></p>
+<p>velocity-time graph 下方的 signed area 是 displacement：</p>
+<p><span class="math display">\[
+s=\int v\,dt.
+\]</span></p>
+<ul>
+<li>horizontal line：constant velocity；</li>
+<li>positive gradient：positive acceleration；</li>
+<li>negative gradient：negative acceleration；</li>
+<li>graph 在 time axis 下方：velocity 为 negative；</li>
+<li>axis 上方和下方的 areas 需要按 sign convention 相加。</li>
+</ul>
+</section>
+<section id="acceleration-time-graph-acceleration-time-graph" class="level3">
+<h3 class="anchored" data-anchor-id="acceleration-time-graph-acceleration-time-graph">Acceleration-time graph / acceleration-time graph</h3>
+<p>acceleration-time graph 下方的 signed area 是 change in velocity：</p>
+<p><span class="math display">\[
+\Delta v=\int a\,dt.
+\]</span></p>
+<p>如果 acceleration 为 constant，graph 是 horizontal line；若 graph 在 time axis 下方，velocity change 为 negative。</p>
+</section>
+</section>
+<section id="slope-and-area-of-motion-graphs-graph-的-slope-与-area" class="level2">
+<h2 class="anchored" data-anchor-id="slope-and-area-of-motion-graphs-graph-的-slope-与-area">1.1.3 Slope and area of motion graphs / graph 的 slope 与 area</h2>
+<p>最常见的 graph relationships：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Graph</th>
+<th>Gradient / slope</th>
+<th>Area under graph</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>displacement <span class="math inline">\(s\)</span> against time <span class="math inline">\(t\)</span></td>
+<td>velocity <span class="math inline">\(v\)</span></td>
+<td>通常没有本专题中的直接 physical meaning</td>
+</tr>
+<tr class="even">
+<td>velocity <span class="math inline">\(v\)</span> against time <span class="math inline">\(t\)</span></td>
+<td>acceleration <span class="math inline">\(a\)</span></td>
+<td>displacement <span class="math inline">\(s\)</span></td>
+</tr>
+<tr class="odd">
+<td>acceleration <span class="math inline">\(a\)</span> against time <span class="math inline">\(t\)</span></td>
+<td>rate of change of acceleration</td>
+<td>change in velocity <span class="math inline">\(\Delta v\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>曲线 graph 上某一点的 instantaneous gradient 要画 tangent；一段时间内的 displacement 则使用 velocity-time graph 的 signed area。</p>
+<section id="worked-example-例题-velocity-time-area" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-例题-velocity-time-area">Worked example / 例题 · Velocity-time area</h3>
+<p>一个 object 在 <span class="math inline">\(0\)</span> 到 <span class="math inline">\(4\ \mathrm{s}\)</span> 内 velocity 从 <span class="math inline">\(0\)</span> 线性增加到 <span class="math inline">\(12\ \mathrm{m\,s^{-1}}\)</span>，之后保持 <span class="math inline">\(12\ \mathrm{m\,s^{-1}}\)</span> 到 <span class="math inline">\(7\ \mathrm{s}\)</span>。</p>
+<p>displacement 等于 velocity-time graph 下的 triangle 与 rectangle 面积：</p>
+<p><span class="math display">\[
+s=\frac12(4)(12)+(7-4)(12)
+=24+36
+=60\ \mathrm{m}.
+\]</span></p>
+</section>
+<div class="knowledge-figure">
+<p><img src="assets/notes/motion/velocity-time-worked.png" class="img-fluid" alt="Original independently extracted worked velocity-time graph showing a changing velocity and calculation of displacement from area"></p>
+</div>
+</section>
+<section id="scalars-and-vectors-scalars-与-vectors" class="level2">
+<h2 class="anchored" data-anchor-id="scalars-and-vectors-scalars-与-vectors">1.1.4 Scalars and vectors / scalars 与 vectors</h2>
+<p><strong>Scalar</strong> 只有 magnitude；<strong>vector</strong> 同时有 magnitude 和 direction。</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Scalar</th>
+<th>Vector</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>distance</td>
+<td>displacement</td>
+</tr>
+<tr class="even">
+<td>speed</td>
+<td>velocity</td>
+</tr>
+<tr class="odd">
+<td>mass</td>
+<td>force</td>
+</tr>
+<tr class="even">
+<td>time</td>
+<td>acceleration</td>
+</tr>
+<tr class="odd">
+<td>energy</td>
+<td>momentum</td>
+</tr>
+</tbody>
+</table>
+<p>例如：</p>
+<ul>
+<li>distance 是 travelled path 的 total length；displacement 是从 initial position 指向 final position 的 directed distance；</li>
+<li>speed 是 distance/time；velocity 是 displacement/time；</li>
+<li>绕一圈回到原点时，distance 不为 zero，但 displacement 可以为 zero。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/motion/scalar-vector-map.png" class="img-fluid" alt="Original independently extracted diagram contrasting distance and displacement along a route"></p>
+</div>
+<p>Vector 可以用带 arrowhead 的 line 表示。箭头方向表示 direction，长度按 scale 表示 magnitude。</p>
+</section>
+<section id="resolving-vectors-resolving-vectors" class="level2">
+<h2 class="anchored" data-anchor-id="resolving-vectors-resolving-vectors">1.1.5 Resolving vectors / resolving vectors</h2>
+<p>一个 vector 可以分解成互相 perpendicular 的 components。若 vector <span class="math inline">\(F\)</span> 与 horizontal 的夹角为 <span class="math inline">\(\theta\)</span>：</p>
+<p><span class="math display">\[
+F_x=F\cos\theta,
+\qquad
+F_y=F\sin\theta.
+\]</span></p>
+<p>反过来，由 components 求 resultant：</p>
+<p><span class="math display">\[
+F=\sqrt{F_x^2+F_y^2},
+\qquad
+\tan\theta=\frac{F_y}{F_x}.
+\]</span></p>
+<p>若 angle 是从 vertical measured，则 sine 和 cosine 的位置需要交换。先画 right-angled triangle，再决定 ratio，避免直接套用错误 formula。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/motion/resolving-vector.png" class="img-fluid" alt="Original independently extracted vector diagram showing horizontal and vertical components"></p>
+<p>resolve vector 时，components 的 directions 必须与题目的 positive axes 一致。</p>
+</div>
+<section id="worked-example-例题-resolving-a-force" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-例题-resolving-a-force">Worked example / 例题 · Resolving a force</h3>
+<p>一个 <span class="math inline">\(50\ \mathrm{N}\)</span> 的 force 与 horizontal 成 <span class="math inline">\(30^\circ\)</span>：</p>
+<p><span class="math display">\[
+F_x=50\cos30^\circ=43.3\ \mathrm{N},
+\]</span></p>
+<p><span class="math display">\[
+F_y=50\sin30^\circ=25.0\ \mathrm{N}.
+\]</span></p>
+<p>如果 force 指向 upward-right，两个 components 都是 positive；若指向 downward-right，<span class="math inline">\(F_y\)</span> 应写成 negative。</p>
+</section>
+</section>
+<section id="adding-vectors-adding-vectors" class="level2">
+<h2 class="anchored" data-anchor-id="adding-vectors-adding-vectors">1.1.6 Adding vectors / adding vectors</h2>
+<section id="head-to-tail-method-head-to-tail-method" class="level3">
+<h3 class="anchored" data-anchor-id="head-to-tail-method-head-to-tail-method">Head-to-tail method / head-to-tail method</h3>
+<p>将第二个 vector 的 tail 放到第一个 vector 的 head，resultant 是从第一个 tail 指向最后一个 head 的 vector。顺序可以改变，但必须保持每个 vector 的 magnitude 与 direction 不变。</p>
+</section>
+<section id="components-method-components-method" class="level3">
+<h3 class="anchored" data-anchor-id="components-method-components-method">Components method / components method</h3>
+<p>对于多个 vectors：</p>
+<ol type="1">
+<li>分别求所有 vectors 的 horizontal components；</li>
+<li>分别求所有 vectors 的 vertical components；</li>
+<li>algebraically add components：<span class="math inline">\(R_x=\sum F_x\)</span>，<span class="math inline">\(R_y=\sum F_y\)</span>；</li>
+<li>用 Pythagoras 与 tangent 求 resultant magnitude 与 direction。</li>
+</ol>
+</section>
+<section id="worked-example-例题-adding-perpendicular-vectors" class="level3 example-card">
+<h3 class="anchored" data-anchor-id="worked-example-例题-adding-perpendicular-vectors">Worked example / 例题 · Adding perpendicular vectors</h3>
+<p>一个 object 同时受到 <span class="math inline">\(6\ \mathrm{N}\)</span> east 和 <span class="math inline">\(8\ \mathrm{N}\)</span> north 的 displacement-like vector。resultant magnitude：</p>
+<p><span class="math display">\[
+R=\sqrt{6^2+8^2}=10\ \mathrm{N}.
+\]</span></p>
+<p>相对于 east 的 angle：</p>
+<p><span class="math display">\[
+\theta=\tan^{-1}\left(\frac{8}{6}\right)=53.1^\circ.
+\]</span></p>
+<p><strong>Answer / 答案：</strong> <span class="math inline">\(10\ \mathrm{N}\)</span>，<span class="math inline">\(53.1^\circ\)</span> north of east。</p>
+</section>
+</section>
+<section id="components-of-velocity-and-projectile-motion-velocity-components-与-projectile-motion" class="level2">
+<h2 class="anchored" data-anchor-id="components-of-velocity-and-projectile-motion-velocity-components-与-projectile-motion">1.1.7 Components of velocity and projectile motion / velocity components 与 projectile motion</h2>
+<p>忽略 air resistance 时，projectile motion 可以拆成两个互相独立的 motions：</p>
+<section id="horizontal-motion" class="level3">
+<h3 class="anchored" data-anchor-id="horizontal-motion">Horizontal motion</h3>
+<p><span class="math display">\[
+u_x=u\cos\theta,
+\qquad a_x=0,
+\qquad x=u\cos\theta\,t.
+\]</span></p>
+<p>horizontal velocity 保持 constant。</p>
+</section>
+<section id="vertical-motion" class="level3">
+<h3 class="anchored" data-anchor-id="vertical-motion">Vertical motion</h3>
+<p><span class="math display">\[
+u_y=u\sin\theta,
+\qquad a_y=-g,
+\qquad v_y=u\sin\theta-gt.
+\]</span></p>
+<p>最高点时 vertical velocity 为 zero，但 horizontal velocity 仍然存在，因此 projectile 在最高点通常仍在运动。</p>
+<p>若 projectile 从 ground 发射并回到同一高度：</p>
+<p><span class="math display">\[
+T=\frac{2u\sin\theta}{g},
+\]</span></p>
+<p><span class="math display">\[
+H=\frac{u^2\sin^2\theta}{2g},
+\]</span></p>
+<p><span class="math display">\[
+R=\frac{u^2\sin2\theta}{g}.
+\]</span></p>
+<p>这些 special equations 只适用于 launch height 与 landing height 相同；其他情况应分别使用 horizontal 与 vertical SUVAT equations。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/motion/velocity-components.png" class="img-fluid" alt="Original independently extracted projectile motion diagram showing horizontal and vertical velocity components, maximum height, time of flight and range"></p>
+<p>projectile analysis 的关键是分别处理 horizontal direction 与 vertical direction，不能把整个 curved path 当作 constant-acceleration straight-line motion。</p>
+</div>
+</section>
+</section>
+<section id="free-body-force-diagrams-free-body-force-diagrams" class="level2">
+<h2 class="anchored" data-anchor-id="free-body-force-diagrams-free-body-force-diagrams">1.1.8 Free-body force diagrams / free-body force diagrams</h2>
+<p><strong>Free-body diagram</strong> 只画一个 chosen object 上受到的 external forces。每个 force 用从 object 出发的 arrow 表示，并标明名称和 direction。</p>
+<p>常见 forces：</p>
+<ul>
+<li><strong>weight</strong> <span class="math inline">\(W=mg\)</span>：竖直向下；</li>
+<li><strong>normal contact force</strong>：接触面垂直方向；</li>
+<li><strong>tension</strong>：沿 string 或 rope；</li>
+<li><strong>friction</strong>：沿接触面，反向于 relative motion 或 impending motion；</li>
+<li><strong>drag / air resistance</strong>：反向于 motion through fluid；</li>
+<li><strong>upthrust</strong>：fluid 中通常向上。</li>
+</ul>
+<p>画图步骤：</p>
+<ol type="1">
+<li>isolate the object；</li>
+<li>只画作用在该 object 上的 external forces；</li>
+<li>arrows 从 object 指向 force 的方向；</li>
+<li>选择 axes，必要时 resolve forces into components；</li>
+<li>用 Newton’s Second Law：<span class="math inline">\(\sum F=ma\)</span>。</li>
+</ol>
+<p>如果 object stationary 或 moving at constant velocity，resultant force 为 zero：</p>
+<p><span class="math display">\[
+\sum F_x=0,
+\qquad
+\sum F_y=0.
+\]</span></p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/motion/free-body-diagram.png" class="img-fluid" alt="Original independently extracted diagram showing free-body force examples for a spring, parachutist and floating object"></p>
+<p>不要把 force pair from Newton’s Third Law 画在同一个 free-body diagram 中；action 与 reaction 作用在不同 objects 上。</p>
+</div>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="check-1-检查-1-suvat" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-1-检查-1-suvat">Check 1 / 检查 1 · SUVAT</h3>
+<p>When can the SUVAT equations be used directly?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+当 acceleration 是 constant 时；若 acceleration 改变，应分段分析或使用 graph。
+</details>
+</section>
+<section id="check-2-检查-2-graph-gradient" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-2-检查-2-graph-gradient">Check 2 / 检查 2 · Graph gradient</h3>
+<p>What does the gradient of a displacement-time graph represent?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Velocity；曲线某一点的 tangent gradient 是 instantaneous velocity。
+</details>
+</section>
+<section id="check-3-检查-3-graph-area" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-3-检查-3-graph-area">Check 3 / 检查 3 · Graph area</h3>
+<p>What does the signed area under a velocity-time graph represent?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Displacement；必须根据 velocity 的正负处理 signed area。
+</details>
+</section>
+<section id="check-4-检查-4-scalars-and-vectors" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-4-检查-4-scalars-and-vectors">Check 4 / 检查 4 · Scalars and vectors</h3>
+<p>What is the difference between speed and velocity?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Speed 是 scalar，只表示 distance/time 的 magnitude；velocity 是 vector，表示 displacement/time 的 magnitude 和 direction。
+</details>
+</section>
+<section id="check-5-检查-5-components" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-5-检查-5-components">Check 5 / 检查 5 · Components</h3>
+<p>For a vector <span class="math inline">\(F\)</span> at angle <span class="math inline">\(\theta\)</span> above the horizontal, what are its components?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[F_x=F\cos\theta,\qquad F_y=F\sin\theta.\]</span>
+</details>
+</section>
+<section id="check-6-检查-6-projectile-motion" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-6-检查-6-projectile-motion">Check 6 / 检查 6 · Projectile motion</h3>
+<p>What is the vertical velocity at the maximum height of a projectile?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Vertical velocity 为 zero；horizontal velocity 仍为 <span class="math inline">\(u\cos\theta\)</span>，若忽略 air resistance 则保持 constant。
+</details>
+</section>
+<section id="check-7-检查-7-force-diagram" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-7-检查-7-force-diagram">Check 7 / 检查 7 · Force diagram</h3>
+<p>What should be included in a free-body diagram?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+一个 chosen object 上所有 relevant external forces、它们的 directions 和 labels；不要加入作用在其他 object 上的 force。
+</details>
+</section>
+</section>
+<section id="exam-checklist-考试清单" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试清单">Exam checklist / 考试清单</h2>
+<ul>
+<li>SUVAT 只用于 constant acceleration；先写 known quantities，再选择 equation。</li>
+<li>先规定 sign convention；displacement、velocity 和 acceleration 的 signs 必须一致。</li>
+<li>displacement-time gradient 是 velocity；velocity-time gradient 是 acceleration；velocity-time area 是 displacement。</li>
+<li>Distinguish distance/displacement 与 speed/velocity；注意 scalar 与 vector。</li>
+<li>Resolve vector：若 angle 从 horizontal measured，<span class="math inline">\(F_x=F\cos\theta\)</span>，<span class="math inline">\(F_y=F\sin\theta\)</span>。</li>
+<li>Projectile motion 分成 horizontal constant-velocity motion 与 vertical constant-acceleration motion。</li>
+<li>Free-body diagram 只针对一个 object；使用 <span class="math inline">\(\sum F=ma\)</span>，不要把 Newton’s Third Law force pair 画在同一 object 上。</li>
+</ul>
+<section id="source-note-来源说明" class="level3 source-card">
+<h3 class="anchored" data-anchor-id="source-note-来源说明">Source note / 来源说明</h3>
+<p>本页依据 <code>1. Mechanics - Materials.pdf</code> 中 <strong>Motion</strong> 单元整理，覆盖 <code>1.1 Equations of Motion</code> 至 <code>1.8 Free-body Force Diagrams</code>（PDF pp.&nbsp;3-44）。页面中的 7 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。</p>
+</section>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./index.html" class="pagination-link" aria-label="学习首页">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">学习首页</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./force-and-momentum.html" class="pagination-link" aria-label="1.2 Force &amp; Momentum">
+        <span class="nav-page-text">1.2 Force &amp; Momentum</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

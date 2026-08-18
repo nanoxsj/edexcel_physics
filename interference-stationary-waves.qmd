@@ -1,0 +1,468 @@
+---
+title: "2.2 Interference & Stationary Waves"
+subtitle: "Superposition, phase/path difference, stationary waves and Core Practical 5 / superposition、phase/path difference、stationary waves 与 Core Practical 5"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- explain **superposition** and the meaning of **coherent sources**;
+- decide whether interference is constructive or destructive from phase difference or path difference;
+- use $\Delta\phi=2\pi\Delta x/\lambda$;
+- identify **nodes** and **antinodes** in a stationary wave;
+- use $L=n\lambda/2$ for a string fixed at both ends;
+- use $v=\sqrt{T/\mu}$ for a wave on a stretched string;
+- plan and analyse **Core Practical 5: Investigating Stationary Waves**。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+两列 waves 的 **superposition** 决定了 resultant displacement；当它们持续保持固定的 phase relationship 时，空间中会出现稳定的 **interference pattern**。两列相反方向传播的 waves 叠加后，可以形成 **stationary wave**：
+
+$$
+\text{coherent sources}
+\rightarrow
+\text{phase/path difference}
+\rightarrow
+\text{interference}
+\rightarrow
+\text{nodes and antinodes}
+$$
+
+<span class="tag">Superposition</span>
+<span class="tag">Coherent sources</span>
+<span class="tag">Phase difference</span>
+<span class="tag">Stationary waves</span>
+<span class="tag">Core Practical 5</span>
+:::
+
+## 2.2.1 Interference and superposition / interference 与 superposition
+
+### Principle of superposition / superposition 原理
+
+当 two or more waves 同时通过同一点时，**resultant displacement** 等于各 waves displacement 的 **algebraic sum**：
+
+$$
+y_{\text{resultant}}=y_1+y_2+\cdots
+$$
+
+因此，displacement 的 sign 很重要：向同一方向的 displacement 相加，向相反方向的 displacement 相减。Superposition 不会改变各 wavefront 在相遇点之外继续传播的规律。
+
+### Coherent sources / coherent sources
+
+能够产生稳定 interference pattern 的 sources 必须是 **coherent sources**，即：
+
+- same frequency（相同 frequency）；
+- constant phase difference（phase difference 保持恒定）；
+- 通常还要求 amplitudes 相近，便于观察清晰的 maxima 和 minima。
+
+两个彼此独立的 light sources 通常不能保持稳定的 phase relationship，因此不会产生稳定的 fringes；实际实验中通常把同一个 source 分成两路来获得 coherent sources。
+
+::: {.knowledge-figure}
+![](assets/notes/interference-stationary-waves/interference-superposition.png){fig-alt="Original independently extracted diagram showing constructive and destructive interference of wavefronts"}
+
+Wavefronts 相遇时可能发生 constructive 或 destructive interference；通过相遇区域后，wavefronts 继续传播。
+:::
+
+### Constructive and destructive interference / constructive 与 destructive
+
+| Interference | Phase relationship | Resultant amplitude | In the simplest no-extra-phase-change case |
+|---|---|---:|---:|
+| Constructive | in phase, $\Delta\phi=0,2\pi,4\pi,\ldots$ | maximum | $\Delta x=n\lambda$ |
+| Destructive | antiphase, $\Delta\phi=\pi,3\pi,5\pi,\ldots$ | minimum, possibly zero | $\Delta x=(n+\tfrac12)\lambda$ |
+
+这里 $n=0,1,2,\ldots$。如果 wave 在 reflection 时发生 phase change，必须把该额外 phase change 一起计入；上表是没有额外 phase change 的基本情况。
+
+对于相同 frequency 的 waves，若 amplitude 是 $A$：
+
+- constructive superposition 可以得到 amplitude $2A$；
+- equal-amplitude destructive superposition 可以得到 amplitude $0$。
+
+对于许多 wave observations，**intensity** 与 amplitude 的 square 成正比：
+
+$$
+I\propto A^2.
+$$
+
+所以 amplitude 加倍时，idealised intensity 可增加到四倍。
+
+### Worked example / 例题 · Interference condition
+
+两列 coherent waves 的 path difference 是 $3\lambda$。判断 interference type。
+
+$$
+\Delta x=3\lambda=n\lambda\quad(n=3)
+$$
+
+所以两 waves **in phase**，发生 constructive interference。
+
+如果 path difference 改为 $2.5\lambda$：
+
+$$
+\Delta x=2.5\lambda=\left(2+\frac12\right)\lambda
+$$
+
+这是 destructive interference。
+
+## 2.2.2 Phase and path difference / phase 与 path difference
+
+### Phase difference equation / phase difference 方程
+
+对于 wave 上相隔 path difference $\Delta x$ 的两个 points，phase difference 为：
+
+$$
+\boxed{\Delta\phi=2\pi\frac{\Delta x}{\lambda}}
+\qquad\text{(radians)}
+$$
+
+若以 degrees 表示：
+
+$$
+\boxed{\Delta\phi=360^\circ\frac{\Delta x}{\lambda}}.
+$$
+
+常见对应关系：
+
+| Path difference | Phase difference | Relationship |
+|---:|---:|---|
+| $0$ or $\lambda$ | $0$ or $2\pi$ | in phase |
+| $\lambda/4$ | $\pi/2$ | quarter-cycle difference |
+| $\lambda/2$ | $\pi$ | antiphase |
+| $3\lambda/4$ | $3\pi/2$ | three-quarter-cycle difference |
+
+::: {.knowledge-figure}
+![](assets/notes/interference-stationary-waves/path-difference.png){fig-alt="Original independently extracted diagram relating phase difference and path difference"}
+
+一整条 wavelength 对应 $2\pi$ radians，因此 phase difference 可以用 path difference 按比例换算。
+:::
+
+### Interference pattern / interference pattern
+
+在 two-source interference 中，每个 observation point 到两个 sources 的 distances 不同，于是 path difference 随 position 改变：
+
+- path difference $n\lambda$ 的位置形成 constructive maxima；
+- path difference $(n+\tfrac12)\lambda$ 的位置形成 destructive minima；
+- maxima 与 minima 交替排列，形成 interference pattern。
+
+::: {.knowledge-figure}
+![](assets/notes/interference-stationary-waves/interference-pattern.png){fig-alt="Original independently extracted diagram showing a two-source circular interference pattern"}
+
+相邻 constructive maxima 或相邻 destructive minima 之间的 path-difference 条件相差一个 $\lambda$。
+:::
+
+### Worked example / 例题 · Calculating phase difference
+
+一列 wave 的 wavelength 是 $0.60\ \mathrm{m}$，两个 points 的 path difference 是 $0.15\ \mathrm{m}$。求 phase difference。
+
+$$
+\Delta\phi=2\pi\frac{0.15}{0.60}=\frac{\pi}{2}\ \mathrm{rad}=90^\circ.
+$$
+
+两个 points 不是 in phase，也不是 antiphase；它们相差 quarter of a cycle。
+
+### Phase difference 与 path difference 的区别
+
+- **Path difference** 是两条传播路径的 length difference，unit 通常是 m。
+- **Phase difference** 是 oscillation cycle 的差异，unit 是 rad 或 degrees。
+- 两者通过 $\lambda$ 联系，但遇到 reflection、phase change 或不同 medium 时，要先确认实际的 phase change。
+
+## 2.2.3 Stationary waves / stationary waves
+
+### How a stationary wave forms / 形成机制
+
+**Stationary wave** 是两列具有相同 frequency、相同 wavelength 和相近 amplitude、但沿相反方向传播的 waves superpose 的结果。常见来源是 incident wave 与 reflected wave：
+
+1. 一列 wave 沿 string 或 spring 传播；
+2. 到达 fixed end 后反射并发生 phase change；
+3. incident wave 与 reflected wave 反向传播并持续 superpose；
+4. 某些 positions 总是 zero displacement，另一些 positions amplitude 最大。
+
+::: {.knowledge-figure}
+![](assets/notes/interference-stationary-waves/stationary-waves.png){fig-alt="Original independently extracted diagram showing a pulse reflecting from a fixed end and the resulting stationary wave"}
+
+Fixed end 的 reflection 会产生 phase reversal；叠加后可以看到固定的 zero-displacement positions。
+:::
+
+### Nodes and antinodes / nodes 与 antinodes
+
+| Feature | Definition | Amplitude |
+|---|---|---:|
+| **Node** | position that always has zero displacement | $0$ |
+| **Antinode** | position that has maximum displacement amplitude | maximum |
+
+几何关系：
+
+$$
+\boxed{\text{node to adjacent node}=\frac{\lambda}{2}}
+\qquad
+\boxed{\text{node to adjacent antinode}=\frac{\lambda}{4}}
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/interference-stationary-waves/nodes-antinodes.png){fig-alt="Original independently extracted diagram labelling nodes and antinodes in a stationary wave"}
+
+相邻 nodes 之间有一个 antinode；每一段 loop 的 length 是 $\lambda/2$。
+:::
+
+### Important properties / 重要性质
+
+- stationary wave 的 nodes 和 antinodes 是固定 positions，不会随时间沿 string travel；
+- 每个 point 都以相同 frequency oscillate，但不同 points 的 amplitude 不同；
+- 相邻 nodes 之间的 points **in phase**；相邻 loops 中的 points **antiphase**；
+- stationary wave 没有沿 string 的 **net energy transfer**。Energy 在相邻 nodes 之间储存的 kinetic energy 与 potential energy 之间来回转换。
+
+不要把 stationary wave 误认为 wave pattern 静止而没有 oscillation：antinodes 仍然有最大的 oscillation，只有 nodes 永远不动。
+
+## 2.2.4 Modes on strings and air columns / string 与 air column 的 modes
+
+### String fixed at both ends / 两端固定的 string
+
+两端必须是 nodes，因此 length $L$ 必须容纳整数个 half-wavelength：
+
+$$
+\boxed{L=n\frac{\lambda}{2}}
+\qquad n=1,2,3,\ldots
+$$
+
+结合 $v=f\lambda$：
+
+$$
+\boxed{f_n=\frac{nv}{2L}}.
+$$
+
+其中：
+
+- $n=1$ 是 **fundamental mode** 或 first harmonic；
+- $n=2,3,\ldots$ 是 higher harmonics；
+- harmonic number $n$ 也等于 string 上的 loops 数。
+
+::: {.knowledge-figure}
+![](assets/notes/interference-stationary-waves/stationary-wave-forms.png){fig-alt="Original independently extracted diagram showing first, second and third harmonics on a fixed string"}
+
+增加 harmonic number 会增加 loops 数和 frequency；在同一 string 上，$f_n=nf_1$。
+:::
+
+对于一端 closed、另一端 open 的 air column，closed end 是 node、open end 是 antinode，常用关系为：
+
+$$
+L=(2n-1)\frac{\lambda}{4},
+\qquad
+f_n=(2n-1)\frac{v}{4L}.
+$$
+
+这种 boundary condition 只允许 odd harmonics；实际题目要根据图中的 end conditions 判断使用哪一个 relation。
+
+### Worked example / 例题 · Counting loops
+
+一根两端固定的 string 长 $L=1.20\ \mathrm{m}$，图中有 3 个 loops。求 wavelength。
+
+$$
+L=3\frac{\lambda}{2}
+\quad\Rightarrow\quad
+\lambda=\frac{2L}{3}=\frac{2(1.20)}{3}=0.80\ \mathrm{m}.
+$$
+
+如果 wave speed 为 $40\ \mathrm{m\,s^{-1}}$：
+
+$$
+f=\frac{v}{\lambda}=\frac{40}{0.80}=50\ \mathrm{Hz}.
+$$
+
+## 2.2.5 Wave speed on a stretched string / stretched string 上的 wave speed
+
+对于 tension 为 $T$、mass per unit length 为 $\mu$ 的 stretched string：
+
+$$
+\boxed{v=\sqrt{\frac{T}{\mu}}}
+\qquad
+\text{where }\mu=\frac{m}{L}.
+$$
+
+其中 $T$ 的 unit 是 N，$\mu$ 的 unit 是 $\mathrm{kg\,m^{-1}}$，所以 $v$ 的 unit 是 $\mathrm{m\,s^{-1}}$。
+
+在 fundamental mode（两端固定）中，$\lambda=2L$，因此：
+
+$$
+\boxed{f=\frac{1}{2L}\sqrt{\frac{T}{\mu}}}.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/interference-stationary-waves/stretched-spring-wave-speed.png){fig-alt="Original independently extracted formula for wave speed on a stretched string"}
+
+Wave speed 由 tension 和 mass per unit length 决定；frequency 还会受 vibrating length $L$ 影响。
+:::
+
+### Trends / 变化规律
+
+$$
+v\propto\sqrt{T},
+\qquad
+v\propto\frac{1}{\sqrt{\mu}}.
+$$
+
+- 增加 tension，wave speed 增加；
+- 换成更 heavy 的 string，使 $\mu$ 增加，wave speed 减小；
+- 若 string material 和 thickness 不变，$\mu$ 可视为 constant。
+
+### Worked example / 例题 · Tension and mass per unit length
+
+若 $T=36\ \mathrm{N}$，$\mu=4.0\times10^{-3}\ \mathrm{kg\,m^{-1}}$：
+
+$$
+v=\sqrt{\frac{36}{4.0\times10^{-3}}}
+ =\sqrt{9000}
+ \approx94.9\ \mathrm{m\,s^{-1}}.
+$$
+
+## 2.2.6 Core Practical 5: Investigating Stationary Waves / 探究 stationary waves
+
+### Aim / 实验目的
+
+研究 string 上 stationary waves 的形成，并验证 wave speed 与 tension 的关系：
+
+$$
+v^2=\frac{T}{\mu}.
+$$
+
+### Apparatus / apparatus
+
+常见 apparatus 包括 vibration generator、signal generator、string、pulley、hanging masses、metre ruler、balance、retort stand 和 bridge。
+
+::: {.knowledge-figure}
+![](assets/notes/interference-stationary-waves/stationary-practical-apparatus.png){fig-alt="Original independently extracted apparatus diagram for investigating stationary waves on a string"}
+
+Hanging masses 提供 tension，vibration generator 提供可调 frequency；bridge 用于定义 vibrating length $L$。
+:::
+
+### Method / 实验步骤
+
+1. 量出 string 的 mass 和 total length，计算 mass per unit length $\mu$。
+2. 将 string 一端连接 vibration generator，另一端经过 pulley，并用 hanging masses 提供 tension。
+3. 固定 vibrating length $L$，缓慢改变 signal generator frequency，直到观察到清晰的 stationary wave。
+4. 数出 loops 数 $n$，测量 nodes 之间的距离或完整的 vibrating length。
+5. 用
+   $$\lambda=\frac{2L}{n},\qquad v=f\lambda$$
+   计算 wavelength 和 wave speed。
+6. 改变 hanging mass，从而改变 $T\approx mg$，重复 measurements；每个 tension 至少重复读数并取 mean。
+
+::: {.study-card}
+### Practical controls / 实验控制
+
+- 保持同一根 string，使 $\mu$ 不变；
+- 使用相同的 bridge positions，或准确记录 vibrating length $L$；
+- 不要把 large-amplitude blurred pattern 当作最清晰 resonance；
+- 用较多 loops 或测量多个 half-wavelength，再除以 loops 数，减少 reading uncertainty；
+- hanging masses 应稳定，pulley 尽量 low-friction；
+- 记录 frequency、mass、$L$、loops 数和 uncertainty，并保持单位一致。
+:::
+
+### Analysis / 数据分析
+
+因为
+
+$$
+v^2=\frac{T}{\mu},
+$$
+
+可画 $v^2$ against $T$：
+
+$$
+\text{gradient}=\frac{1}{\mu}.
+$$
+
+如果 $\mu$ 已知，理论 graph 应接近 straight line through the origin。更换不同 tension 后，可以检验 $v\propto\sqrt{T}$；也可以画 $v$ against $\sqrt{T}$，gradient 为 $1/\sqrt{\mu}$。
+
+::: {.knowledge-figure}
+![](assets/notes/interference-stationary-waves/stationary-wave-relationships.png){fig-alt="Original independently extracted diagram showing the relationships between stationary-wave harmonics, wavelength and frequency"}
+
+用 loops 数、wavelength 和 frequency 之间的关系检查 measurement 是否合理。
+:::
+
+主要 sources of uncertainty：
+
+- node 的宽度使位置不完全明确；
+- string 可能 sag，导致 actual tension 与 $mg$ 有小差异；
+- pulley friction 和 vibration generator 的 damping 会影响 resonance；
+- $L$、$f$、mass 与 string length 的 reading uncertainty 会传递到 $v$ 和 $v^2$。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Superposition
+
+What is the resultant displacement when two waves meet?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The algebraic sum of their individual displacements：$y_{\text{resultant}}=y_1+y_2$。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Coherent sources
+
+What two conditions define coherent sources?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Same frequency and a constant phase difference。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Interference
+
+What path differences give constructive and destructive interference in the simplest case?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Constructive：$n\lambda$；destructive：$(n+\tfrac12)\lambda$。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Nodes and antinodes
+
+What is the distance between adjacent nodes?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The distance is $\lambda/2$；node-to-adjacent-antinode distance is $\lambda/4$。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Energy transfer
+
+Does a stationary wave transfer net energy along the string?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+No。Energy oscillates between kinetic and potential forms between adjacent nodes, but there is no net energy transfer along the string。
+</details>
+:::
+
+::: {.question-card}
+### Check 6 / 检查 6 · Tension
+
+What happens to wave speed when tension is quadrupled and $\mu$ is unchanged?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Since $v\propto\sqrt{T}$，wave speed doubles。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- 写清楚是 **phase difference** 还是 **path difference**，不要混用 units。
+- 判断 constructive/destructive 时，先检查是否存在 reflection 的 extra phase change。
+- 由图数 loops：两端固定的 string 使用 $L=n\lambda/2$。
+- Stationary wave 的 nodes 是固定位置，且没有 net energy transfer。
+- 使用 $v=\sqrt{T/\mu}$ 时，确认 $T$ 用 N、$\mu$ 用 $\mathrm{kg\,m^{-1}}$。
+- Practical analysis 中说明 variables、repeats、mean、uncertainties 和 graph gradient 的 physical meaning。
+
+## Source note / 资料说明
+
+本页依据 `2. Waves - Electricity.pdf` 中 **Interference & Stationary Waves**（2.7–2.11，PDF pp.16–40）整理。页面中的 diagrams 均从原始 PDF 独立提取并保存为可单独引用的 PNG；正文以中文解释，专业词汇保留 English。

@@ -1,0 +1,350 @@
+---
+title: "1.6 Stretching Materials"
+subtitle: "Hooke's Law, stress, strain, Young's modulus, elasticity and strain energy / Hooke's Law、stress、strain、Young's modulus、elasticity 与 strain energy"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- use Hooke's Law and determine a spring constant;
+- distinguish force-extension and stress-strain graphs;
+- calculate stress、strain and Young's modulus;
+- identify proportional、elastic and plastic regions;
+- plan Core Practical 3: investigating Young's modulus;
+- calculate elastic strain energy from a graph or equation。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Stretching materials 的 analysis 从 force-extension relationship 开始：
+
+$$
+\text{force}
+\rightarrow
+\text{extension}
+\rightarrow
+\text{stress and strain}
+\rightarrow
+\text{material property}
+\rightarrow
+\text{stored elastic energy}.
+$$
+
+关键是区分 **limit of proportionality**、**elastic limit** 与 plastic deformation，并从 graph 的 gradient 读取 stiffness 或 Young's modulus。
+
+<span class="tag">Hooke's Law</span>
+<span class="tag">Stress</span>
+<span class="tag">Strain</span>
+<span class="tag">Young's Modulus</span>
+<span class="tag">Elastic Energy</span>
+:::
+
+## 1.6.1 Hooke's Law / Hooke's Law
+
+在 elastic material 的 linear region 内，extension 与 applied force 成正比：
+
+$$
+\boxed{F=kx}
+$$
+
+其中：
+
+- $F$ 是 applied force，unit N；
+- $x$ 是 extension，unit m；
+- $k$ 是 spring constant，unit $\mathrm{N\,m^{-1}}$。
+
+因此：
+
+$$
+k=\frac{F}{x}.
+$$
+
+Hooke's Law 只在 graph 是 straight line through the origin 的部分适用。超过 **limit of proportionality** 后，force 与 extension 不再成正比。
+
+::: {.knowledge-figure}
+![](assets/notes/stretching-materials/hookes-law-setup.png){fig-alt="Original independently extracted apparatus diagram showing a spring, load and measurement of extension"}
+
+增加 load，记录 spring 的 extension，再绘制 force-extension graph。
+:::
+
+### Force-extension graph / force-extension graph
+
+在 force $F$ against extension $x$ graph 中：
+
+- linear section gradient 是 spring constant $k$；
+- graph 离开 straight line 的位置是 limit of proportionality；
+- 若卸载后 object 回到原 length，deformation 是 elastic；
+- 若卸载后仍有 permanent extension，已经发生 plastic deformation。
+
+::: {.knowledge-figure}
+![](assets/notes/stretching-materials/force-extension-graph.png){fig-alt="Original independently extracted force-extension graph showing the linear region and non-linear behaviour"}
+:::
+
+::: {.example-card}
+### Worked example / 例题 · Spring constant
+
+一个 spring 在 $6.0\ \mathrm{N}$ force 下 extension 为 $0.030\ \mathrm{m}$，并且仍在 proportional region。求 spring constant。
+
+$$
+k=\frac{F}{x}=\frac{6.0}{0.030}=200\ \mathrm{N\,m^{-1}}.
+$$
+
+**Answer / 答案：** $k=200\ \mathrm{N\,m^{-1}}$。
+:::
+
+## 1.6.2 Stress and strain / stress 与 strain
+
+只比较 force 与 extension 可能无法公平比较不同 dimensions 的 wires。使用 stress 与 strain 可以消除 wire length 与 cross-sectional area 的影响。
+
+### Tensile stress / tensile stress
+
+$$
+\boxed{\text{stress}=\frac{F}{A}}
+$$
+
+其中 $A$ 是 cross-sectional area，stress 的 unit 是 Pa：
+
+$$
+1\ \mathrm{Pa}=1\ \mathrm{N\,m^{-2}}.
+$$
+
+### Tensile strain / tensile strain
+
+$$
+\boxed{\text{strain}=\frac{\Delta L}{L}}
+$$
+
+其中 $L$ 是 original length，$\Delta L$ 是 extension。Strain 是 ratio，没有 unit。
+
+对 cylindrical wire：
+
+$$
+A=\frac{\pi d^2}{4}
+\quad\text{or}\quad
+A=\pi r^2.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/stretching-materials/stress-strain-definitions.png){fig-alt="Original independently extracted diagram defining tensile stress, tensile strain and cross-sectional area"}
+:::
+
+## 1.6.3 Young's modulus / Young's modulus
+
+Young's modulus 是 tensile stress 与 tensile strain 的 ratio：
+
+$$
+\boxed{E=\frac{\text{stress}}{\text{strain}}}
+$$
+
+代入 definitions：
+
+$$
+E=\frac{F/A}{\Delta L/L}
+=\boxed{\frac{FL}{A\Delta L}}.
+$$
+
+Young's modulus 的 unit 是 Pa。它是 material property；在相同 stress 下，$E$ 较大的 material strain 较小，通常更 stiff。
+
+### Stress-strain graph / stress-strain graph
+
+在 stress against strain graph 的 initial linear region：
+
+$$
+E=\text{gradient}.
+$$
+
+因此 graph 的 gradient 不再依赖 wire 的 original length 或 cross-sectional area，因为它们已经分别出现在 stress 和 strain 的 definitions 中。
+
+::: {.knowledge-figure}
+![](assets/notes/stretching-materials/youngs-modulus-graph.png){fig-alt="Original independently extracted graph showing Young's modulus as the gradient of the linear stress-strain region"}
+:::
+
+::: {.example-card}
+### Worked example / 例题 · Young's modulus
+
+一根 wire 的 load 为 $12\ \mathrm{N}$，original length $L=2.0\ \mathrm{m}$，cross-sectional area $A=1.5\times10^{-6}\ \mathrm{m^2}$，extension $\Delta L=4.0\times10^{-3}\ \mathrm{m}$。求 Young's modulus。
+
+$$
+E=\frac{FL}{A\Delta L}
+=\frac{(12)(2.0)}{(1.5\times10^{-6})(4.0\times10^{-3})}
+=4.0\times10^9\ \mathrm{Pa}.
+$$
+:::
+
+## 1.6.4 Core Practical 3: investigating Young's modulus / Core Practical 3
+
+### Apparatus / apparatus
+
+- long metal wire；
+- clamp and strong support；
+- pulley and hanging masses；
+- metre ruler or travelling microscope，测量 length / extension；
+- micrometer screw gauge，测量 wire diameter；
+- safety screen or protective arrangement。
+
+::: {.knowledge-figure}
+![](assets/notes/stretching-materials/youngs-modulus-practical.png){fig-alt="Original independently extracted apparatus diagram for investigating Young's modulus of a metal wire"}
+:::
+
+### Method / method
+
+1. Measure the wire original length $L$。
+2. Measure diameter $d$ at several positions and orientations，计算 mean；
+3. Add a small initial load to straighten wire，记录 initial reading；
+4. Gradually add masses，记录 force $F$ 与 extension $\Delta L$；
+5. 每次 loading 前等待 wire 静止，避免 parallax；
+6. 计算 $A=\pi d^2/4$、stress $F/A$ 与 strain $\Delta L/L$；
+7. 绘制 stress-strain graph，在 linear region 求 gradient，即 Young's modulus。
+
+::: {.knowledge-figure}
+![](assets/notes/stretching-materials/stress-strain-calculation.png){fig-alt="Original independently extracted calculation diagram showing Young's modulus from a stress-strain gradient"}
+:::
+
+### Evaluation and safety / evaluation 与 safety
+
+- masses 可能 fall，应保持 feet、hands 与 face away from the load；
+- clamp 必须 secure，避免 wire 或 mass suddenly detach；
+- 不要超过 wire 的 elastic limit，除非实验目的要求测量 plastic behaviour；
+- wire diameter 的 relative uncertainty 影响很大，因为 $A\propto d^2$；
+- 使用 long wire 增大 extension，降低 relative uncertainty；
+- 测量多个 positions 的 diameter 并取 mean，减少 random error；
+- 使用 marker 或 travelling microscope 减少 small extension 的 reading error。
+
+## 1.6.5 Elastic and plastic deformation / elastic 与 plastic deformation
+
+### Elastic deformation
+
+卸载后 object 回到 original shape 和 length。若 deformation 在 limit of proportionality 以内，通常同时满足 Hooke's Law。
+
+### Plastic deformation
+
+超过 elastic limit 后，卸载时 object 不能完全恢复 original shape，留下 permanent deformation。
+
+### Graph features / graph features
+
+- proportional region：straight line through origin；
+- elastic region：卸载后可回到 original shape；
+- yield region：extension 增加很大，但 force 变化很小；
+- plastic region：卸载后留下 permanent extension；
+- fracture / breaking point：material breaks。
+
+::: {.knowledge-figure}
+![](assets/notes/stretching-materials/elastic-plastic-regions.png){fig-alt="Original independently extracted diagrams comparing elastic and plastic regions of material deformation"}
+
+不同 materials 的 graphs 可能表现出 different stiffness、elastic limit 与 breaking behaviour。
+:::
+
+## 1.6.6 Elastic strain energy / elastic strain energy
+
+拉伸 material 时，外力做的 work 储存在 material 的 elastic strain energy store 中。
+
+在 force-extension graph 中，stored elastic energy 是 curve 下的 area：
+
+$$
+E_e=\int F\,dx.
+$$
+
+如果 material obeys Hooke's Law，graph 是 straight line，因此：
+
+$$
+\boxed{E_e=\frac12Fx}
+$$
+
+对于 spring，使用 $F=kx$：
+
+$$
+\boxed{E_e=\frac12kx^2}.
+$$
+
+卸载时，如果 material 完全 elastic，stored energy 可以 transfer 回 kinetic energy 或 gravitational potential energy；如果发生 plastic deformation，部分 energy transfer 到 thermal energy。
+
+::: {.knowledge-figure}
+![](assets/notes/stretching-materials/elastic-strain-energy.png){fig-alt="Original independently extracted force-extension graph showing elastic strain energy as the area under the graph"}
+:::
+
+::: {.example-card}
+### Worked example / 例题 · Elastic strain energy
+
+一个 spring constant 为 $250\ \mathrm{N\,m^{-1}}$ 的 spring 被伸长 $0.080\ \mathrm{m}$。求 stored elastic strain energy。
+
+$$
+E_e=\frac12kx^2
+=\frac12(250)(0.080)^2
+=0.80\ \mathrm{J}.
+$$
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Hooke's Law
+
+When does Hooke's Law apply?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+在 force-extension graph 的 linear proportional region：$F=kx$。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Stress
+
+What is the equation and unit for tensile stress?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$\text{stress}=F/A$$，unit 是 Pa 或 $\mathrm{N\,m^{-2}}$。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Strain
+
+Does strain have a unit?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+没有。Strain 是 $\Delta L/L$，是 dimensionless ratio。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Young's modulus
+
+What is the gradient of the initial stress-strain graph?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Young's modulus $E$。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Elastic energy
+
+What does the area under a force-extension graph represent?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Work done and elastic strain energy stored：$E_e=\int F\,dx$。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Hooke's Law：$F=kx$，只适用于 linear proportional region。
+- Stress：$F/A$；strain：$\Delta L/L$；Young's modulus：$E=\text{stress}/\text{strain}$。
+- 对 cylindrical wire：$A=\pi d^2/4$；diameter measurement 的 uncertainty 会强烈影响 area。
+- force-extension graph gradient 是 $k$；stress-strain graph 初始 linear gradient 是 $E$。
+- Elastic deformation 在卸载后恢复；plastic deformation 留下 permanent extension。
+- Force-extension graph 下的 area 是 work done / elastic strain energy。
+- Linear spring：$E_e=\frac12Fx=\frac12kx^2$。
+- Core Practical 3 要控制 load、measure diameter/length、避免超过 elastic limit，并讨论 safety 与 uncertainties。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页依据 `1. Mechanics - Materials.pdf` 中 **Stretching Materials** 单元整理，覆盖 `1.27 Hooke's Law` 至 `1.32 Elastic Strain Energy`（PDF pp. 113-137）。页面中的 8 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。
+:::

@@ -1,0 +1,422 @@
+---
+title: "5.7 Gravitational Fields"
+subtitle: "Field strength, potential, orbits and comparison with electric fields / 引力场强度、势、轨道与电场比较"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- describe gravitational fields and their field lines;
+- use gravitational field strength $g=F/m$ and $g=GM/r^2$;
+- apply Newton's Law of Universal Gravitation;
+- distinguish gravitational field strength from gravitational potential;
+- use $V=-GM/r$ and explain why gravitational potential is negative;
+- compare gravitational and electric fields;
+- derive and use equations for circular orbital speed and period.
+
+::: {.study-card}
+### The big picture / 核心思路
+
+A mass creates a gravitational field in the space around it. A second mass in this field experiences an attractive force. For a spherical body, the field outside the body can be modelled as if all its mass were concentrated at its centre.
+
+The main chain of equations is:
+
+$$
+F_g=\frac{Gm_1m_2}{r^2},\qquad
+g=\frac{F_g}{m}=\frac{GM}{r^2},\qquad
+V=-\frac{GM}{r}.
+$$
+
+The same gravitational force provides the centripetal force for a circular orbit.
+
+<span class="tag">Field Strength</span>
+<span class="tag">Inverse Square Law</span>
+<span class="tag">Potential</span>
+<span class="tag">Orbital Motion</span>
+<span class="tag">Electric Field Comparison</span>
+:::
+
+## 5.30 Gravitational Fields / 引力场
+
+A **gravitational field** is a region of space in which an object with mass experiences a gravitational force.
+
+The direction of a gravitational field is the direction of the force on a small positive test mass. Since gravity is always attractive, field lines point towards the centre of the mass producing the field.
+
+For a point mass or spherical mass, the field is radial. Closer field lines represent a stronger field, although field-line diagrams are qualitative rather than a calculation method.
+
+::: {.knowledge-figure}
+![](assets/notes/gravitational-fields/field-lines.png){fig-alt="Original independently extracted diagram showing radial gravitational field lines pointing towards Earth"}
+
+The arrows show the direction of the gravitational force and the acceleration of a test mass placed in the field.
+:::
+
+## 5.31 Gravitational Field Strength / 引力场强度
+
+The **gravitational field strength** at a point is the gravitational force per unit mass:
+
+$$
+g=\frac{F}{m}.
+$$
+
+Units are $\mathrm{N\,kg^{-1}}$, which is equivalent to $\mathrm{m\,s^{-2}}$. Near the Earth's surface, $g\approx9.81\ \mathrm{N\,kg^{-1}}$.
+
+The mass of an object is constant wherever it is, but its weight changes because $g$ changes from one planet or position to another:
+
+$$
+W=mg.
+$$
+
+The surface value of $g$ depends mainly on the planet's mass and radius. A more massive planet tends to have larger $g$, while a larger radius tends to reduce the surface field strength.
+
+::: {.knowledge-figure}
+![](assets/notes/gravitational-fields/earth-jupiter-field-strength.png){fig-alt="Original independently extracted comparison of gravitational force per unit mass on a person at Earth's and Jupiter's surfaces"}
+
+The same person has the same mass on Earth and Jupiter, but a greater weight on Jupiter because $g$ is larger.
+:::
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Mass and weight
+
+An object has weight $10\ \mathrm{N}$ on Earth. Calculate its mass.
+
+$$
+m=\frac{W}{g}=\frac{10}{9.81}=1.02\ \mathrm{kg}\quad(3\ \mathrm{s.f.}).
+$$
+
+**Answer / 答案：** $m=1.02\ \mathrm{kg}$. The mass would remain $1.02\ \mathrm{kg}$ on another planet, but the weight would change.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/gravitational-fields/weight-example.png){fig-alt="Original independently extracted worked example showing calculation of mass from weight and gravitational field strength"}
+:::
+
+### Do not confuse $g$ and $G$ / 区分 $g$ 与 $G$
+
+- $g$ is gravitational field strength. It varies with the mass producing the field and distance from its centre.
+- $G$ is the universal gravitational constant:
+
+$$
+G=6.67\times10^{-11}\ \mathrm{N\,m^2\,kg^{-2}}.
+$$
+
+## 5.32 Newton's Law of Universal Gravitation / 牛顿万有引力定律
+
+The gravitational force between two point masses is
+
+$$
+F_g=\frac{Gm_1m_2}{r^2},
+$$
+
+where $r$ is the distance between the centres of the two masses.
+
+This is an **inverse square law**:
+
+$$
+F_g\propto\frac1{r^2}.
+$$
+
+If the centre-to-centre separation doubles, the gravitational force becomes one quarter as large. The force is always attractive and acts along the line joining the centres.
+
+::: {.knowledge-figure}
+![](assets/notes/gravitational-fields/newton-gravity.png){fig-alt="Original independently extracted diagram showing the attractive gravitational force between two masses"}
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Mass of the Earth
+
+A satellite of mass $6500\ \mathrm{kg}$ is $2000\ \mathrm{km}$ above the Earth's surface. The gravitational force is $37\ \mathrm{kN}$. The Earth's radius is $6400\ \mathrm{km}$. Estimate the Earth's mass.
+
+The centre-to-centre separation is
+
+$$
+r=2000+6400=8400\ \mathrm{km}=8.40\times10^6\ \mathrm{m}.
+$$
+
+Rearranging $F_g=GmM/r^2$:
+
+$$
+M=\frac{F_gr^2}{Gm}
+=\frac{(3.7\times10^4)(8.40\times10^6)^2}{(6.67\times10^{-11})(6500)}
+\approx6.0\times10^{24}\ \mathrm{kg}.
+$$
+
+**Exam check / 检查：** $r$ must be measured from the centre of the Earth, not from its surface.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/gravitational-fields/newton-gravity-example.png){fig-alt="Original independently extracted worked example showing the centre-to-centre distance for a satellite and Earth"}
+:::
+
+## 5.33 Gravitational Field due to a Point Mass / 点质量产生的引力场
+
+For a test mass $m$ at distance $r$ from a point mass $M$:
+
+$$
+F_g=\frac{GMm}{r^2}.
+$$
+
+Since $g=F_g/m$:
+
+$$
+g=\frac{GM}{r^2}.
+$$
+
+The test mass $m$ cancels. Therefore field strength depends on the mass $M$ producing the field and the distance $r$, not on the mass used to test the field.
+
+For a spherical body, use the distance from the centre of the sphere. Outside the body, the point-mass model is valid.
+
+::: {.example-card}
+### Worked example 3 / 例题 3 · Field strength far from Earth
+
+Calculate the Earth's gravitational field strength at a point $1.00\times10^6\ \mathrm{km}$ above the surface. Use $M=6.0\times10^{24}\ \mathrm{kg}$ and Earth radius $6400\ \mathrm{km}$.
+
+The distance from Earth's centre is
+
+$$
+r=(6400+1.00\times10^6)\ \mathrm{km}
+=1.0064\times10^9\ \mathrm{m}.
+$$
+
+$$
+g=\frac{GM}{r^2}
+=\frac{(6.67\times10^{-11})(6.0\times10^{24})}{(1.0064\times10^9)^2}
+\approx4.0\times10^{-4}\ \mathrm{N\,kg^{-1}}.
+$$
+
+The field is much weaker than at Earth's surface because of the inverse square relationship.
+:::
+
+## 5.34 Gravitational Potential for a Radial Field / 径向引力场中的引力势
+
+Near Earth's surface, where the field is approximately uniform, use
+
+$$
+\Delta E_p=mg\Delta h.
+$$
+
+Far from the surface, the field is radial and the gravitational potential is defined relative to infinity:
+
+**Gravitational potential** is the gravitational potential energy per unit mass, or the work done per unit mass in bringing a test mass from infinity to the point.
+
+$$
+V=-\frac{GM}{r}.
+$$
+
+Units are $\mathrm{J\,kg^{-1}}$. The negative sign is important:
+
+- $V=0$ at infinity;
+- gravity is attractive, so positive work is required to move a mass from the field to infinity;
+- closer to the mass, $V$ is more negative;
+- farther from the mass, $V$ increases towards zero.
+
+::: {.knowledge-figure}
+![](assets/notes/gravitational-fields/potential-radial-field.png){fig-alt="Original independently extracted diagram showing gravitational potential becoming less negative as a satellite moves away from Earth"}
+
+An object naturally falls towards lower gravitational potential, becoming more negative as it moves closer to the attracting mass.
+:::
+
+::: {.example-card}
+### Worked example 4 / 例题 4 · Potential at Mars
+
+Mars has radius $3400\ \mathrm{km}$ and mass $6.4\times10^{23}\ \mathrm{kg}$. Find the gravitational potential at its surface.
+
+$$
+r=3400\ \mathrm{km}=3.40\times10^6\ \mathrm{m},
+$$
+
+$$
+V=-\frac{GM}{r}
+=-\frac{(6.67\times10^{-11})(6.4\times10^{23})}{3.40\times10^6}
+\approx-1.3\times10^7\ \mathrm{J\,kg^{-1}}.
+$$
+
+**Answer / 答案：** $V\approx-1.3\times10^7\ \mathrm{J\,kg^{-1}}$.
+:::
+
+Remember the difference:
+
+$$
+g=\frac{GM}{r^2}\quad\text{but}\quad V=-\frac{GM}{r}.
+$$
+
+Both $g$ and $V$ use the distance from the centre of the mass producing the field.
+
+## 5.35 Comparing Electric & Gravitational Fields / 电场与引力场比较
+
+::: {.knowledge-figure}
+![](assets/notes/gravitational-fields/field-comparison-table.png){fig-alt="Original independently extracted comparison table for the origins and types of gravitational and electric forces"}
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/gravitational-fields/field-comparison-strength.png){fig-alt="Original independently extracted comparison of gravitational and electric field strength and field lines"}
+:::
+
+### Similarities / 相似点
+
+- Both forces between point sources obey an inverse square law.
+- Field lines around spherical sources are radial.
+- Uniform gravitational and electric fields have parallel, equally spaced field lines.
+- Radial field strength follows a $1/r^2$ relationship.
+- Radial potential follows a $1/r$ relationship.
+
+### Differences / 不同点
+
+| Feature | Gravitational field | Electric field |
+|---|---|---|
+| Source | Mass | Charge |
+| Force | Always attractive | Attractive or repulsive |
+| Field strength | $g=GM/r^2$ | $E=Q/(4\pi\varepsilon_0r^2)$ |
+| Potential | $V_g=-GM/r$, always negative | $V=Q/(4\pi\varepsilon_0r)$, positive or negative |
+| Work on a test quantity | $\Delta W=m\Delta V_g$ | $\Delta W=Q\Delta V$ |
+| Test quantity | Mass | Charge |
+
+The gravitational force is always attractive because there is no negative gravitational mass in this model. Electric forces can attract unlike charges and repel like charges.
+
+::: {.knowledge-figure}
+![](assets/notes/gravitational-fields/field-comparison-lines.png){fig-alt="Original independently extracted comparison of equipotential surfaces and work done in gravitational and electric fields"}
+:::
+
+## 5.36 Orbital Motion / 轨道运动
+
+For a circular orbit, the gravitational force provides the centripetal force:
+
+$$
+\frac{GMm}{r^2}=\frac{mv^2}{r}.
+$$
+
+The satellite mass cancels:
+
+$$
+v=\sqrt{\frac{GM}{r}}.
+$$
+
+Therefore all satellites at the same orbital radius have the same orbital speed, independent of their mass.
+
+::: {.knowledge-figure}
+![](assets/notes/gravitational-fields/orbital-motion.png){fig-alt="Original independently extracted diagram showing gravitational force providing centripetal force for a satellite orbit"}
+
+The gravitational force points towards the centre and is perpendicular to the instantaneous velocity in a circular orbit. The satellite is continuously accelerating because its velocity direction changes.
+:::
+
+### Orbital period / 轨道周期
+
+The orbital speed is also
+
+$$
+v=\frac{2\pi r}{T}.
+$$
+
+Combining this with $v=\sqrt{GM/r}$ gives
+
+$$
+T=2\pi\sqrt{\frac{r^3}{GM}},
+$$
+
+or
+
+$$
+T^2=\frac{4\pi^2}{GM}r^3.
+$$
+
+Thus $T^2\propto r^3$ for objects orbiting the same central mass. Always use orbital radius from the centre of the body.
+
+### Binary star systems / 双星系统
+
+For two stars orbiting a common point, the separation between their centres is $R_1+R_2$. For star $M_1$ orbiting the centre with radius $R_1$:
+
+$$
+M_1R_1\omega^2=\frac{GM_1M_2}{(R_1+R_2)^2},
+$$
+
+so
+
+$$
+\omega=\sqrt{\frac{GM_2}{R_1(R_1+R_2)^2}},
+\qquad
+T=\frac{2\pi}{\omega}.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/gravitational-fields/binary-star-diagram.png){fig-alt="Original independently extracted diagram showing two stars orbiting a common centre with radii R1 and R2"}
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/gravitational-fields/binary-star-equations.png){fig-alt="Original independently extracted derivation of angular speed for a binary star system"}
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Field strength
+
+What is the definition of gravitational field strength?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Gravitational force per unit mass: $g=F/m$.
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Inverse square law
+
+What happens to gravitational force if centre-to-centre distance doubles?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+It becomes one quarter as large because $F\propto1/r^2$.
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Potential
+
+Why is gravitational potential negative?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Potential is defined as zero at infinity, and positive work must be done against attractive gravity to move a mass from the field to infinity.
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Orbit
+
+What provides the centripetal force for a circular satellite orbit?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The gravitational force from the central body.
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Radius
+
+In $g=GM/r^2$, how should $r$ be measured for a satellite above Earth?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+From the centre of Earth to the satellite, so altitude above the surface plus Earth's radius.
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- $g=F/m$；units $\mathrm{N\,kg^{-1}}$ or $\mathrm{m\,s^{-2}}$。
+- $F_g=Gm_1m_2/r^2$；$r$ is centre-to-centre distance。
+- $g=GM/r^2$；$G=6.67\times10^{-11}\ \mathrm{N\,m^2\,kg^{-2}}$。
+- $V=-GM/r$；gravitational potential is zero at infinity and always negative。
+- Near a uniform field, $\Delta E_p=mg\Delta h$；in a radial field, use $V=-GM/r$。
+- Gravitational force is always attractive; electric force can attract or repel。
+- Circular orbit: $GMm/r^2=mv^2/r$，so $v=\sqrt{GM/r}$。
+- $T=2\pi\sqrt{r^3/(GM)}$；use orbital radius from the centre of the central body。
+
+## Source note / 来源说明
+
+本页面基于：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/5. Thermodynamics, Radiation, Oscillations - Cosmology.pdf`
+
+对应其中 **Gravitational Fields 5.30-5.36**（第 102-121 页）。页面中的 12 张插图均来自这些页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。

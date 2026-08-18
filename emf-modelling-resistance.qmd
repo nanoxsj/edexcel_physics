@@ -1,0 +1,352 @@
+---
+title: "2.8 E.M.F & Modelling Resistance"
+subtitle: "Electromotive force, internal resistance, terminal p.d. and resistance models / electromotive force、internal resistance、terminal p.d. 与 resistance models"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- define **electromotive force (e.m.f.)** as energy supplied per unit charge;
+- distinguish e.m.f. from terminal potential difference;
+- model a real cell using an ideal source and internal resistance;
+- use $V=\varepsilon-Ir$ and interpret an e.m.f. graph;
+- plan and analyse **Core Practical 8: Investigating E.M.F. & Internal Resistance**;
+- explain how resistance changes with temperature and illumination。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+A real cell does not transfer all its supplied energy to the external load。Some energy is dissipated inside the cell because of **internal resistance**：
+
+$$
+\text{source e.m.f.}
+\rightarrow
+\text{internal energy loss}
+\rightarrow
+\text{terminal p.d.}
+\rightarrow
+\text{load power}
+$$
+
+Resistance 还可以随 temperature、illumination 和 material model 改变，因此需要把 circuit model 与 physical mechanism 联系起来。
+
+<span class="tag">E.M.F.</span>
+<span class="tag">Internal resistance</span>
+<span class="tag">Terminal p.d.</span>
+<span class="tag">Lost volts</span>
+<span class="tag">Resistance models</span>
+:::
+
+## 2.8.1 Electromotive force / electromotive force
+
+### Definition / 定义
+
+**Electromotive force**（e.m.f.，symbol $\varepsilon$）是 source 向每 unit charge 提供的 energy：
+
+$$
+\boxed{\varepsilon=\frac{W}{Q}}.
+$$
+
+E.m.f. 的 unit 是 volt，因为 $1\ \mathrm{V}=1\ \mathrm{J\,C^{-1}}$。它不是一种 force，而是 source 中其他 forms of energy（chemical、mechanical、light 等）转化为 electrical energy 的 energy per charge。
+
+Potential difference 也使用 $W/Q$，但语境不同：
+
+- e.m.f.：source **supplies** energy per coulomb；
+- p.d.：component **transfers or dissipates** energy per coulomb。
+
+### Ideal and real sources / ideal 与 real source
+
+Ideal source 有固定 e.m.f.，不会因 current 改变 terminal p.d.。Real source 有 internal resistance $r$，当 current 流过时，部分 energy 在 source 内部转化为 thermal energy。
+
+## 2.8.2 Internal resistance and terminal p.d. / internal resistance 与 terminal p.d.
+
+### Circuit model / circuit model
+
+Real cell 可以 model 为：
+
+- ideal source of e.m.f. $\varepsilon$；
+- series internal resistance $r$；
+- external load resistance $R$。
+
+::: {.knowledge-figure}
+![](assets/notes/emf-modelling-resistance/internal-resistance-model.png){fig-alt="Original independently extracted circuit model showing a source e.m.f., internal resistance and external load"}
+
+Internal resistance 与 load 是 series connection，所以同一个 current $I$ 通过两者。
+:::
+
+### Lost volts / lost volts
+
+Internal resistance 上的 p.d. 是：
+
+$$
+V_{\text{lost}}=Ir.
+$$
+
+由 energy conservation，source e.m.f. 等于 external terminal p.d. 与 internal lost volts 的 sum：
+
+$$
+\boxed{\varepsilon=V+Ir}
+\qquad\Rightarrow\qquad
+\boxed{V=\varepsilon-Ir}.
+$$
+
+其中 $V$ 是 cell 的 **terminal potential difference**。当 cell delivers current 时：
+
+- $I$ 增大，lost volts $Ir$ 增大；
+- terminal p.d. $V$ 减小；
+- no-load condition $I=0$ 时，$V=\varepsilon$。
+
+::: {.knowledge-figure}
+![](assets/notes/emf-modelling-resistance/terminal-pd-circuit.png){fig-alt="Original independently extracted circuit showing e.m.f., internal resistance and terminal potential difference"}
+:::
+
+### External circuit / external circuit
+
+若 external load 是 $R$：
+
+$$
+I=\frac{\varepsilon}{R+r}
+$$
+
+并且：
+
+$$
+V=IR=\frac{\varepsilon R}{R+r}.
+$$
+
+当 $R\gg r$ 时，terminal p.d. 接近 e.m.f.；当 $R$ 很小，较大比例的 energy 在 internal resistance 中损失。
+
+### Worked example / 例题 · Terminal p.d.
+
+一个 cell 的 $\varepsilon=1.50\ \mathrm{V}$、internal resistance $r=2.0\ \Omega$，delivering $I=0.30\ \mathrm{A}$。求 terminal p.d.：
+
+$$
+V=\varepsilon-Ir=1.50-(0.30)(2.0)=0.90\ \mathrm{V}.
+$$
+
+Lost volts 是 $Ir=0.60\ \mathrm{V}$。
+
+## 2.8.3 Core Practical 8: Investigating e.m.f. and internal resistance / 探究 e.m.f. 与 internal resistance
+
+### Aim / 实验目的
+
+测量 cell 的 e.m.f. $\varepsilon$ 和 internal resistance $r$，并验证：
+
+$$
+V=\varepsilon-Ir.
+$$
+
+### Apparatus and method / apparatus 与方法
+
+使用 cell、variable resistor、ammeter、voltmeter、switch 和 connecting wires：
+
+1. 将 voltmeter 跨接 cell，ammeter 和 variable resistor 与 cell series 连接。
+2. 调节 variable resistor，得到一系列不同 currents $I$。
+3. 对每个 setting 记录 current 和 terminal p.d.；读数期间尽量快速，避免 cell temperature 改变。
+4. 画 terminal p.d. $V$ against current $I$ graph。
+
+::: {.knowledge-figure}
+![](assets/notes/emf-modelling-resistance/emf-practical-circuit.png){fig-alt="Original independently extracted circuit for investigating e.m.f. and internal resistance"}
+:::
+
+### Graph analysis / graph 分析
+
+由
+
+$$
+V=\varepsilon-Ir
+$$
+
+与 $y=mx+c$ 对比：
+
+- vertical intercept $c=\varepsilon$；
+- gradient $m=-r$；
+- gradient 的 magnitude 是 internal resistance $r$。
+
+::: {.knowledge-figure}
+![](assets/notes/emf-modelling-resistance/emf-terminal-graph.png){fig-alt="Original independently extracted graph of terminal potential difference against current"}
+
+使用 best-fit line 求 intercept 和 gradient；不要只用单个 reading。
+:::
+
+### Evaluation / evaluation
+
+- 使用多个 loads，覆盖尽可能大的 current range；
+- 每次 reading 后打开 switch，减少 cell heating 和 chemical changes；
+- variable resistor 不要调到过小 resistance，避免过大 current；
+- 用 high-resolution meters，并检查 zero error；
+- extrapolate 到 $I=0$ 时要说明 e.m.f. 是 graph intercept，不一定是直接测得的 point；
+- 若 graph 不接近 straight line，可能是 cell temperature 或 internal chemistry 改变，导致 $r$ 不 constant。
+
+## 2.8.4 Modelling resistance with temperature / temperature 对 resistance 的影响
+
+### Metal conductors / metal conductors
+
+在 metal 中，free electrons 与 lattice ions collisions 造成 resistance。Temperature 增加时，ions vibrate more strongly，electron collisions 增多，因此 resistance 增大。
+
+::: {.knowledge-figure}
+![](assets/notes/emf-modelling-resistance/temperature-resistance-model.png){fig-alt="Original independently extracted model showing increased metal-ion vibration and resistance at higher temperature"}
+:::
+
+在有限 temperature range 内，metal resistance 可以近似为：
+
+$$
+\boxed{R=R_0(1+\alpha\Delta T)}
+$$
+
+其中 $R_0$ 是 reference temperature 的 resistance，$\alpha$ 是 temperature coefficient of resistance，unit $\mathrm{K^{-1}}$ 或 $^\circ\mathrm{C^{-1}}$。
+
+### Filament lamp / filament lamp
+
+Filament lamp 是 **non-ohmic** component：current 增加，filament temperature 升高，resistance 增加，所以 $I-V$ graph 的 gradient 改变。
+
+::: {.knowledge-figure}
+![](assets/notes/emf-modelling-resistance/filament-temperature-graph.png){fig-alt="Original independently extracted I-V characteristic for a filament lamp showing temperature dependence"}
+:::
+
+注意 filament lamp 的 instantaneous resistance 是 $R=V/I$；graph 的 gradient 只有在 $V-I$ graph 中才等于 resistance，若是 $I-V$ graph，gradient 是 conductance 的 local value。
+
+## 2.8.5 Thermistors / thermistors
+
+### NTC thermistor / NTC thermistor
+
+常见 thermistor 是 **negative temperature coefficient (NTC)** device：
+
+$$
+\text{temperature}\uparrow
+\Rightarrow
+R_{\text{thermistor}}\downarrow.
+$$
+
+Temperature 增加时，semiconductor 中可参与 conduction 的 charge carriers 增多，resistance 减小。
+
+::: {.knowledge-figure}
+![](assets/notes/emf-modelling-resistance/thermistor-temperature-model.png){fig-alt="Original independently extracted diagram showing thermistor resistance at low and high temperatures"}
+:::
+
+Thermistor 的 $R-T$ relationship 通常不是 straight line，因此应使用 calibration graph 或题目给出的 data，而不是假定 constant $\alpha$。
+
+### Thermistor potential divider / thermistor divider
+
+Thermistor 与 fixed resistor 组成 potential divider 可以建立 temperature sensor：
+
+1. temperature 改变；
+2. thermistor resistance 改变；
+3. divider output p.d. 改变；
+4. output 可输入 control circuit。
+
+将 thermistor 放在 divider 的 upper 或 lower branch，会改变 temperature 增加时 output voltage 的方向。
+
+## 2.8.6 Resistance and illumination / resistance 与 illumination
+
+### LDR / light-dependent resistor
+
+LDR 的 resistance 随 light intensity 增大而减小：
+
+$$
+\text{illumination}\uparrow
+\Rightarrow
+R_{\text{LDR}}\downarrow.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/emf-modelling-resistance/ldr-illumination.png){fig-alt="Original independently extracted diagram showing an LDR resistance decreasing when illumination increases"}
+:::
+
+LDR 常用于 automatic lights、security systems 和 light sensors。与 fixed resistor 组成 potential divider 后，output p.d. 会随 illumination 改变。
+
+::: {.knowledge-figure}
+![](assets/notes/emf-modelling-resistance/ldr-resistance-graph.png){fig-alt="Original independently extracted graph showing LDR resistance decreasing as light intensity increases"}
+:::
+
+### Model limitations / model limitations
+
+理想 equations 可以预测趋势，但实际 sensor：
+
+- thermistor 和 LDR 的 characteristics 通常 non-linear；
+- response 可能受 temperature、wavelength、hysteresis 和 self-heating 影响；
+- potential-divider output 还受 voltmeter/load resistance 的 loading effect 影响；
+- circuit design 必须根据 desired output range 选择 fixed resistor。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · E.m.f.
+
+What does an e.m.f. of $2.0\ \mathrm{V}$ mean?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The source supplies $2.0\ \mathrm{J}$ of energy per coulomb of charge。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Internal resistance
+
+What happens to terminal p.d. as current drawn from a real cell increases?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Terminal p.d. decreases because lost volts $Ir$ increases。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Graph
+
+For a graph of terminal p.d. $V$ against current $I$，what are the intercept and gradient?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Vertical intercept is $\varepsilon$；gradient is $-r$。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Metals
+
+Why does a metal's resistance increase when temperature rises?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Metal ions vibrate more strongly，so electrons undergo more collisions。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Thermistor
+
+What is the temperature coefficient sign for a common NTC thermistor?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Negative：resistance decreases as temperature increases。
+</details>
+:::
+
+::: {.question-card}
+### Check 6 / 检查 6 · LDR
+
+What happens to an LDR's resistance when illumination increases?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Resistance decreases；the divider position determines whether output p.d. rises or falls。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- E.m.f. 是 source supplied energy per coulomb；terminal p.d. 是 load receives energy per coulomb。
+- Real cell 使用 $V=\varepsilon-Ir$；lost volts 是 $Ir$，不是 $Ir^2$。
+- $V$ against $I$ graph 的 intercept 是 $\varepsilon$，gradient 是 $-r$。
+- Core Practical 8 中使用 variable load 改变 current，并控制 cell heating。
+- Metal resistance 随 temperature 增加而增加；NTC thermistor 和 LDR 的 resistance 随对应 stimulus 增加而减小。
+- 非线性 sensor 要用 calibration/data，不能直接套用 fixed resistor 的 constant-$R$ 模型。
+- Potential-divider questions 先判断 sensor resistance trend，再代入 output-divider equation。
+
+## Source note / 资料说明
+
+本页依据 `2. Waves - Electricity.pdf` 中 **E.M.F. & Modelling Resistance**（2.46–2.51，PDF pp.157–181）整理。页面中的 diagrams 均从原始 PDF 独立提取并保存为可单独引用的 PNG；正文以中文解释，专业词汇保留 English。

@@ -1,0 +1,324 @@
+---
+title: "4.7 Particle Interaction & Conservation"
+subtitle: "Quantum numbers, conservation laws and allowed particle interactions / 量子数、守恒定律与允许的粒子相互作用"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- 使用 **Conservation of Charge** 判断 particle interaction 是否 allowed；
+- 使用 **Baryon Number** 与 **Lepton Number** 检查 decay equations；
+- 检查 energy、momentum 与 quantum numbers 是否在 interaction 两侧相等；
+- 记住 quarks、baryons、mesons、leptons、antiparticles 的 charge、baryon number 和 lepton number；
+- 使用 conservation laws 找出未知 particle 的 identity；
+- 解释 beta-minus decay 中 charge、baryon number 和 lepton number 的 conservation。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Particle interaction 是否可能发生，不只取决于图像或直觉，而取决于一组 **conservation laws**。把 reaction equation 左、右两侧的 quantum numbers 分别相加；只要有一个必须守恒的量不相等，interaction 就不 allowed。
+
+本专题的 standard checklist：
+
+$$Q,\qquad B,\qquad L,\qquad E,\qquad p.$$
+
+其中 $Q$ 是 charge，$B$ 是 baryon number，$L$ 是 lepton number，$E$ 是 energy（包括 mass-energy），$p$ 是 momentum。
+
+<span class="tag">Conservation of Charge</span>
+<span class="tag">Baryon Number</span>
+<span class="tag">Lepton Number</span>
+<span class="tag">Energy</span>
+<span class="tag">Momentum</span>
+:::
+
+## Quantum Numbers / 量子数
+
+::: {.formula-panel}
+### Values used in particle interactions
+
+Quantum number 是用来分类 particle 的 discrete number。考试中最常用的三种 quantum numbers 如下：
+
+| Particle type | Charge $Q/e$ | Baryon number $B$ | Lepton number $L$ |
+|---|---:|---:|---:|
+| Baryon, e.g. proton/neutron | depends on particle | $+1$ | $0$ |
+| Anti-baryon, e.g. antiproton | opposite charge | $-1$ | $0$ |
+| Meson, e.g. pion/kaon | depends on particle | $0$ | $0$ |
+| Lepton, e.g. electron/neutrino | depends on particle | $0$ | $+1$ |
+| Anti-lepton, e.g. positron/antineutrino | opposite charge | $0$ | $-1$ |
+| Photon | $0$ | $0$ | $0$ |
+
+补充：up、down、strange quarks 的 baryon number 是 $+1/3$；对应 antiquarks 是 $-1/3$。一个 baryon 的 three quarks 加起来才得到 integer baryon number $+1$。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/particle-interaction/baryon-number.png){fig-alt="Original independently extracted diagram showing baryon number for baryons, antibaryons, mesons and leptons"}
+
+**Baryon number** 只由 particle 是否是 baryon、anti-baryon 或 neither 决定；mesons 和 leptons 的 $B=0$。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/particle-interaction/lepton-number.png){fig-alt="Original independently extracted diagram showing lepton number for leptons, antileptons, baryons and mesons"}
+
+**Lepton number** 与 electric charge 不同：electron 的 charge 是 $-1$，但 lepton number 是 $+1$；positron 的 lepton number 是 $-1$。
+:::
+
+## Conservation of Charge / 电荷守恒
+
+::: {.study-card}
+### Charge conservation rule
+
+一个 allowed interaction 中，所有 particles 的 total charge 必须相等：
+
+$$\sum Q_{\mathrm{before}}=\sum Q_{\mathrm{after}}.$$
+
+常见 charges：
+
+- proton：$+1$；
+- electron：$-1$；
+- positron：$+1$；
+- up quark：$+2/3$；
+- down quark：$-1/3$；
+- photon、neutrino：$0$。
+
+不要把 charge sign 和 lepton number sign 混淆；一个 electron 的 $Q=-1$，但 $L=+1$。
+:::
+
+## Conservation of Baryon Number / 重子数守恒
+
+::: {.study-card}
+### Baryon number conservation rule
+
+**Baryon number** $B$ 等于 interaction 中 baryon number 的代数总和：
+
+$$\sum B_{\mathrm{before}}=\sum B_{\mathrm{after}}.$$
+
+- Baryon：$B=+1$；
+- anti-baryon：$B=-1$；
+- meson、lepton、photon：$B=0$；
+- quark：$B=+1/3$；antiquark：$B=-1/3$。
+
+Baryons 由 three quarks 构成；anti-baryons 由 three antiquarks 构成。不能用一个 quark 与两个 antiquarks 组成 baryon，因为 baryon number 会变成非 integer。
+:::
+
+## Conservation of Lepton Number / 轻子数守恒
+
+::: {.study-card}
+### Lepton number conservation rule
+
+**Lepton number** $L$ 也必须守恒：
+
+$$\sum L_{\mathrm{before}}=\sum L_{\mathrm{after}}.$$
+
+- Lepton：$L=+1$；
+- anti-lepton：$L=-1$；
+- baryon、meson、photon：$L=0$。
+
+在更详细的 particle physics 中，还可以分别检查 electron lepton number、muon lepton number 等 family numbers；但本专题首先要求掌握 total lepton number 和各粒子的 sign。
+:::
+
+## Beta-minus Decay / Beta-minus 衰变
+
+::: {.formula-panel}
+### Quark model of $\beta^-$ decay
+
+Beta-minus decay 的 particle equation 是
+
+$$n\rightarrow p+e^-+\bar{\nu}_e.$$
+
+在 quark level，一个 down quark 转换为 up quark：
+
+$$d\rightarrow u+e^-+\bar{\nu}_e.$$
+
+Neutron 的 composition 是 $udd$，proton 的 composition 是 $uud$。因此 neutron 转换成 proton，同时产生 electron 和 electron antineutrino。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/particle-interaction/beta-decay-charge-example.png){fig-alt="Original independently extracted worked example proving charge conservation in beta-minus decay"}
+
+图中逐步验证 beta-minus decay 的 charge conservation：neutron charge $0$，右侧 proton、electron 和 antineutrino 的 total charge 也是 $0$。
+:::
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Check beta-minus decay
+
+验证
+
+$$n\rightarrow p+e^-+\bar{\nu}_e$$
+
+中的 charge、baryon number 和 lepton number 是否守恒。
+
+**Solution / 解**
+
+Charge：
+
+$$0=+1+(-1)+0=0.$$
+
+Baryon number：
+
+$$+1=+1+0+0.$$
+
+Lepton number：
+
+$$0=0+(+1)+(-1)=0.$$
+
+因此这三个 quantum numbers 都 conserved。
+:::
+
+## Checking a Proposed Interaction / 判断反应是否允许
+
+::: {.study-card}
+### A reliable exam method / 考试步骤
+
+对于 reaction equation：
+
+1. 写出 left-hand side 与 right-hand side 的所有 particle values。
+2. 分别计算 total charge $Q$。
+3. 分别计算 total baryon number $B$。
+4. 分别计算 total lepton number $L$。
+5. 需要时再检查 energy/mass-energy 与 momentum。
+6. 只要其中一个必须守恒的量不相等，就写明 interaction is not permitted。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/particle-interaction/baryon-conservation-example.png){fig-alt="Original independently extracted worked example showing baryon number conservation"}
+
+判断 conservation 时，不要只检查 electric charge；baryon number 或 lepton number 不守恒同样会使 reaction forbidden。
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · A forbidden antiproton reaction
+
+判断下列 proposed reaction 是否 permitted：
+
+$$p+p\rightarrow p+p+\pi^++\bar p.$$
+
+**Solution / 解**
+
+Charge：
+
+$$Q_{\mathrm{left}}=+1+1=+2,$$
+
+$$Q_{\mathrm{right}}=+1+1+1-1=+2,$$
+
+所以 charge conserved。
+
+Baryon number：
+
+$$B_{\mathrm{left}}=+1+1=+2,$$
+
+$$B_{\mathrm{right}}=+1+1+0-1=+1.$$
+
+Baryon number 不相等，因此 reaction **not permitted**，即使 charge 是 conserved。
+:::
+
+::: {.example-card}
+### Worked example 3 / 例题 3 · Identifying an unknown neutrino
+
+已知 reaction 中 lepton number 必须 conserved：
+
+$$\mu^-\rightarrow e^-+\bar{\nu}_e+X.$$
+
+判断 $X$ 应为 $\nu_\mu$ 还是 $\bar{\nu}_\mu$。
+
+**Solution / 解**
+
+按 lepton family number：initial $\mu^-$ 有 muon lepton number $+1$。Right side 中 $\bar{\nu}_e$ 的 electron lepton number $-1$ 与 $e^-$ 的 $+1$ 相互抵消，因此 $X$ 必须提供 muon lepton number $+1$。
+
+所以 $X=\nu_\mu$，不是 $\bar{\nu}_\mu$。
+:::
+
+## Conservation of Energy and Momentum / 能量与动量守恒
+
+::: {.formula-panel}
+### Complete conservation check
+
+Particle interactions 还必须满足：
+
+$$\sum E_{\mathrm{before}}=\sum E_{\mathrm{after}},$$
+
+$$\sum \vec p_{\mathrm{before}}=\sum \vec p_{\mathrm{after}}.$$
+
+Energy 可以在 rest mass energy、kinetic energy、photon energy 和 other forms 之间转换，但 total energy conserved。Momentum 是 vector，magnitude 与 direction 都必须考虑。
+
+在 reaction 中产生 particle-antiparticle pair 时，需要同时检查 charge、baryon number、lepton number、energy 和 momentum；不能只看 rest mass energy 是否足够。
+:::
+
+::: {.study-card}
+### Important distinction / 重要区分
+
+- **Charge** 是 electric property；
+- **Baryon number** 用来标记 baryons 和 anti-baryons；
+- **Lepton number** 用来标记 leptons 和 anti-leptons；
+- particle 的 charge 为 zero 不代表它一定是 its own antiparticle；
+- mass-energy 可以转化，但 conservation laws 仍然必须同时满足。
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Quantum numbers
+
+一个 proton、一个 electron 和一个 antineutrino 的 total baryon number 与 total lepton number 分别是多少？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$B=+1+0+0=+1,$$
+
+$$L=0+(+1)+(-1)=0.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Allowed interaction
+
+判断 $n\rightarrow p+e^-+\bar{\nu}_e$ 是否 conserve charge。
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Left charge $0$；right charge $+1-1+0=0$，所以 charge conserved。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Baryon number
+
+一个 proposed reaction 的 left side baryon number 是 $+2$，right side 是 $+1$。即使 charge 与 energy 都 conserved，这个 reaction 能否发生？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+不能。Baryon number 不 conserved，因此 reaction is not permitted。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Lepton sign
+
+Electron 的 electric charge 是 $-1$，它的 lepton number 是 $+1$ 还是 $-1$？Positron 呢？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Electron：$L=+1$；positron 是 anti-lepton：$L=-1$。Lepton number sign 与 electric charge sign 不是同一个定义。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- 每个 particle interaction 都要检查 $Q$、$B$、$L$、energy 和 momentum。
+- Proton/neutron 是 baryons：$B=+1$；antibaryons：$B=-1$。
+- Leptons：$L=+1$；anti-leptons：$L=-1$。
+- Electron 的 $Q=-1$ 但 $L=+1$；positron 的 $Q=+1$ 但 $L=-1$。
+- Beta-minus decay：$n\rightarrow p+e^-+\bar{\nu}_e$。
+- Charge conserved 不代表 reaction 一定 allowed；还要检查 baryon/lepton number。
+- Unknown particle 可通过让 quantum numbers 两侧相等来 identify。
+- Energy 可以转化为 mass-energy，但 total energy 与 momentum 仍守恒。
+
+## Source note / 来源说明
+
+::: {.source-card}
+本页面基于本地 Edexcel revision note 的 **Applying Conservation Laws / Particle Interaction Equations** 部分（原讲义第 157-161 页）：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/4. Further Mechanics, Fields - Particles.pdf`
+
+页面中的 4 张插图均来自该 PDF 第 157-161 页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。
+:::

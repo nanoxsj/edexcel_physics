@@ -1,0 +1,127 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - motion.qmd
+    - force-and-momentum.qmd
+    - moments.qmd
+    - work-energy-power.qmd
+    - density-upthrust-viscous-drag.qmd
+    - stretching-materials.qmd
+    - transverse-longitudinal-waves.qmd
+    - interference-stationary-waves.qmd
+    - refraction-reflection-polarisation.qmd
+    - waves-electrons-photons.qmd
+    - photoelectric-atomic-spectra.qmd
+    - current-potential-resistance-power.qmd
+    - resistance-resistivity-potential-dividers.qmd
+    - emf-modelling-resistance.qmd
+    - momentum-and-impulse.qmd
+    - circular-motion.qmd
+    - electric-field.qmd
+    - capacitance.qmd
+    - magnetic-field.qmd
+    - exploring-structure.qmd
+    - particle-interaction.qmd
+    - thermal-energy-transfer.qmd
+    - kinetic-theory.qmd
+    - nuclear-fusion-fission.qmd
+    - radioactivity-decay.qmd
+    - simple-harmonic-motion.qmd
+    - resonance.qmd
+    - gravitational-fields.qmd
+    - black-body-radiation.qmd
+    - astronomy.qmd
+    - cosmology.qmd
+    - practical-skills-planning.qmd
+    - practical-skills-implementation.qmd
+    - practical-skills-analysis.qmd
+
+website:
+  title: "Edexcel International A Level Physics"
+  page-navigation: true
+  sidebar:
+    style: "docked"
+    search: true
+    contents:
+      - href: index.qmd
+        text: "学习首页"
+      - href: motion.qmd
+        text: "1.1 Motion"
+      - href: force-and-momentum.qmd
+        text: "1.2 Force & Momentum"
+      - href: moments.qmd
+        text: "1.3 Moments"
+      - href: work-energy-power.qmd
+        text: "1.4 Work, Energy & Power"
+      - href: density-upthrust-viscous-drag.qmd
+        text: "1.5 Density, Upthrust & Viscous Drag"
+      - href: stretching-materials.qmd
+        text: "1.6 Stretching Materials"
+      - href: transverse-longitudinal-waves.qmd
+        text: "2.1 Transverse & Longitudinal Waves"
+      - href: interference-stationary-waves.qmd
+        text: "2.2 Interference & Stationary Waves"
+      - href: refraction-reflection-polarisation.qmd
+        text: "2.3 Refraction, Reflection & Polarisation"
+      - href: waves-electrons-photons.qmd
+        text: "2.4 Waves, Electrons & Photons"
+      - href: photoelectric-atomic-spectra.qmd
+        text: "2.5 The Photoelectric Effect & Atomic Spectra"
+      - href: current-potential-resistance-power.qmd
+        text: "2.6 Current, Potential Difference, Resistance & Power"
+      - href: resistance-resistivity-potential-dividers.qmd
+        text: "2.7 Resistance, Resistivity & Potential Dividers"
+      - href: emf-modelling-resistance.qmd
+        text: "2.8 E.M.F & Modelling Resistance"
+      - href: momentum-and-impulse.qmd
+        text: "4.1 Momentum & Impulse"
+      - href: circular-motion.qmd
+        text: "4.2 Circular Motion"
+      - href: electric-field.qmd
+        text: "4.3 Electric Field"
+      - href: capacitance.qmd
+        text: "4.4 Capacitance"
+      - href: magnetic-field.qmd
+        text: "4.5 Magnetic Field"
+      - href: exploring-structure.qmd
+        text: "4.6 Exploring the Structure of Matter"
+      - href: particle-interaction.qmd
+        text: "4.7 Particle Interaction & Conservation"
+      - href: thermal-energy-transfer.qmd
+        text: "5.1 Thermal Energy Transfer"
+      - href: kinetic-theory.qmd
+        text: "5.2 Kinetic Theory & Ideal Gas"
+      - href: nuclear-fusion-fission.qmd
+        text: "5.3 Nuclear Fusion & Fission"
+      - href: radioactivity-decay.qmd
+        text: "5.4 Radioactivity Decay"
+      - href: simple-harmonic-motion.qmd
+        text: "5.5 Simple Harmonic Motion"
+      - href: resonance.qmd
+        text: "5.6 Resonance"
+      - href: gravitational-fields.qmd
+        text: "5.7 Gravitational Fields"
+      - href: black-body-radiation.qmd
+        text: "5.8 Black Body Radiation"
+      - href: astronomy.qmd
+        text: "5.9 Astronomy"
+      - href: cosmology.qmd
+        text: "5.10 Cosmology"
+      - href: practical-skills-planning.qmd
+        text: "6.1 Practical Skills: Planning"
+      - href: practical-skills-implementation.qmd
+        text: "6.2 Practical Skills: Implementation & Measurements"
+      - href: practical-skills-analysis.qmd
+        text: "6.3 Practical Skills: Analysis"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    css: styles.css
+
+lang: en

@@ -1,0 +1,421 @@
+---
+title: "2.6 Current, Potential Difference, Resistance & Power"
+subtitle: "Charge flow, circuit rules, resistance, electrical power and I-V characteristics / charge flow、circuit rules、resistance、electrical power 与 I-V characteristics"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- define electric current and use $I=\Delta Q/\Delta t$;
+- explain conventional current and electron flow;
+- define potential difference as work done per unit charge;
+- use $R=V/I$ and identify when Ohm's law applies;
+- apply charge and energy conservation rules to circuits;
+- calculate equivalent resistance in series and parallel;
+- use electrical power equations and interpret I-V characteristics。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Circuit questions 可以按 energy 和 charge 两条主线处理：
+
+$$
+\text{charge flow}
+\rightarrow
+\text{current}
+\rightarrow
+\text{potential difference}
+\rightarrow
+\text{resistance}
+\rightarrow
+\text{power and energy transfer}
+$$
+
+节点处 charge conserved；闭合 loop 中 energy conserved。先识别 circuit structure，再选择合适的 equation。
+
+<span class="tag">Current</span>
+<span class="tag">Potential difference</span>
+<span class="tag">Resistance</span>
+<span class="tag">Power</span>
+<span class="tag">I-V characteristics</span>
+:::
+
+## 2.6.1 Electric current and charge flow / electric current 与 charge flow
+
+### Definition / 定义
+
+Electric current 是 charge flow rate：
+
+$$
+\boxed{I=\frac{\Delta Q}{\Delta t}}
+$$
+
+其中 $I$ 的 unit 是 ampere（A），$Q$ 是 charge（C），$t$ 是 time（s）。
+
+$$
+1\ \mathrm{A}=1\ \mathrm{C\,s^{-1}}.
+$$
+
+若 current 恒定，$Q=It$；若 current 随时间变化，$Q$ 是 $I-t$ graph 下的 area。
+
+::: {.knowledge-figure}
+![](assets/notes/current-potential-resistance-power/current-charge.png){fig-alt="Original independently extracted diagram showing the relationship between charge, current and time"}
+:::
+
+### Conventional current and electron flow / conventional current 与 electron flow
+
+在 metal conductor 中，mobile charge carriers 是 electrons：
+
+- **electron flow** 从 negative terminal 向 positive terminal；
+- **conventional current** 定义为 positive charge flow direction，因此从 positive terminal 向 negative terminal。
+
+Circuit diagrams 和 circuit equations 默认使用 conventional current。Electron flow 的方向与 conventional current 相反，但 current 的 magnitude 使用同一个 $I$。
+
+::: {.knowledge-figure}
+![](assets/notes/current-potential-resistance-power/current-flow.png){fig-alt="Original independently extracted diagram showing charge flow through a conductor"}
+
+不要把 conventional current direction 与 electron drift direction 混淆。
+:::
+
+### Worked example / 例题 · Charge passing a point
+
+一个 component 中的 current 是 $0.25\ \mathrm{A}$，持续 $3.0\ \mathrm{min}$。通过 component 的 charge 为：
+
+$$
+Q=It=(0.25)(3.0\times60)=45\ \mathrm{C}.
+$$
+
+## 2.6.2 Potential difference / potential difference
+
+### Definition / 定义
+
+Potential difference（p.d.）是每 unit charge 在 component 中 transfer 的 energy：
+
+$$
+\boxed{V=\frac{W}{Q}}
+$$
+
+其中 $V$ 的 unit 是 volt（V），$W$ 是 work done/energy transferred（J），$Q$ 是 charge（C）。
+
+$$
+1\ \mathrm{V}=1\ \mathrm{J\,C^{-1}}.
+$$
+
+如果 charge $Q$ 通过 potential difference $V$：
+
+$$
+\boxed{W=QV}.
+$$
+
+Potential difference 是 energy transfer per coulomb，不是 current；current 是 charge flow per second。
+
+### Measuring p.d. / 测量 p.d.
+
+Voltmeter 必须与被测 component **in parallel** 连接，测量 component 两端的 energy transfer per coulomb。Ideal voltmeter 的 resistance 很大，因此通过 voltmeter 的 current 很小。
+
+::: {.knowledge-figure}
+![](assets/notes/current-potential-resistance-power/voltage-measurement.png){fig-alt="Original independently extracted circuit showing voltmeters connected in parallel across components"}
+
+Voltmeter 跨接 component；若把它 series 连接，circuit 的 current 会受到不合理影响。
+:::
+
+### Worked example / 例题 · Energy transfer
+
+一个 $6.0\ \mathrm{V}$ motor 在其中传递 $20\ \mathrm{C}$ charge。Energy transferred 为：
+
+$$
+W=QV=(20)(6.0)=120\ \mathrm{J}.
+$$
+
+## 2.6.3 Resistance and Ohm's law / resistance 与 Ohm's law
+
+### Resistance / resistance 定义
+
+Resistance 是 potential difference 与 current 的 ratio：
+
+$$
+\boxed{R=\frac{V}{I}}.
+$$
+
+Unit 是 ohm（$\Omega$）：
+
+$$
+1\ \Omega=1\ \mathrm{V\,A^{-1}}.
+$$
+
+Resistance 越大，在同一个 p.d. 下 current 越小。
+
+::: {.knowledge-figure}
+![](assets/notes/current-potential-resistance-power/resistance-measurement.png){fig-alt="Original independently extracted circuit showing an ammeter in series and a voltmeter across a component"}
+
+测量 resistance 时，ammeter series、voltmeter parallel，并使用 $R=V/I$。
+:::
+
+### Ohm's law / Ohm's law
+
+在 temperature 和其他 physical conditions 保持 constant 时，若 current 与 p.d. 成正比，则 component obeys **Ohm's law**：
+
+$$
+V\propto I
+\qquad\text{and}\qquad
+R=\text{constant}.
+$$
+
+对 ohmic conductor，$I-V$ graph 是 straight line through the origin。若 component 发热，temperature 改变，resistance 可能不再 constant。
+
+### Measuring resistance / 实验测量
+
+可调 power supply、ammeter、voltmeter、component 和 variable resistor 组成 circuit：
+
+1. 从 low p.d. 开始，记录多个 $V$ 与 $I$ readings；
+2. 逐渐增加 p.d.，避免 component 过热；
+3. 对每个 p.d. 记录 current，必要时正负方向都测量；
+4. 画 $I$ against $V$ 或 $V$ against $I$ graph，并由 gradient 判断 resistance；
+5. 若 $I$ against $V$，gradient 是 $1/R$；若 $V$ against $I$，gradient 是 $R$。
+
+## 2.6.4 Conservation of charge and energy in circuits / circuits 中的 conservation
+
+### Charge conservation at a junction / junction rule
+
+Charge 不能在 junction 中凭空产生或消失，因此：
+
+$$
+\boxed{\sum I_{\text{in}}=\sum I_{\text{out}}}.
+$$
+
+这就是 **Kirchhoff's first law**。在 series circuit 中 current everywhere same；在 parallel circuit 中 total current 等于 branches currents 的 sum。
+
+::: {.knowledge-figure}
+![](assets/notes/current-potential-resistance-power/charge-conservation.png){fig-alt="Original independently extracted circuit diagram illustrating charge conservation at a junction"}
+:::
+
+### Energy conservation in a loop / loop rule
+
+在一个 complete loop 中，supply 提供的 energy per coulomb 等于 components 消耗的 energy per coulomb：
+
+$$
+\boxed{\sum \text{p.d. rises}=\sum \text{p.d. drops}}.
+$$
+
+这就是 **Kirchhoff's second law**。对 series components：
+
+$$
+V_{\text{supply}}=V_1+V_2+\cdots.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/current-potential-resistance-power/energy-conservation.png){fig-alt="Original independently extracted circuit diagram illustrating energy conservation and voltage drops in a loop"}
+:::
+
+在 parallel branches 中，每一 branch 两端连接相同 pair of nodes，因此：
+
+$$
+V_{\text{branch 1}}=V_{\text{branch 2}}=V_{\text{supply}}.
+$$
+
+## 2.6.5 Series and parallel resistance / series 与 parallel resistance
+
+### Series combination / series combination
+
+Series circuit 中同一 current 通过每个 resistor，equivalent resistance 为：
+
+$$
+\boxed{R_{\text{total}}=R_1+R_2+\cdots}.
+$$
+
+加上 resistor 会增加 total resistance；在 fixed supply p.d. 下，total current 减小。
+
+### Parallel combination / parallel combination
+
+Parallel circuit 中每个 branch 的 p.d. 相同，current 分流：
+
+$$
+\boxed{\frac{1}{R_{\text{total}}}=\frac{1}{R_1}+\frac{1}{R_2}+\cdots}.
+$$
+
+对于两个 resistors：
+
+$$
+\boxed{R_{\text{total}}=\frac{R_1R_2}{R_1+R_2}}.
+$$
+
+Parallel equivalent resistance 小于最小的 individual resistance。
+
+::: {.knowledge-figure}
+![](assets/notes/current-potential-resistance-power/series-circuit.png){fig-alt="Original independently extracted circuit showing voltage measurements in two series loops"}
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/current-potential-resistance-power/parallel-circuit.png){fig-alt="Original independently extracted diagram showing a parallel resistor arrangement"}
+:::
+
+### Worked example / 例题 · Equivalent resistance
+
+两个 resistors $6.0\ \Omega$ 与 $3.0\ \Omega$ parallel：
+
+$$
+R=\frac{(6.0)(3.0)}{6.0+3.0}=2.0\ \Omega.
+$$
+
+若 supply p.d. 是 $12\ \mathrm{V}$：
+
+$$
+I_{\text{total}}=\frac{V}{R}=\frac{12}{2.0}=6.0\ \mathrm{A}.
+$$
+
+## 2.6.6 Electrical power and energy / electrical power 与 energy
+
+### Power equations / power equations
+
+Electrical power 是 energy transfer rate：
+
+$$
+P=\frac{W}{t}.
+$$
+
+因为 $W=QV$ 且 $I=Q/t$：
+
+$$
+\boxed{P=VI}.
+$$
+
+结合 $V=IR$ 可得：
+
+$$
+\boxed{P=I^2R}
+\qquad\text{and}\qquad
+\boxed{P=\frac{V^2}{R}}.
+$$
+
+Electrical energy transferred over time $t$：
+
+$$
+\boxed{W=Pt=VIt}.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/current-potential-resistance-power/power-equations.png){fig-alt="Original independently extracted equations for electrical power in terms of current, resistance and potential difference"}
+:::
+
+### Worked example / 例题 · Power and energy
+
+一个 $12\ \mathrm{V}$ heater 的 current 是 $4.0\ \mathrm{A}$。求 power 和运行 $5.0\ \mathrm{min}$ 的 energy transfer：
+
+$$
+P=VI=(12)(4.0)=48\ \mathrm{W}.
+$$
+
+$$
+W=Pt=(48)(5.0\times60)=1.44\times10^4\ \mathrm{J}.
+$$
+
+## 2.6.7 Current-potential difference graphs / I-V characteristics
+
+### Resistor / ohmic resistor
+
+Ideal fixed resistor 在 constant temperature 下的 $I-V$ graph 是 straight line through origin，positive 和 negative p.d. 下 behaviour 对称。Graph 的 gradient 为 $1/R$，所以 resistance 越小，$I$ against $V$ graph 越 steep。
+
+### Filament lamp / filament lamp
+
+Filament lamp 的 current 增加时 filament temperature 升高，metal ions 的 vibration 增强，resistance 增加。因此 $I-V$ graph 是 curved，gradient 逐渐减小；它是 non-ohmic device。
+
+::: {.knowledge-figure}
+![](assets/notes/current-potential-resistance-power/iv-filament.png){fig-alt="Original independently extracted I-V graph for a filament lamp"}
+:::
+
+### Semiconductor diode / semiconductor diode
+
+Diode 允许 current 主要沿一个 direction 流动：
+
+- forward bias 下，超过 turn-on region 后 current rapidly increases；
+- reverse bias 下 current 很小，直到可能发生 breakdown；
+- 正向和反向 I-V characteristics 不对称。
+
+::: {.knowledge-figure}
+![](assets/notes/current-potential-resistance-power/iv-resistor-diode.png){fig-alt="Original independently extracted comparison of I-V characteristics for a resistor and semiconductor diode"}
+
+判断 graph 时看 gradient 是否 constant，以及 positive/negative p.d. 两侧是否对称。
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Current
+
+What charge passes a point in $20\ \mathrm{s}$ when current is $0.30\ \mathrm{A}$?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$Q=It=(0.30)(20)=6.0\ \mathrm{C}.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Potential difference
+
+What does a potential difference of $1\ \mathrm{V}$ mean?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Each coulomb transfers $1\ \mathrm{J}$ of energy。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Resistance
+
+What is the resistance of a component with $V=6.0\ \mathrm{V}$ and $I=0.50\ \mathrm{A}$?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$R=V/I=6.0/0.50=12\ \Omega.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Junction rule
+
+At a junction, $2.0\ \mathrm{A}$ and $0.50\ \mathrm{A}$ enter. What total current leaves?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$I_{\text{out}}=2.0+0.50=2.50\ \mathrm{A}.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Power
+
+Which equation gives the power of a $10\ \Omega$ resistor carrying $2.0\ \mathrm{A}$?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$P=I^2R=(2.0)^2(10)=40\ \mathrm{W}.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 6 / 检查 6 · I-V graph
+
+Why does a filament lamp's I-V graph become less steep as current increases?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The filament temperature rises，its resistance increases，so $\Delta I/\Delta V$ decreases。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Current 是 charge flow rate：$I=Q/t$；potential difference 是 energy per charge：$V=W/Q$。
+- Ammeter series，voltmeter parallel；这是 circuit diagram 的高频考点。
+- Junction 处用 charge conservation；closed loop 用 energy conservation。
+- Series 中 current same、p.d. divides、resistance adds；parallel 中 p.d. same、current divides、reciprocal resistances add。
+- Power 可以用 $P=VI=I^2R=V^2/R$，先判断题目给的是哪些 quantities。
+- $I-V$ graph 的 gradient 是 conductance $1/R$；$V-I$ graph 的 gradient 才是 resistance $R$。
+- Fixed resistor、filament lamp、diode 的 graph shape 不同，必须结合 physical reason 解释。
+
+## Source note / 资料说明
+
+本页依据 `2. Waves - Electricity.pdf` 中 **Current, Potential Difference, Resistance & Power**（2.32–2.39，PDF pp.103–130）整理。页面中的 diagrams 均从原始 PDF 独立提取并保存为可单独引用的 PNG；正文以中文解释，专业词汇保留 English。

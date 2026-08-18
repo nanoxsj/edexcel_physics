@@ -1,0 +1,389 @@
+---
+title: "5.2 Kinetic Theory & Ideal Gas"
+subtitle: "Internal energy, absolute zero, gas laws, gas pressure and molecular kinetic energy / 内能、绝对零度、气体定律、气压与分子动能"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- 定义 **Internal Energy**，并区分 molecular kinetic energy 与 molecular potential energy；
+- 使用 Kelvin scale 和 absolute zero；
+- 使用 ideal gas equation $pV=nRT$ 与 molecular form $pV=NkT$；
+- 应用 Boyle's Law、Charles's Law 和 Pressure Law；
+- 计划并评价 Core Practical 14：investigating gas pressure and volume；
+- 推导并使用 average molecular kinetic energy $\overline{E_k}=\frac32kT$；
+- 使用 root-mean-square speed 与 thermodynamic temperature 的关系。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+**Kinetic Theory** 用 microscopic particle motion 解释 macroscopic gas properties：pressure 来自 molecules 与 container walls 的 collisions，temperature 与 molecules 的 average kinetic energy 有关。
+
+理想气体的统一关系是
+
+$$pV=nRT=NkT,$$
+
+其中 $n$ 是 number of moles，$N$ 是 number of molecules。改变 pressure、volume 或 absolute temperature 时，必须说明哪些 quantities 保持 constant。
+
+<span class="tag">Internal Energy</span>
+<span class="tag">Absolute Zero</span>
+<span class="tag">Ideal Gas</span>
+<span class="tag">Gas Laws</span>
+<span class="tag">Kinetic Theory</span>
+:::
+
+## 5.4 Internal Energy / 内能
+
+::: {.formula-panel}
+### Microscopic energy / 微观能量
+
+物质中 molecules 的 total microscopic energy 叫 **Internal Energy** $U$：
+
+$$U=\text{total molecular kinetic energy}
++\text{total molecular potential energy}.$$
+
+- Molecular kinetic energy 来自 molecules 的 random motion；
+- molecular potential energy 来自 molecules 之间的 separation 和 intermolecular forces；
+- higher temperature 通常意味着 higher average kinetic energy；
+- phase 也会影响 potential energy，gas 通常比 liquid、solid 有更大的 molecular separation。
+
+Internal energy 可以通过 energy transfer 增加，例如 heating 或 work done on the system；也可以通过 cooling 或 work done by the system 减少。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/internal-energy.png){fig-alt="Original independently extracted diagram showing internal energy as kinetic and potential molecular energy"}
+
+Internal energy 同时包含 kinetic energy 与 potential energy；不要把 object 的 overall kinetic energy（例如整体飞行）误认为 internal energy。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/kinetic-energy-particles.png){fig-alt="Original independently extracted diagram showing particles moving faster as kinetic energy increases"}
+
+当 thermal energy 输入，particles 的 average kinetic energy 增加，particles move faster；这通常表现为 temperature rise。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/state-summary.png){fig-alt="Original independently extracted summary table comparing particles in solids, liquids and gases"}
+
+Solid、liquid、gas 的 particle arrangement、motion 和 intermolecular separation 不同，因此 internal energy 组成也不同。
+:::
+
+## 5.5 Temperature and Absolute Zero / 温度与绝对零度
+
+::: {.formula-panel}
+### Kelvin scale / 开尔文温标
+
+**Absolute zero** 是理论上的最低 temperature：
+
+$$0\ \mathrm{K}=-273.15^\circ\mathrm{C}.$$
+
+Kelvin temperature 不会是 negative。摄氏温度 $\theta$ 与 Kelvin temperature $T$ 的 conversion：
+
+$$T=\theta+273.15.$$
+
+Temperature intervals 的 size 相同：$1\ \mathrm{K}$ difference 等于 $1^\circ\mathrm{C}$ difference。因此 $\Delta\theta$ 在 $mc\Delta\theta$ 中可以使用 K 或 Celsius，但 gas laws 中的 temperature ratio 必须使用 Kelvin。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/kelvin-celsius.png){fig-alt="Original independently extracted conversion chart between Celsius and Kelvin temperature scales"}
+
+Absolute zero 对应 $0\ \mathrm{K}$；room temperature 约为 $293-300\ \mathrm{K}$，不是 $20-27\ \mathrm{K}$。
+:::
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Temperature conversion
+
+把 $27^\circ\mathrm{C}$ 转换为 Kelvin，并说明为什么 $300\ \mathrm{K}$ 常被用作 room temperature 的近似值。
+
+**Solution / 解**
+
+$$T=27+273.15=300.15\ \mathrm{K}\approx300\ \mathrm{K}.$$
+
+**Answer / 答案：** $300.15\ \mathrm{K}$，通常取 $300\ \mathrm{K}$。
+:::
+
+## Kinetic Energy and Temperature / 分子动能与温度
+
+::: {.study-card}
+### Kinetic theory explanation / 动理论解释
+
+Heating object 会使 molecules 获得 energy：
+
+- solid 中 molecules 主要以 vibration 形式运动；
+- liquid 中 molecules 可以相互移动；
+- gas 中 molecules 快速、randomly 在 container 中运动。
+
+Temperature 反映 particles 的 average kinetic energy，而不是每一个 molecule 的 kinetic energy；individual molecules 的 speeds 可以不同。
+
+一个 egg 整体被抛出时有 macroscopic kinetic energy；egg 内 molecules 的 vibration 才属于 egg 的 internal kinetic energy。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/internal-energy-example.png){fig-alt="Original independently extracted diagram distinguishing overall motion from internal molecular energy"}
+
+题目若问 object 的 **internal energy**，要关注 molecules 的 motion 和 separation，而不是 object 作为整体的 translational motion。
+:::
+
+## 5.6 Ideal Gas Equation / 理想气体方程
+
+::: {.formula-panel}
+### Macroscopic and microscopic forms / 宏观与微观形式
+
+在 ideal gas model 中，molecules 被视为 point particles，之间除碰撞外没有 significant forces，碰撞近似 perfectly elastic。
+
+Macroscopic ideal gas equation：
+
+$$pV=nRT,$$
+
+其中 $p$ 是 pressure，$V$ 是 volume，$n$ 是 number of moles，$R=8.31\ \mathrm{J\,mol^{-1}\,K^{-1}}$。
+
+按 molecules 数量表示：
+
+$$pV=NkT,$$
+
+其中 $N$ 是 number of molecules，$k$ 是 **Boltzmann constant**：
+
+$$k=1.38\times10^{-23}\ \mathrm{J\,K^{-1}}.$$
+
+$k$ 把 microscopic molecular properties 与 macroscopic temperature 联系起来。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/ideal-gas-equation.png){fig-alt="Original independently extracted diagram showing pV equals NkT and the meanings of variables"}
+
+使用 $pV=nRT$ 时，$p$ 用 Pa、$V$ 用 $\mathrm{m^3}$、$T$ 用 K，才能得到 $n$ 的 unit mol。
+:::
+
+### Boyle's Law / Boyle 定律
+
+在 fixed mass、constant temperature 下：
+
+$$pV=\text{constant},\qquad p_1V_1=p_2V_2.$$
+
+因此 $p\propto1/V$。Volume 减小时，molecules 与 walls 的 collision frequency 增加，pressure 增大。
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/boyle-law.png){fig-alt="Original independently extracted diagram showing pressure increase when a gas is compressed"}
+
+Gas 被 compressed 时，单位时间内与 container wall 的 collisions 增多，pressure increase。
+:::
+
+### Charles's Law / Charles 定律
+
+在 fixed mass、constant pressure 下：
+
+$$\frac{V}{T}=\text{constant},\qquad \frac{V_1}{T_1}=\frac{V_2}{T_2}.$$
+
+因此 $V\propto T$，temperature 必须使用 Kelvin。
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/charles-law.png){fig-alt="Original independently extracted diagram showing gas volume increasing with temperature"}
+
+在 constant pressure 下，temperature 增加会使 gas volume 增大。
+:::
+
+### Pressure Law / 压强定律
+
+在 fixed mass、constant volume 下：
+
+$$\frac{p}{T}=\text{constant},\qquad \frac{p_1}{T_1}=\frac{p_2}{T_2}.$$
+
+Temperature 增加会使 molecules collision frequency 和 collision impulse 增加，因此 pressure 增大。
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/pressure-law.png){fig-alt="Original independently extracted diagram showing more frequent gas molecule collisions at higher temperature"}
+
+Fixed volume 的 container 中，temperature 越高，molecules 与 walls 的 collisions 越频繁，pressure 越大。
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Amount of gas
+
+一个 ideal gas volume 为 $8.3\times10^{-3}\ \mathrm{m^3}$，temperature 为 $15^\circ\mathrm{C}$，pressure 为 $4.5\times10^5\ \mathrm{Pa}$。求 gas amount in moles。
+
+**Solution / 解**
+
+$$T=15+273.15=288.15\ \mathrm{K}.$$
+
+$$n=\frac{pV}{RT}
+=\frac{(4.5\times10^5)(8.3\times10^{-3})}{(8.31)(288.15)}
+=1.6\ \mathrm{mol}\quad(2\ \mathrm{s.f.}).$$
+
+**Answer / 答案：** $n=1.6\ \mathrm{mol}$。
+:::
+
+## 5.7 Core Practical 14 / 核心实验 14 · Investigating Gas Pressure and Volume
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/gas-practical-equipment.png){fig-alt="Original independently extracted equipment table for the gas pressure and volume practical"}
+
+Boyle's Law practical 使用 syringe、masses、clamp stand、pressure gauge 或 pressure calculation，以及 Vernier caliper。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/gas-practical-setup.png){fig-alt="Original independently extracted apparatus setup for investigating gas pressure and volume"}
+
+实验通过增加 hanging masses 改变 gas volume，再计算 gas pressure，检验 $pV=\mathrm{constant}$。
+:::
+
+::: {.practical-card}
+### Variables and method / 变量与方法
+
+| Quantity | Role |
+|---|---|
+| Hanging mass $m$ | independent variable |
+| Gas volume $V$ | dependent variable |
+| Temperature、syringe cross-sectional area、gas mass | control variables |
+
+基本流程：
+
+1. 用 Vernier caliper 测量 syringe 内 diameter，取 three readings 求 average。
+2. 将 plunger、rubber tubing、pinch clip 和 clamp stand 连接好，确保 no air leak。
+3. 记录 no-load 时的 initial gas volume。
+4. 每次加入 $100\ \mathrm{g}$ mass，等待数 seconds 让 temperature equilibrate，再记录 volume。
+5. 重复约 ten readings。
+
+由 syringe area $A=\pi d^2/4$，hanging masses 对 gas 的 exerted pressure 为 $mg/A$；gas pressure 还要加上 atmospheric pressure：
+
+$$p_{\mathrm{gas}}=p_{\mathrm{atm}}+\frac{mg}{A}.$$
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/syringe-scale.png){fig-alt="Original independently extracted syringe scale and mass-volume readings for the gas practical"}
+
+读取 syringe scale 时要记录 volume 的 resolution，并使用正确的 unit conversion。
+:::
+
+::: {.study-card}
+### Analysis, evaluation and safety / 分析、评价与安全
+
+绘制 $p$ against $1/V$ graph。若 Boyle's Law 成立，应得到 straight line；gradient 应接近 constant。
+
+主要误差与改进：
+
+- Syringe friction 会造成 systematic error；使用 low-friction syringe 或 lubricate plunger。
+- 加 mass 后等待 temperature equilibrate，再读取 volume。
+- 保持 room temperature constant。
+- 用 counterweight 或 G-clamp 固定 apparatus，避免 stand topple。
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/pressure-volume-analysis.png){fig-alt="Original independently extracted pressure against inverse volume analysis graph for Boyle's Law"}
+
+如果 $p$ against $1/V$ 不是 straight line，可能是 temperature 未保持 constant、air leak、friction 或 reading error。
+:::
+:::
+
+## 5.8 Average Molecular Kinetic Energy / 分子平均动能
+
+::: {.formula-panel}
+### Derivation result / 推导结果
+
+由 microscopic ideal gas equation 与 kinetic theory，可得一个 ideal gas molecule 的 **average translational kinetic energy**：
+
+$$\overline{E_k}=\frac32kT.$$
+
+也可写作
+
+$$\frac12m c_{\mathrm{rms}}^2=\frac32kT,$$
+
+因此
+
+$$c_{\mathrm{rms}}=\sqrt{\frac{3kT}{m}}.$$
+
+其中 $c_{\mathrm{rms}}$ 是 root-mean-square speed。对同一种 gas，$m$ 和 $k$ constant，所以
+
+$$\overline{E_k}\propto T,\qquad c_{\mathrm{rms}}\propto\sqrt{T}.$$
+
+温度必须使用 thermodynamic temperature in Kelvin。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/kinetic-theory/average-kinetic-energy.png){fig-alt="Original independently extracted formula linking average molecular kinetic energy to thermodynamic temperature"}
+
+记忆句：**Average kinetic energy is three-halves $kT$**。
+:::
+
+::: {.example-card}
+### Worked example 3 / 例题 3 · RMS speed and temperature
+
+Helium molecules 的 $c_{\mathrm{rms}}$ 在 $45^\circ\mathrm{C}$ 时为 $730\ \mathrm{m\,s^{-1}}$。求 $80^\circ\mathrm{C}$ 时的 $c_{\mathrm{rms}}$。
+
+**Solution / 解**
+
+同一种 gas 中 $c_{\mathrm{rms}}\propto\sqrt T$：
+
+$$\frac{c_2}{c_1}=\sqrt{\frac{T_2}{T_1}}.$$
+
+$$T_1=45+273.15=318.15\ \mathrm{K},\qquad
+T_2=80+273.15=353.15\ \mathrm{K}.$$
+
+$$c_2=730\sqrt{\frac{353.15}{318.15}}
+=7.7\times10^2\ \mathrm{m\,s^{-1}}.$$
+
+**Answer / 答案：** $c_{\mathrm{rms}}\approx770\ \mathrm{m\,s^{-1}}$。
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Internal energy
+
+Internal energy 包含哪两类 microscopic energy？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Total molecular kinetic energy 与 total molecular potential energy。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Absolute temperature
+
+为什么 gas laws 中的 temperature ratio 不能使用 Celsius temperature？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Gas laws 需要 absolute thermodynamic temperature；Celsius zero 不是 zero molecular kinetic energy。必须转换为 Kelvin。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Boyle's Law
+
+在 constant temperature 下，gas volume 减半，pressure 如何变化？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+由 $pV=\mathrm{constant}$，$V$ 减半时 $p$ 加倍。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Molecular kinetic energy
+
+同一种 gas 的 thermodynamic temperature 加倍，average molecular kinetic energy 与 $c_{\mathrm{rms}}$ 各如何变化？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+由 $\overline{E_k}=\frac32kT$，average kinetic energy 加倍；由 $c_{\mathrm{rms}}\propto\sqrt T$，rms speed 变为原来的 $\sqrt2$ 倍。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Internal energy = total molecular kinetic energy + total molecular potential energy。
+- Gas law ratios 必须使用 Kelvin；temperature difference 可用 K 或 Celsius。
+- $pV=nRT=NkT$，其中 $R=8.31$、$k=1.38\times10^{-23}$。
+- Boyle：$pV=\mathrm{constant}$；Charles：$V/T=\mathrm{constant}$；Pressure Law：$p/T=\mathrm{constant}$。
+- Core Practical 14 要保持 temperature constant，并由 mass 计算 exerted pressure。
+- $\overline{E_k}=\frac32kT$；$c_{\mathrm{rms}}\propto\sqrt T$。
+- 使用 $p$ against $1/V$ graph 验证 Boyle's Law。
+
+## Source note / 来源说明
+
+本页面基于：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/5. Thermodynamics, Radiation, Oscillations - Cosmology.pdf`
+
+对应其中 **Kinetic Theory & Ideal Gases 5.4-5.8**（第 17-35 页）。页面中的 14 张插图均来自这些页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。

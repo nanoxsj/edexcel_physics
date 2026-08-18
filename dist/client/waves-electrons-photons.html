@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2.4 Waves, Electrons &amp; Photons – Edexcel International A Level Physics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./photoelectric-atomic-spectra.html" rel="next">
+<link href="./refraction-reflection-polarisation.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a2a938b4dd5711f7a799c87bd16ba44c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./waves-electrons-photons.html">2.4 Waves, Electrons &amp; Photons</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Edexcel International A Level Physics</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">学习首页</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.1 Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./force-and-momentum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.2 Force &amp; Momentum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./moments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.3 Moments</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-energy-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.4 Work, Energy &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./density-upthrust-viscous-drag.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.5 Density, Upthrust &amp; Viscous Drag</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./stretching-materials.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1.6 Stretching Materials</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./transverse-longitudinal-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.1 Transverse &amp; Longitudinal Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./interference-stationary-waves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.2 Interference &amp; Stationary Waves</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./refraction-reflection-polarisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.3 Refraction, Reflection &amp; Polarisation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./waves-electrons-photons.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">2.4 Waves, Electrons &amp; Photons</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./photoelectric-atomic-spectra.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./current-potential-resistance-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.6 Current, Potential Difference, Resistance &amp; Power</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resistance-resistivity-potential-dividers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.7 Resistance, Resistivity &amp; Potential Dividers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./emf-modelling-resistance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2.8 E.M.F &amp; Modelling Resistance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./momentum-and-impulse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.1 Momentum &amp; Impulse</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./circular-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.2 Circular Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electric-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.3 Electric Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./capacitance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.4 Capacitance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./magnetic-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.5 Magnetic Field</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./exploring-structure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.6 Exploring the Structure of Matter</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./particle-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4.7 Particle Interaction &amp; Conservation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thermal-energy-transfer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.1 Thermal Energy Transfer</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kinetic-theory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.2 Kinetic Theory &amp; Ideal Gas</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nuclear-fusion-fission.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.3 Nuclear Fusion &amp; Fission</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radioactivity-decay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.4 Radioactivity Decay</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./simple-harmonic-motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.5 Simple Harmonic Motion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./resonance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.6 Resonance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gravitational-fields.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.7 Gravitational Fields</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./black-body-radiation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.8 Black Body Radiation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./astronomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.9 Astronomy</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cosmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5.10 Cosmology</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-planning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.1 Practical Skills: Planning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.2 Practical Skills: Implementation &amp; Measurements</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./practical-skills-analysis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6.3 Practical Skills: Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives-学习目标" id="toc-learning-objectives-学习目标" class="nav-link active" data-scroll-target="#learning-objectives-学习目标">Learning objectives / 学习目标</a>
+  <ul class="collapse">
+  <li><a href="#the-big-picture-核心思路" id="toc-the-big-picture-核心思路" class="nav-link" data-scroll-target="#the-big-picture-核心思路">The big picture / 核心思路</a></li>
+  </ul></li>
+  <li><a href="#diffraction-diffraction" id="toc-diffraction-diffraction" class="nav-link" data-scroll-target="#diffraction-diffraction">2.4.1 Diffraction / diffraction</a>
+  <ul class="collapse">
+  <li><a href="#what-is-diffraction-什么是-diffraction" id="toc-what-is-diffraction-什么是-diffraction" class="nav-link" data-scroll-target="#what-is-diffraction-什么是-diffraction">What is diffraction? / 什么是 diffraction</a></li>
+  <li><a href="#diffraction-pattern-diffraction-pattern" id="toc-diffraction-pattern-diffraction-pattern" class="nav-link" data-scroll-target="#diffraction-pattern-diffraction-pattern">Diffraction pattern / diffraction pattern</a></li>
+  </ul></li>
+  <li><a href="#diffraction-grating-equation-diffraction-grating-equation" id="toc-diffraction-grating-equation-diffraction-grating-equation" class="nav-link" data-scroll-target="#diffraction-grating-equation-diffraction-grating-equation">2.4.2 Diffraction grating equation / diffraction grating equation</a>
+  <ul class="collapse">
+  <li><a href="#grating-spacing-grating-spacing" id="toc-grating-spacing-grating-spacing" class="nav-link" data-scroll-target="#grating-spacing-grating-spacing">Grating spacing / grating spacing</a></li>
+  <li><a href="#equation-方程" id="toc-equation-方程" class="nav-link" data-scroll-target="#equation-方程">Equation / 方程</a></li>
+  <li><a href="#worked-example-例题-finding-wavelength" id="toc-worked-example-例题-finding-wavelength" class="nav-link" data-scroll-target="#worked-example-例题-finding-wavelength">Worked example / 例题 · Finding wavelength</a></li>
+  <li><a href="#maximum-order-maximum-order" id="toc-maximum-order-maximum-order" class="nav-link" data-scroll-target="#maximum-order-maximum-order">Maximum order / maximum order</a></li>
+  </ul></li>
+  <li><a href="#core-practical-6-investigating-diffraction-gratings-探究-diffraction-gratings" id="toc-core-practical-6-investigating-diffraction-gratings-探究-diffraction-gratings" class="nav-link" data-scroll-target="#core-practical-6-investigating-diffraction-gratings-探究-diffraction-gratings">2.4.3 Core Practical 6: Investigating Diffraction Gratings / 探究 diffraction gratings</a>
+  <ul class="collapse">
+  <li><a href="#aim-实验目的" id="toc-aim-实验目的" class="nav-link" data-scroll-target="#aim-实验目的">Aim / 实验目的</a></li>
+  <li><a href="#apparatus-apparatus" id="toc-apparatus-apparatus" class="nav-link" data-scroll-target="#apparatus-apparatus">Apparatus / apparatus</a></li>
+  <li><a href="#method-and-analysis-步骤与分析" id="toc-method-and-analysis-步骤与分析" class="nav-link" data-scroll-target="#method-and-analysis-步骤与分析">Method and analysis / 步骤与分析</a></li>
+  <li><a href="#evaluation-评价" id="toc-evaluation-评价" class="nav-link" data-scroll-target="#evaluation-评价">Evaluation / 评价</a></li>
+  </ul></li>
+  <li><a href="#wave-nature-of-electrons-and-de-broglie-equation-electron-waves-与-de-broglie" id="toc-wave-nature-of-electrons-and-de-broglie-equation-electron-waves-与-de-broglie" class="nav-link" data-scroll-target="#wave-nature-of-electrons-and-de-broglie-equation-electron-waves-与-de-broglie">2.4.4 Wave nature of electrons and de Broglie equation / electron waves 与 de Broglie</a>
+  <ul class="collapse">
+  <li><a href="#evidence-for-electron-waves-electron-wave-evidence" id="toc-evidence-for-electron-waves-electron-wave-evidence" class="nav-link" data-scroll-target="#evidence-for-electron-waves-electron-wave-evidence">Evidence for electron waves / electron wave evidence</a></li>
+  <li><a href="#de-broglie-wavelength-de-broglie-wavelength" id="toc-de-broglie-wavelength-de-broglie-wavelength" class="nav-link" data-scroll-target="#de-broglie-wavelength-de-broglie-wavelength">de Broglie wavelength / de Broglie wavelength</a></li>
+  <li><a href="#worked-example-例题-electron-wavelength" id="toc-worked-example-例题-electron-wavelength" class="nav-link" data-scroll-target="#worked-example-例题-electron-wavelength">Worked example / 例题 · Electron wavelength</a></li>
+  </ul></li>
+  <li><a href="#transmission-reflection-and-pulse-echo-transmissionreflection-与-pulse-echo" id="toc-transmission-reflection-and-pulse-echo-transmissionreflection-与-pulse-echo" class="nav-link" data-scroll-target="#transmission-reflection-and-pulse-echo-transmissionreflection-与-pulse-echo">2.4.5 Transmission, reflection and pulse-echo / transmission、reflection 与 pulse-echo</a>
+  <ul class="collapse">
+  <li><a href="#waves-at-a-boundary-boundary-上的-waves" id="toc-waves-at-a-boundary-boundary-上的-waves" class="nav-link" data-scroll-target="#waves-at-a-boundary-boundary-上的-waves">Waves at a boundary / boundary 上的 waves</a></li>
+  <li><a href="#pulse-echo-technique-pulse-echo-technique" id="toc-pulse-echo-technique-pulse-echo-technique" class="nav-link" data-scroll-target="#pulse-echo-technique-pulse-echo-technique">Pulse-echo technique / pulse-echo technique</a></li>
+  <li><a href="#applications-applications" id="toc-applications-applications" class="nav-link" data-scroll-target="#applications-applications">Applications / applications</a></li>
+  <li><a href="#worked-example-例题-echo-depth" id="toc-worked-example-例题-echo-depth" class="nav-link" data-scroll-target="#worked-example-例题-echo-depth">Worked example / 例题 · Echo depth</a></li>
+  </ul></li>
+  <li><a href="#wave-particle-duality-and-photon-energy-wave-particle-duality-与-photon-energy" id="toc-wave-particle-duality-and-photon-energy-wave-particle-duality-与-photon-energy" class="nav-link" data-scroll-target="#wave-particle-duality-and-photon-energy-wave-particle-duality-与-photon-energy">2.4.6 Wave-particle duality and photon energy / wave-particle duality 与 photon energy</a>
+  <ul class="collapse">
+  <li><a href="#wave-particle-duality-wave-particle-duality" id="toc-wave-particle-duality-wave-particle-duality" class="nav-link" data-scroll-target="#wave-particle-duality-wave-particle-duality">Wave-particle duality / wave-particle duality</a></li>
+  <li><a href="#photon-energy-photon-energy" id="toc-photon-energy-photon-energy" class="nav-link" data-scroll-target="#photon-energy-photon-energy">Photon energy / photon energy</a></li>
+  <li><a href="#worked-example-例题-photon-energy-from-wavelength" id="toc-worked-example-例题-photon-energy-from-wavelength" class="nav-link" data-scroll-target="#worked-example-例题-photon-energy-from-wavelength">Worked example / 例题 · Photon energy from wavelength</a></li>
+  </ul></li>
+  <li><a href="#quick-self-check-快速自检" id="toc-quick-self-check-快速自检" class="nav-link" data-scroll-target="#quick-self-check-快速自检">Quick self-check / 快速自检</a>
+  <ul class="collapse">
+  <li><a href="#check-1-检查-1-diffraction" id="toc-check-1-检查-1-diffraction" class="nav-link" data-scroll-target="#check-1-检查-1-diffraction">Check 1 / 检查 1 · Diffraction</a></li>
+  <li><a href="#check-2-检查-2-grating-equation" id="toc-check-2-检查-2-grating-equation" class="nav-link" data-scroll-target="#check-2-检查-2-grating-equation">Check 2 / 检查 2 · Grating equation</a></li>
+  <li><a href="#check-3-检查-3-grating-spacing" id="toc-check-3-检查-3-grating-spacing" class="nav-link" data-scroll-target="#check-3-检查-3-grating-spacing">Check 3 / 检查 3 · Grating spacing</a></li>
+  <li><a href="#check-4-检查-4-de-broglie" id="toc-check-4-检查-4-de-broglie" class="nav-link" data-scroll-target="#check-4-检查-4-de-broglie">Check 4 / 检查 4 · de Broglie</a></li>
+  <li><a href="#check-5-检查-5-pulse-echo" id="toc-check-5-检查-5-pulse-echo" class="nav-link" data-scroll-target="#check-5-检查-5-pulse-echo">Check 5 / 检查 5 · Pulse-echo</a></li>
+  <li><a href="#check-6-检查-6-photon-energy" id="toc-check-6-检查-6-photon-energy" class="nav-link" data-scroll-target="#check-6-检查-6-photon-energy">Check 6 / 检查 6 · Photon energy</a></li>
+  </ul></li>
+  <li><a href="#exam-checklist-考试清单" id="toc-exam-checklist-考试清单" class="nav-link" data-scroll-target="#exam-checklist-考试清单">Exam checklist / 考试清单</a></li>
+  <li><a href="#source-note-资料说明" id="toc-source-note-资料说明" class="nav-link" data-scroll-target="#source-note-资料说明">Source note / 资料说明</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">2.4 Waves, Electrons &amp; Photons</h1>
+<p class="subtitle lead">Diffraction, diffraction gratings, electron waves, pulse-echo and photon energy / diffraction、electron waves、pulse-echo 与 photon energy</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="learning-objectives-学习目标" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives-学习目标">Learning objectives / 学习目标</h2>
+<p>学完本专题后，你应能够：</p>
+<ul>
+<li>explain diffraction and the effect of aperture width and wavelength;</li>
+<li>use the <strong>diffraction grating equation</strong> and identify diffraction orders;</li>
+<li>plan and analyse <strong>Core Practical 6: Investigating Diffraction Gratings</strong>;</li>
+<li>describe evidence for the wave nature of electrons and use the <strong>de Broglie equation</strong>;</li>
+<li>explain transmission and reflection of waves at a boundary;</li>
+<li>use a pulse-echo method to determine depth or distance;</li>
+<li>explain wave-particle duality and calculate photon energy。</li>
+</ul>
+<section id="the-big-picture-核心思路" class="level3 study-card">
+<h3 class="anchored" data-anchor-id="the-big-picture-核心思路">The big picture / 核心思路</h3>
+<p>本专题把 wave model 与 particle model 连接起来：</p>
+<p><span class="math display">\[
+\text{wave behaviour: diffraction and interference}
+\longleftrightarrow
+\text{particle behaviour: photons and electrons}
+\]</span></p>
+<p>Diffraction and electron diffraction provide evidence for wave behaviour；<span class="math inline">\(E=hf\)</span> 则把 electromagnetic radiation 的 frequency 与 photon energy 联系起来。</p>
+<p><span class="tag">Diffraction</span> <span class="tag">Diffraction grating</span> <span class="tag">de Broglie wavelength</span> <span class="tag">Pulse-echo</span> <span class="tag">Photon energy</span></p>
+</section>
+</section>
+<section id="diffraction-diffraction" class="level2">
+<h2 class="anchored" data-anchor-id="diffraction-diffraction">2.4.1 Diffraction / diffraction</h2>
+<section id="what-is-diffraction-什么是-diffraction" class="level3">
+<h3 class="anchored" data-anchor-id="what-is-diffraction-什么是-diffraction">What is diffraction? / 什么是 diffraction</h3>
+<p>当 wave 通过 aperture 或绕过 obstacle 时，wavefront 会向几何 shadow region 展开，这种 bending/spreading 称为 <strong>diffraction</strong>。</p>
+<p>Diffraction 最明显的条件是 aperture width <span class="math inline">\(a\)</span> 与 wavelength <span class="math inline">\(\lambda\)</span> 相近：</p>
+<ul>
+<li><span class="math inline">\(a\gg\lambda\)</span>：spreading 很小，wave 近似直线传播；</li>
+<li><span class="math inline">\(a\approx\lambda\)</span>：spreading 明显；</li>
+<li><span class="math inline">\(a&lt;\lambda\)</span>：spreading 仍然很明显，但 transmitted intensity 可能减小。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/waves-electrons-photons/diffraction-wavefronts.png" class="img-fluid" alt="Original independently extracted diagram showing plane wavefronts spreading after passing through an aperture"></p>
+<p>单个 aperture 后的 wavefront 可以看作由 aperture 上各点产生的 secondary wavelets 叠加而成。</p>
+</div>
+<p>对于 single-slit diffraction，central maximum 的 angular width 取决于 <span class="math inline">\(\lambda/a\)</span>：wavelength 越长或 aperture 越窄，central maximum 越宽。</p>
+<p>Diffraction 是 wave 的 characteristic behaviour；particles 也可以显示 diffraction，electron diffraction 正是 matter waves 的重要 evidence。</p>
+</section>
+<section id="diffraction-pattern-diffraction-pattern" class="level3">
+<h3 class="anchored" data-anchor-id="diffraction-pattern-diffraction-pattern">Diffraction pattern / diffraction pattern</h3>
+<p>Single slit diffraction pattern 通常具有：</p>
+<ul>
+<li>中央最亮、最宽的 <strong>central maximum</strong>；</li>
+<li>两侧较暗的 secondary maxima；</li>
+<li>minima 的位置由 path difference 条件决定。</li>
+</ul>
+<p>当使用 many-slit diffraction grating 时，各 slit 的 waves 发生 superposition，constructive interference 的 maxima 会变得 narrow、bright 且 well-defined。</p>
+</section>
+</section>
+<section id="diffraction-grating-equation-diffraction-grating-equation" class="level2">
+<h2 class="anchored" data-anchor-id="diffraction-grating-equation-diffraction-grating-equation">2.4.2 Diffraction grating equation / diffraction grating equation</h2>
+<section id="grating-spacing-grating-spacing" class="level3">
+<h3 class="anchored" data-anchor-id="grating-spacing-grating-spacing">Grating spacing / grating spacing</h3>
+<p>Diffraction grating 含有大量 equally spaced slits。若每 metre 有 <span class="math inline">\(N\)</span> 条 lines，adjacent slits 的 spacing 为：</p>
+<p><span class="math display">\[
+\boxed{d=\frac{1}{N}}.
+\]</span></p>
+<p>注意 <span class="math inline">\(N\)</span> 必须用 lines per metre，不能直接把 lines per millimetre 代入。</p>
+</section>
+<section id="equation-方程" class="level3">
+<h3 class="anchored" data-anchor-id="equation-方程">Equation / 方程</h3>
+<p>对 normal incidence 的 monochromatic light，diffraction grating equation 为：</p>
+<p><span class="math display">\[
+\boxed{d\sin\theta=n\lambda}
+\]</span></p>
+<p>其中：</p>
+<ul>
+<li><span class="math inline">\(d\)</span> 是 adjacent slits spacing；</li>
+<li><span class="math inline">\(\theta\)</span> 是 central maximum 与 nth order maximum 的 angular separation；</li>
+<li><span class="math inline">\(n=0,1,2,\ldots\)</span> 是 order of maximum；</li>
+<li><span class="math inline">\(\lambda\)</span> 是 light wavelength。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/waves-electrons-photons/grating-equation-geometry.png" class="img-fluid" alt="Original independently extracted diagram labelling the diffraction grating equation d sin theta equals n lambda"></p>
+</div>
+<div class="knowledge-figure">
+<p><img src="assets/notes/waves-electrons-photons/grating-spacing.png" class="img-fluid" alt="Original independently extracted equation showing diffraction grating spacing d equals one over N"></p>
+</div>
+</section>
+<section id="worked-example-例题-finding-wavelength" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-finding-wavelength">Worked example / 例题 · Finding wavelength</h3>
+<p>一个 diffraction grating 有 <span class="math inline">\(600\ \mathrm{lines\,mm^{-1}}\)</span>，first-order maximum 在 <span class="math inline">\(\theta=21.5^\circ\)</span>。求 wavelength。</p>
+<p>先把 line density 转为 per metre：</p>
+<p><span class="math display">\[
+N=600\times10^3\ \mathrm{m^{-1}},
+\qquad
+d=\frac{1}{600\times10^3}=1.67\times10^{-6}\ \mathrm{m}.
+\]</span></p>
+<p>对 <span class="math inline">\(n=1\)</span>：</p>
+<p><span class="math display">\[
+\lambda=d\sin\theta
+=1.67\times10^{-6}\sin21.5^\circ
+\approx6.09\times10^{-7}\ \mathrm{m}
+=609\ \mathrm{nm}.
+\]</span></p>
+</section>
+<section id="maximum-order-maximum-order" class="level3">
+<h3 class="anchored" data-anchor-id="maximum-order-maximum-order">Maximum order / maximum order</h3>
+<p>因为 <span class="math inline">\(\sin\theta\le1\)</span>，可观察到的 highest order 满足：</p>
+<p><span class="math display">\[
+n\lambda\le d.
+\]</span></p>
+<p>若 <span class="math inline">\(n\lambda&gt;d\)</span>，不存在对应的 real angle <span class="math inline">\(\theta\)</span>，所以该 order 不会出现。</p>
+</section>
+</section>
+<section id="core-practical-6-investigating-diffraction-gratings-探究-diffraction-gratings" class="level2">
+<h2 class="anchored" data-anchor-id="core-practical-6-investigating-diffraction-gratings-探究-diffraction-gratings">2.4.3 Core Practical 6: Investigating Diffraction Gratings / 探究 diffraction gratings</h2>
+<section id="aim-实验目的" class="level3">
+<h3 class="anchored" data-anchor-id="aim-实验目的">Aim / 实验目的</h3>
+<p>使用 diffraction grating 和 monochromatic laser 测量 light 的 wavelength，或用已知 wavelength 比较不同 grating 的 spacing。</p>
+</section>
+<section id="apparatus-apparatus" class="level3">
+<h3 class="anchored" data-anchor-id="apparatus-apparatus">Apparatus / apparatus</h3>
+<p>常见 apparatus 包括 laser、diffraction grating、screen、metre ruler、stands 和 darkened room。Laser beam 不得直射眼睛。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/waves-electrons-photons/grating-practical-geometry.png" class="img-fluid" alt="Original independently extracted diagram showing a laser diffraction grating and screen geometry"></p>
+<p>测量 screen 到 grating 的 distance <span class="math inline">\(D\)</span>，以及 central maximum 到 nth-order maximum 的 distance <span class="math inline">\(h\)</span>。</p>
+</div>
+</section>
+<section id="method-and-analysis-步骤与分析" class="level3">
+<h3 class="anchored" data-anchor-id="method-and-analysis-步骤与分析">Method and analysis / 步骤与分析</h3>
+<ol type="1">
+<li>将 laser 对准 diffraction grating，使 beam 尽量 normal incidence。</li>
+<li>在距离 grating 为 <span class="math inline">\(D\)</span> 的 screen 上标记 central maximum 和左右两侧的 <span class="math inline">\(n=1,2,\ldots\)</span> maxima。</li>
+<li>测量 central maximum 到同一 order 两侧 maxima 的 distance，取左右平均以减少 alignment error。</li>
+<li>由 geometry 计算： <span class="math display">\[\tan\theta=\frac{h}{D},\qquad \theta=\tan^{-1}\left(\frac{h}{D}\right).\]</span></li>
+<li>使用 <span class="math display">\[\lambda=\frac{d\sin\theta}{n}\]</span> 计算 wavelength。</li>
+<li>对多个 orders 重复，并使用不同 screen distances 或不同 grating 做 comparison。</li>
+</ol>
+</section>
+<section id="evaluation-评价" class="level3">
+<h3 class="anchored" data-anchor-id="evaluation-评价">Evaluation / 评价</h3>
+<ul>
+<li>增大 <span class="math inline">\(D\)</span> 或使用较高 order 可使 <span class="math inline">\(h\)</span> 变大，从而降低 percentage uncertainty；</li>
+<li>直接量两侧 positions 并取 mean，减少 screen 或 grating 未完全对齐造成的 systematic error；</li>
+<li>laser beam 必须保持低 divergence，screen 要平直且 perpendicular；</li>
+<li>不要把 order number 写错：central maximum 是 <span class="math inline">\(n=0\)</span>，first bright maximum 是 <span class="math inline">\(n=1\)</span>；</li>
+<li>由 <span class="math inline">\(h\)</span> 和 <span class="math inline">\(D\)</span> 的 ruler resolution 估计 <span class="math inline">\(\theta\)</span> 的 uncertainty，并将其传递到 <span class="math inline">\(\lambda\)</span>。</li>
+</ul>
+</section>
+</section>
+<section id="wave-nature-of-electrons-and-de-broglie-equation-electron-waves-与-de-broglie" class="level2">
+<h2 class="anchored" data-anchor-id="wave-nature-of-electrons-and-de-broglie-equation-electron-waves-与-de-broglie">2.4.4 Wave nature of electrons and de Broglie equation / electron waves 与 de Broglie</h2>
+<section id="evidence-for-electron-waves-electron-wave-evidence" class="level3">
+<h3 class="anchored" data-anchor-id="evidence-for-electron-waves-electron-wave-evidence">Evidence for electron waves / electron wave evidence</h3>
+<p>Electrons can produce diffraction patterns when scattered by a crystal lattice。Crystal 中规则排列的 atoms act like a diffraction structure；观察到 diffraction maxima 表明 electron 具有 wave-like behaviour。</p>
+<p>这并不表示 electron 在经典意义上变成一条 extended wave，而是说明 microscopic particles 由 quantum mechanics 描述时具有 wave-particle duality。</p>
+</section>
+<section id="de-broglie-wavelength-de-broglie-wavelength" class="level3">
+<h3 class="anchored" data-anchor-id="de-broglie-wavelength-de-broglie-wavelength">de Broglie wavelength / de Broglie wavelength</h3>
+<p>任何 particle 的 matter-wave wavelength 为：</p>
+<p><span class="math display">\[
+\boxed{\lambda=\frac{h}{p}}
+\]</span></p>
+<p>若 particle 的 speed 远低于 light speed，<span class="math inline">\(p=mv\)</span>，所以：</p>
+<p><span class="math display">\[
+\boxed{\lambda=\frac{h}{mv}}.
+\]</span></p>
+<p>其中 <span class="math inline">\(h=6.63\times10^{-34}\ \mathrm{J\,s}\)</span>。Electron 的 mass 很小，因此在合适的 momentum 下 wavelength 足够大，可以观察到 diffraction；macroscopic objects 的 wavelength 通常太小而无法观察。</p>
+</section>
+<section id="worked-example-例题-electron-wavelength" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-electron-wavelength">Worked example / 例题 · Electron wavelength</h3>
+<p>一个 electron 的 speed 是 <span class="math inline">\(2.0\times10^6\ \mathrm{m\,s^{-1}}\)</span>，取 <span class="math inline">\(m_e=9.11\times10^{-31}\ \mathrm{kg}\)</span>。求 de Broglie wavelength。</p>
+<p><span class="math display">\[
+\lambda=\frac{h}{mv}
+=\frac{6.63\times10^{-34}}
+{(9.11\times10^{-31})(2.0\times10^6)}
+\approx3.64\times10^{-10}\ \mathrm{m}.
+\]</span></p>
+</section>
+</section>
+<section id="transmission-reflection-and-pulse-echo-transmissionreflection-与-pulse-echo" class="level2">
+<h2 class="anchored" data-anchor-id="transmission-reflection-and-pulse-echo-transmissionreflection-与-pulse-echo">2.4.5 Transmission, reflection and pulse-echo / transmission、reflection 与 pulse-echo</h2>
+<section id="waves-at-a-boundary-boundary-上的-waves" class="level3">
+<h3 class="anchored" data-anchor-id="waves-at-a-boundary-boundary-上的-waves">Waves at a boundary / boundary 上的 waves</h3>
+<p>Wave 遇到 boundary 时，通常会同时出现 reflected wave 和 transmitted wave：</p>
+<ul>
+<li>reflected wave 遵守 reflection geometry；</li>
+<li>transmitted wave 进入 second medium，可能改变 speed、wavelength 和 direction；</li>
+<li>energy 会在 reflected 与 transmitted waves 之间分配，具体比例取决于 boundary 和 media。</li>
+</ul>
+<div class="knowledge-figure">
+<p><img src="assets/notes/waves-electrons-photons/transmission-reflection-waves.png" class="img-fluid" alt="Original independently extracted diagram showing incident, reflected and transmitted waves at a boundary"></p>
+<p>Reflection 与 transmission 可以同时发生；不要假设 wave 只能选择其中一种。</p>
+</div>
+</section>
+<section id="pulse-echo-technique-pulse-echo-technique" class="level3">
+<h3 class="anchored" data-anchor-id="pulse-echo-technique-pulse-echo-technique">Pulse-echo technique / pulse-echo technique</h3>
+<p><strong>Pulse-echo</strong> 使用短 pulse 从 transducer 发出，pulse 在 boundary 处反射，再由同一个 transducer 接收 echo。若 pulse 在 medium 中的 speed 是 <span class="math inline">\(v\)</span>，round-trip time 是 <span class="math inline">\(t\)</span>，boundary distance/depth 是 <span class="math inline">\(d\)</span>：</p>
+<p><span class="math display">\[
+\boxed{d=\frac{vt}{2}}.
+\]</span></p>
+<p>除以 2 是因为 measured time 包含 outward journey 和 return journey。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/waves-electrons-photons/pulse-echo-technique.png" class="img-fluid" alt="Original independently extracted diagram showing an ultrasound pulse-echo technique for medical diagnosis"></p>
+<p>Ultrasound pulse 在 tissue boundaries 反射；echo 的 timing 和 amplitude 可用于形成 image。</p>
+</div>
+</section>
+<section id="applications-applications" class="level3">
+<h3 class="anchored" data-anchor-id="applications-applications">Applications / applications</h3>
+<ul>
+<li>medical ultrasound：探测 fetus、organs 和 tissue boundaries；</li>
+<li>sonar：测量 seabed distance 或 underwater objects；</li>
+<li>non-destructive testing：寻找 cracks 或 flaws；</li>
+<li>echo sounding：由 return time 计算 depth。</li>
+</ul>
+</section>
+<section id="worked-example-例题-echo-depth" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-echo-depth">Worked example / 例题 · Echo depth</h3>
+<p>Ultrasound speed in tissue 是 <span class="math inline">\(1540\ \mathrm{m\,s^{-1}}\)</span>，echo 在 <span class="math inline">\(80\ \mu\mathrm{s}\)</span> 后返回。boundary depth 为：</p>
+<p><span class="math display">\[
+d=\frac{vt}{2}
+=\frac{1540(80\times10^{-6})}{2}
+=0.0616\ \mathrm{m}=6.16\ \mathrm{cm}.
+\]</span></p>
+</section>
+</section>
+<section id="wave-particle-duality-and-photon-energy-wave-particle-duality-与-photon-energy" class="level2">
+<h2 class="anchored" data-anchor-id="wave-particle-duality-and-photon-energy-wave-particle-duality-与-photon-energy">2.4.6 Wave-particle duality and photon energy / wave-particle duality 与 photon energy</h2>
+<section id="wave-particle-duality-wave-particle-duality" class="level3">
+<h3 class="anchored" data-anchor-id="wave-particle-duality-wave-particle-duality">Wave-particle duality / wave-particle duality</h3>
+<p>在不同 experiments 中，同一种 entity 可能显示不同 properties：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Entity</th>
+<th>Wave evidence</th>
+<th>Particle evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Electromagnetic radiation</td>
+<td>diffraction、interference、polarisation</td>
+<td>photons、photoelectric effect（下一专题）</td>
+</tr>
+<tr class="even">
+<td>Electrons</td>
+<td>electron diffraction</td>
+<td>localised charge、discrete detection</td>
+</tr>
+</tbody>
+</table>
+<p>Wave-particle duality 不是说 object 在同一 measurement 中同时表现为 classical wave 和 classical particle，而是需要根据 experiment 使用合适的 quantum model。</p>
+</section>
+<section id="photon-energy-photon-energy" class="level3">
+<h3 class="anchored" data-anchor-id="photon-energy-photon-energy">Photon energy / photon energy</h3>
+<p>Electromagnetic radiation 可以看作由 photons 组成，每个 photon 的 energy 为：</p>
+<p><span class="math display">\[
+\boxed{E=hf}
+\]</span></p>
+<p>其中 <span class="math inline">\(f\)</span> 是 frequency，<span class="math inline">\(h\)</span> 是 Planck’s constant。由于 <span class="math inline">\(c=f\lambda\)</span>，也可以写成：</p>
+<p><span class="math display">\[
+\boxed{E=\frac{hc}{\lambda}}.
+\]</span></p>
+<p>因此，frequency 越高或 wavelength 越短，photon energy 越大。</p>
+<div class="knowledge-figure">
+<p><img src="assets/notes/waves-electrons-photons/photon-energy.png" class="img-fluid" alt="Original independently extracted diagram showing photon energy E equals hf"></p>
+</div>
+<div class="knowledge-figure">
+<p><img src="assets/notes/waves-electrons-photons/photon-wavelength.png" class="img-fluid" alt="Original independently extracted diagram showing photon energy E equals hc divided by wavelength"></p>
+</div>
+</section>
+<section id="worked-example-例题-photon-energy-from-wavelength" class="level3">
+<h3 class="anchored" data-anchor-id="worked-example-例题-photon-energy-from-wavelength">Worked example / 例题 · Photon energy from wavelength</h3>
+<p>Light 的 wavelength 是 <span class="math inline">\(600\ \mathrm{nm}\)</span>。取 <span class="math inline">\(h=6.63\times10^{-34}\ \mathrm{J\,s}\)</span>、<span class="math inline">\(c=3.00\times10^8\ \mathrm{m\,s^{-1}}\)</span>，求一个 photon 的 energy。</p>
+<p><span class="math display">\[
+E=\frac{hc}{\lambda}
+=\frac{(6.63\times10^{-34})(3.00\times10^8)}{600\times10^{-9}}
+\approx3.32\times10^{-19}\ \mathrm{J}.
+\]</span></p>
+<p>先把 <span class="math inline">\(600\ \mathrm{nm}\)</span> 转成 <span class="math inline">\(600\times10^{-9}\ \mathrm{m}\)</span>，再代入 SI units。</p>
+</section>
+</section>
+<section id="quick-self-check-快速自检" class="level2">
+<h2 class="anchored" data-anchor-id="quick-self-check-快速自检">Quick self-check / 快速自检</h2>
+<section id="check-1-检查-1-diffraction" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-1-检查-1-diffraction">Check 1 / 检查 1 · Diffraction</h3>
+<p>When is diffraction most noticeable at a single aperture?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+When aperture width is comparable with wavelength：<span class="math inline">\(a\approx\lambda\)</span>。
+</details>
+</section>
+<section id="check-2-检查-2-grating-equation" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-2-检查-2-grating-equation">Check 2 / 检查 2 · Grating equation</h3>
+<p>Write the diffraction grating equation。</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[d\sin\theta=n\lambda.\]</span>
+</details>
+</section>
+<section id="check-3-检查-3-grating-spacing" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-3-检查-3-grating-spacing">Check 3 / 检查 3 · Grating spacing</h3>
+<p>A grating has <span class="math inline">\(500\ \mathrm{lines\,mm^{-1}}\)</span>。What is its slit spacing?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+<span class="math display">\[d=\frac{1}{500\times10^3}=2.0\times10^{-6}\ \mathrm{m}.\]</span>
+</details>
+</section>
+<section id="check-4-检查-4-de-broglie" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-4-检查-4-de-broglie">Check 4 / 检查 4 · de Broglie</h3>
+<p>What happens to a particle’s de Broglie wavelength when its momentum doubles?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Since <span class="math inline">\(\lambda=h/p\)</span>，wavelength halves。
+</details>
+</section>
+<section id="check-5-检查-5-pulse-echo" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-5-检查-5-pulse-echo">Check 5 / 检查 5 · Pulse-echo</h3>
+<p>Why is the pulse-echo distance equation <span class="math inline">\(d=vt/2\)</span> rather than <span class="math inline">\(d=vt\)</span>?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+The measured time is for a round trip：outward journey plus return journey。
+</details>
+</section>
+<section id="check-6-检查-6-photon-energy" class="level3 question-card">
+<h3 class="anchored" data-anchor-id="check-6-检查-6-photon-energy">Check 6 / 检查 6 · Photon energy</h3>
+<p>Which photon has greater energy: a red photon or a blue photon?</p>
+<details class="answer-panel">
+<summary>
+Show answer / 显示答案
+</summary>
+Blue light has higher frequency and therefore greater photon energy because <span class="math inline">\(E=hf\)</span>。
+</details>
+</section>
+</section>
+<section id="exam-checklist-考试清单" class="level2">
+<h2 class="anchored" data-anchor-id="exam-checklist-考试清单">Exam checklist / 考试清单</h2>
+<ul>
+<li>Diffraction 增强的条件是 aperture width 与 wavelength comparable；不要只写“aperture 越小”。</li>
+<li>Diffraction grating 中先把 lines per mm 转成 lines per m，再求 <span class="math inline">\(d=1/N\)</span>。</li>
+<li>使用 <span class="math inline">\(d\sin\theta=n\lambda\)</span> 时，明确 <span class="math inline">\(n\)</span> 是 order number，不是 refractive index。</li>
+<li>从 screen geometry 求 angle 时使用 <span class="math inline">\(\tan\theta=h/D\)</span>，并说明 <span class="math inline">\(h\)</span> 的定义。</li>
+<li>de Broglie equation 使用 particle momentum：<span class="math inline">\(\lambda=h/p\)</span>。</li>
+<li>Pulse-echo distance 要除以 2，因为 echo measurement 是 round-trip time。</li>
+<li>Photon energy 使用 <span class="math inline">\(E=hf=hc/\lambda\)</span>，wavelength 必须使用 metre。</li>
+<li>2.4 结束于 Energy of a Photon；Photoelectric Effect 与 Atomic Line Spectra 属于下一专题。</li>
+</ul>
+</section>
+<section id="source-note-资料说明" class="level2">
+<h2 class="anchored" data-anchor-id="source-note-资料说明">Source note / 资料说明</h2>
+<p>本页依据 <code>2. Waves - Electricity.pdf</code> 中 <strong>Waves, Electrons &amp; Photons</strong>（2.18–2.26，PDF pp.59–87）整理。页面中的 diagrams 均从原始 PDF 独立提取并保存为可单独引用的 PNG；正文以中文解释，专业词汇保留 English。</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./refraction-reflection-polarisation.html" class="pagination-link" aria-label="2.3 Refraction, Reflection &amp; Polarisation">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">2.3 Refraction, Reflection &amp; Polarisation</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./photoelectric-atomic-spectra.html" class="pagination-link" aria-label="2.5 The Photoelectric Effect &amp; Atomic Spectra">
+        <span class="nav-page-text">2.5 The Photoelectric Effect &amp; Atomic Spectra</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

@@ -1,0 +1,383 @@
+---
+title: "1.2 Force & Momentum"
+subtitle: "Newton's laws, mass, weight, freefall, momentum and conservation / Newton's laws、mass、weight、freefall、momentum 与 conservation"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- relate resultant force to acceleration using Newton's Second Law;
+- distinguish mass from weight and use $W=mg$;
+- explain equilibrium using Newton's First Law;
+- identify Newton's Third Law force pairs;
+- calculate momentum and use its direction sign;
+- apply conservation of linear momentum to collisions and explosions。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Force 改变 motion；momentum 用来描述 object 的 motion state：
+
+$$
+\text{resultant force}
+\rightarrow
+\text{acceleration}
+\rightarrow
+\text{change in velocity and momentum}.
+$$
+
+在一个 isolated system 中，如果 external resultant force 为 zero，total momentum 保持 constant。这是 collision、explosion 与 recoil problems 的核心。
+
+<span class="tag">Newton's Laws</span>
+<span class="tag">Mass & Weight</span>
+<span class="tag">Freefall</span>
+<span class="tag">Momentum</span>
+<span class="tag">Conservation</span>
+:::
+
+## 1.2.1 Force and acceleration / force 与 acceleration
+
+**Resultant force** 是作用在 object 上所有 forces 的 vector sum。Newton's Second Law：
+
+$$
+\boxed{F=ma}
+$$
+
+其中 $F$ 是 resultant force，$m$ 是 mass，$a$ 是 acceleration。SI unit：
+
+$$
+1\ \mathrm{N}=1\ \mathrm{kg\,m\,s^{-2}}.
+$$
+
+同一个 object 的 mass 越大，在相同 resultant force 下 acceleration 越小；同一个 mass 受到的 resultant force 越大，acceleration 越大。
+
+如果 forces 不在同一直线上，先 resolve components：
+
+$$
+\sum F_x=ma_x,
+\qquad
+\sum F_y=ma_y.
+$$
+
+### Newton's First Law / Newton's First Law
+
+如果 resultant force 为 zero，object 会保持：
+
+- stationary，或
+- constant velocity in a straight line。
+
+因此，**zero resultant force 不代表 object 一定静止**；它也可能正在匀速运动。
+
+::: {.knowledge-figure}
+![](assets/notes/force-momentum/newton-first-law.png){fig-alt="Original independently extracted diagram illustrating balanced forces during motion"}
+
+图中 drag force 与 weight 相等时，resultant force 为 zero，object 以 constant velocity 运动。
+:::
+
+::: {.example-card}
+### Worked example / 例题 · Resultant force
+
+一个 $4.0\ \mathrm{kg}$ object 受到向右 $18\ \mathrm{N}$ 与向左 $6.0\ \mathrm{N}$ 的 forces。求 acceleration。
+
+$$
+F_{\text{resultant}}=18-6.0=12\ \mathrm{N},
+$$
+
+$$
+a=\frac{F}{m}=\frac{12}{4.0}=3.0\ \mathrm{m\,s^{-2}}.
+$$
+
+**Answer / 答案：** acceleration 为 $3.0\ \mathrm{m\,s^{-2}}$ 向右。
+:::
+
+### Newton's Second Law and changing force / changing force
+
+Newton's Second Law 也可以写成 momentum form：
+
+$$
+F=\frac{\Delta p}{\Delta t}
+$$
+
+当 mass constant 时，$p=mv$，所以
+
+$$
+\frac{\Delta p}{\Delta t}=m\frac{\Delta v}{\Delta t}=ma.
+$$
+
+## 1.2.2 Mass, weight and gravitational field strength / mass、weight 与 $g$
+
+**Mass** 是 object 所含 matter 的量，也是 inertia 的 measure。它的 unit 是 kg，并不会因为 object 改变 location 而改变。
+
+**Weight** 是 gravitational force on an object：
+
+$$
+\boxed{W=mg}
+$$
+
+其中 $g$ 是 gravitational field strength，near Earth's surface 通常取 $9.81\ \mathrm{N\,kg^{-1}}$ 或 $9.81\ \mathrm{m\,s^{-2}}$。
+
+| Quantity | Meaning | SI unit |
+|---|---|---|
+| mass $m$ | amount of matter / inertia | kg |
+| weight $W$ | gravitational force | N |
+| gravitational field strength $g$ | force per unit mass | N kg$^{-1}$ |
+
+在 Moon 上，object 的 mass 与 Earth 上相同，但由于 $g$ 较小，weight 较小。
+
+::: {.knowledge-figure}
+![](assets/notes/force-momentum/mass-weight.png){fig-alt="Original independently extracted comparison diagram showing mass and weight relationship"}
+:::
+
+## 1.2.3 Freefall and Core Practical 1 / freefall 与 Core Practical 1
+
+**Freefall** 是 object 只受 gravity 作用的 motion。忽略 air resistance 时，所有 objects near the same location 都有相同 downward acceleration $g$，与 mass 无关。
+
+实际 experiment 中，air resistance 可能不能忽略，尤其是 object speed 较高或 object surface area 较大时。因此要明确说明：
+
+- ideal model：only weight acts，$a=g$；
+- real experiment：drag may reduce measured acceleration。
+
+### Core Practical 1: investigating acceleration of freefall
+
+一种合理的 method：
+
+1. 将 steel ball 或 object 固定在 release mechanism 上；
+2. 使用 light gates、timer 或 data logger 记录 object 经过不同 positions 的 times；
+3. 测量 displacement / distance，并由 readings 求 velocity 或 acceleration；
+4. 由 $v=u+at$、$v^2=u^2+2as$ 或 velocity-time graph 求 $g$；
+5. 重复 readings，改变 release height，并比较结果的一致性。
+
+要减少 error：
+
+- 使用 electronic timing 减少 reaction time；
+- 确认 object 是从 rest released，而不是 pushed；
+- 测量 apparatus 的 height 与 gate separation；
+- 尽量减小 air resistance，或在 evaluation 中讨论它的影响；
+- 对每个 setting 做 repeats 并计算 mean。
+
+## 1.2.4 Newton's Third Law / Newton's Third Law
+
+当 object A 对 object B 施加 force 时，object B 同时对 object A 施加一个：
+
+- same magnitude；
+- opposite direction；
+- same type of interaction；
+- acting on the other object；
+
+的 force。这两个 forces 构成 Newton's Third Law pair。
+
+例如：
+
+- Earth pulls object downward；object pulls Earth upward；
+- A pushes B；B pushes A；
+- magnet A attracts magnet B；magnet B attracts magnet A。
+
+不要把 action-reaction pair 与同一个 object 上的 balanced forces 混淆。Newton's Third Law pair 作用在 **different objects** 上，所以不会互相抵消在同一个 free-body diagram 中。
+
+::: {.knowledge-figure}
+![](assets/notes/force-momentum/newton-second-law.png){fig-alt="Original independently extracted diagram showing force interactions between objects"}
+:::
+
+## 1.2.5 Momentum / momentum
+
+Momentum 是 mass 与 velocity 的 product：
+
+$$
+\boxed{p=mv}
+$$
+
+因为 velocity 是 vector，momentum 也是 vector。momentum 的 SI unit：
+
+$$
+\mathrm{kg\,m\,s^{-1}}
+$$
+
+也可写成 $\mathrm{N\,s}$。
+
+### Direction and sign / direction 与 sign
+
+先规定 positive direction：
+
+- 向右为 positive，则向左的 velocity 和 momentum 为 negative；
+- momentum magnitude 不会显示 direction，完整 answer 必须包括 sign 或 direction；
+- object 反向运动时，$v$ 改变 sign，因此 $p$ 也改变 sign。
+
+::: {.knowledge-figure}
+![](assets/notes/force-momentum/momentum-direction.png){fig-alt="Original independently extracted diagram showing momentum changing sign when a ball reverses direction"}
+
+momentum 的 sign 来自 velocity 的 direction，而不是来自 mass。
+:::
+
+::: {.example-card}
+### Worked example / 例题 · Momentum direction
+
+一个 $0.060\ \mathrm{kg}$ ball 向右以 $2.0\ \mathrm{m\,s^{-1}}$ 运动。取向右为 positive：
+
+$$
+p=mv=(0.060)(2.0)=+0.12\ \mathrm{kg\,m\,s^{-1}}.
+$$
+
+如果它以相同 speed 向左运动：
+
+$$
+p=(0.060)(-2.0)=-0.12\ \mathrm{kg\,m\,s^{-1}}.
+$$
+:::
+
+### Change in momentum and impulse / change in momentum 与 impulse
+
+force 作用一段 time 会改变 momentum：
+
+$$
+F=\frac{\Delta p}{\Delta t}
+\quad\Rightarrow\quad
+F\Delta t=\Delta p.
+$$
+
+$F\Delta t$ 是 impulse，direction 与 change in momentum 相同。碰撞问题中，延长 collision time 可以在相同 $\Delta p$ 下减小 average force，例如 airbag、crumple zone 与 helmet。
+
+## 1.2.6 Conservation of linear momentum / conservation of linear momentum
+
+如果 system 没有 external resultant force，collision 或 interaction 前后的 total momentum 相等：
+
+$$
+\boxed{\sum p_{\text{before}}=\sum p_{\text{after}}}
+$$
+
+对于两个 objects：
+
+$$
+m_1u_1+m_2u_2=m_1v_1+m_2v_2.
+$$
+
+使用 conservation equation 时：
+
+1. 先选 system，并写出 positive direction；
+2. 列出每个 object 的 mass 与 velocity；
+3. 反向运动的 velocity 使用 negative sign；
+4. 写 before 与 after 两侧的 total momentum；
+5. 检查答案的 sign 与 physical direction。
+
+::: {.knowledge-figure}
+![](assets/notes/force-momentum/momentum-conservation.png){fig-alt="Original independently extracted before-and-after diagram illustrating conservation of linear momentum"}
+:::
+
+### Collision example / collision example
+
+若 object A 质量 $M$ 以 velocity $U$ 向右运动，撞上静止的 object B，质量为 $m$。碰撞后 A 向左以 speed $v$ 反弹，B 向右以 speed $V$：
+
+$$
+MU=M(-v)+mV.
+$$
+
+注意 A 的 final velocity 是 $-v$，因为它在碰撞后改变了 direction。
+
+::: {.knowledge-figure}
+![](assets/notes/force-momentum/collision.png){fig-alt="Original independently extracted collision diagram showing two carts and equal and opposite interaction forces"}
+:::
+
+### Explosions and recoil / explosions 与 recoil
+
+如果 system initially stationary，total momentum initially 为 zero。因此 explosion 后：
+
+$$
+\sum p_{\text{after}}=0.
+$$
+
+两个 fragments 的 momenta magnitude 相等、directions 相反：
+
+$$
+m_1v_1=-m_2v_2.
+$$
+
+轻的 fragment 通常获得较大的 speed；但 momentum magnitudes 仍然相等。
+
+### When is momentum conserved?
+
+Momentum conservation 适用于 system 的 external forces 可以忽略，或 interaction time 很短、external impulse 很小的情况。如果存在明显 external force，例如 rolling object 受到持续 friction，则要说明 system 或 approximation 的限制。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Resultant force
+
+What happens to an object when the resultant force is zero?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+它保持 stationary 或 constant velocity in a straight line；zero resultant force 不一定代表 stationary。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Mass and weight
+
+What is the equation linking weight, mass and gravitational field strength?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$W=mg.$$ Mass 的 unit 是 kg，weight 的 unit 是 N。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Newton's Third Law
+
+Why do Newton's Third Law forces not cancel in one free-body diagram?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+因为它们作用在 different objects 上；一个 force 作用在 A，另一个作用在 B。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Momentum
+
+What determines the sign of momentum?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Chosen positive direction 与 object velocity 的 direction；mass 总是 positive。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Conservation
+
+When can conservation of linear momentum be applied?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+当 system 上的 external resultant force 或 external impulse 可以忽略时。
+</details>
+:::
+
+::: {.question-card}
+### Check 6 / 检查 6 · Collision
+
+If an object rebounds, what must happen to its momentum?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Velocity 改变 direction，因此 momentum 的 sign 改变；change in momentum 可能很大，即使 speed 不变。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- $F=ma$ 使用 resultant force；若 forces 有不同 directions，先 resolve components。
+- Newton's First Law：zero resultant force 对应 rest 或 constant velocity。
+- $W=mg$；mass 是 kg，weight 是 N，$g$ 是 N kg$^{-1}$。
+- Newton's Third Law pair magnitude 相等、direction 相反、type 相同，并作用在 different objects。
+- $p=mv$；momentum 是 vector，必须用 sign 表示 direction。
+- Collision / explosion：$\sum p_{\text{before}}=\sum p_{\text{after}}$，前提是 external resultant force 可忽略。
+- 反弹问题中 final velocity 要写 negative；不要只使用 speed magnitude。
+- Core Practical 1 中讨论 reaction time、air resistance、release method、repeats 与 data processing。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页依据 `1. Mechanics - Materials.pdf` 中 **Forces & Momentum** 单元整理，覆盖 `1.9 Force & Acceleration` 至 `1.14 Conservation of Linear Momentum`（PDF pp. 45-70）。页面中的 6 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。
+:::

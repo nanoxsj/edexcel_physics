@@ -1,0 +1,355 @@
+---
+title: "5.1 Thermal Energy Transfer"
+subtitle: "Specific heat capacity, latent heat and Core Practicals 12-13 / 比热容、潜热与核心实验 12-13"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- 定义 **Specific Heat Capacity** 和 **Specific Latent Heat**；
+- 使用 $\Delta E=mc\Delta\theta$ 计算 temperature change 所需的 energy；
+- 区分 **Specific Latent Heat of Fusion** 与 **Specific Latent Heat of Vaporisation**；
+- 使用 $\Delta E=L\Delta m$ 计算 change of state 所需的 energy；
+- 解释 heating curve 中 phase change 时 temperature 为什么保持 constant；
+- 计划并评价 Core Practical 12：calibrating a thermistor；
+- 计划并评价 Core Practical 13：investigating specific latent heat。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+物体获得 thermal energy 后，energy 可能表现为：
+
+- molecules 的 kinetic energy 增加，temperature 上升；
+- molecules 的 separation 或 bonding 改变，物质发生 change of state，temperature 暂时不变。
+
+因此要先判断题目中的 energy transfer 是 **temperature change** 还是 **change of state**：
+
+$$\Delta E=mc\Delta\theta\quad\text{or}\quad\Delta E=L\Delta m.$$
+
+<span class="tag">Specific Heat Capacity</span>
+<span class="tag">Specific Latent Heat</span>
+<span class="tag">Heating Curve</span>
+<span class="tag">Thermistor</span>
+<span class="tag">Core Practical</span>
+:::
+
+## 5.1 Specific Heat Capacity / 比热容
+
+::: {.formula-panel}
+### Definition and equation / 定义与公式
+
+**Specific Heat Capacity** $c$ 是把 $1\ \mathrm{kg}$ substance 的 temperature 升高 $1\ \mathrm{K}$ 所需的 energy。
+
+$$\Delta E=mc\Delta\theta,$$
+
+其中：
+
+- $\Delta E$ 是 thermal energy transferred，unit $\mathrm{J}$；
+- $m$ 是 mass，unit $\mathrm{kg}$；
+- $c$ 是 specific heat capacity，unit $\mathrm{J\,kg^{-1}\,K^{-1}}$；
+- $\Delta\theta$ 是 temperature change，unit K 或 $^\circ\mathrm{C}$。
+
+Temperature difference 用 Kelvin 或 Celsius 得到相同的 numerical value：$1\ \mathrm{K}$ 的 difference 等于 $1^\circ\mathrm{C}$ 的 difference。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/thermal-energy-transfer/heat-energy-transfer.png){fig-alt="Original independently extracted diagram showing heat energy increasing particle motion and changing state"}
+
+Thermal energy transfer 可能使 particles move faster，也可能使 particles separation 增大而发生 phase change。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/thermal-energy-transfer/heat-energy-examples.png){fig-alt="Original independently extracted examples of heat energy transfer"}
+
+Heat energy 的 examples 包括 heater、hot drink、oven 和 sunlight；实际计算时要关注 system 的 mass、material 和 temperature change。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/thermal-energy-transfer/specific-heat-materials.png){fig-alt="Original independently extracted comparison of specific heat capacities of copper, aluminium and water"}
+
+Specific heat capacity 越高，同样 mass 获得同样 energy 时 temperature rise 越小；water 的 $c$ 很高，因此适合作为 radiator 和 cooling system 中的 thermal store。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/thermal-energy-transfer/specific-heat-table.png){fig-alt="Original independently extracted table of specific heat capacities for common substances"}
+
+考试中的 specific heat capacity 通常会在 data sheet 或题目中给出，重点是正确使用 units。
+:::
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Heating water
+
+质量为 $0.48\ \mathrm{kg}$ 的 water temperature 增加 $0.70\ \mathrm{K}$。Water 的 specific heat capacity 为 $4200\ \mathrm{J\,kg^{-1}\,K^{-1}}$。求 transferred energy。
+
+**Solution / 解**
+
+$$\Delta E=mc\Delta\theta
+=(0.48)(4200)(0.70)
+=1.4\times10^3\ \mathrm{J}\quad(2\ \mathrm{s.f.}).$$
+
+**Answer / 答案：** $1.4\times10^3\ \mathrm{J}$。
+:::
+
+## 5.2 Core Practical 12 / 核心实验 12 · Calibrating a Thermistor
+
+::: {.knowledge-figure}
+![](assets/notes/thermal-energy-transfer/thermistor-practical.png){fig-alt="Original independently extracted thermistor calibration apparatus diagram"}
+
+实验使用 thermistor、fixed resistor、ohm-meter、thermometer、ice-water bath 和 Bunsen burner，建立 resistance-temperature calibration。
+:::
+
+::: {.practical-card}
+### Aim, variables and method / 实验目的、变量与方法
+
+目标是 calibrate thermistor，使它可以作为 thermometer 使用。
+
+| Quantity | Role |
+|---|---|
+| Temperature $\theta$ | independent variable |
+| Thermistor resistance $R$ | dependent variable |
+| Stirring、thermistor position、current、apparatus | control variables |
+
+基本流程：
+
+1. 将 thermistor 浸入 crushed ice-water mixture，按 circuit diagram 连接 ohm-meter。
+2. 测量并记录 temperature 与 thermistor resistance。
+3. 点燃 Bunsen burner，以 gentle flame 加热 water，同时持续 gentle stirring。
+4. 每隔约 $5^\circ\mathrm{C}$ 记录一组 temperature 与 resistance readings，直到 water boiling。
+5. Plot resistance against temperature，用 graph 对未知 temperature 进行 interpolation。
+
+读 analogue thermometer 时保持 eye level；让 temperature reach equilibrium 后再读取。Current 过大可能加热 thermistor，造成 systematic error。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/thermal-energy-transfer/thermistor-circuit.png){fig-alt="Original independently extracted circuit diagram for a thermistor calibration experiment"}
+
+Thermistor 与 fixed resistor series connection；ohm-meter 通过 thermistor 记录 resistance。实际连接时要确认 meter 与 component 的位置正确。
+:::
+
+::: {.study-card}
+### Evaluation and safety / 实验评价与安全
+
+- 让 water gently stir，以 reduce temperature gradients。
+- Thermometer bulb 和 thermistor 必须 fully submerged，且处于相同 level。
+- 等待 temperature equilibrium，再记录 reading。
+- Check zero error on the ohm-meter，并在不读数时 turn off current，避免 self-heating。
+- 使用 stand 和 clamp 支撑 leads；处理 hot equipment 和 boiling water 时保持安全距离。
+- Check thermistor voltage/current limits，避免过热或损坏。
+:::
+
+## Specific Latent Heat / 比潜热
+
+::: {.formula-panel}
+### Change of state / 状态变化
+
+**Latent Heat** 是在 no temperature change 的条件下改变 $1\ \mathrm{kg}$ substance state 所需的 thermal energy。
+
+常见 changes of state：
+
+- melting：solid to liquid；
+- freezing：liquid to solid；
+- vaporisation/boiling：liquid to gas；
+- condensation：gas to liquid；
+- sublimation：solid to gas。
+
+两类 **Specific Latent Heat**：
+
+- fusion：solid 与 liquid 之间的 state change；
+- vaporisation：liquid 与 gas 之间的 state change。
+
+计算公式：
+
+$$\Delta E=L\Delta m,$$
+
+其中 $L$ 的 unit 是 $\mathrm{J\,kg^{-1}}$，$\Delta m$ 必须使用 kg。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/thermal-energy-transfer/changes-of-state.png){fig-alt="Original independently extracted diagram showing solid, liquid and gas state changes"}
+
+Melting、boiling、freezing、condensing 和 subliming 都是 phase changes；每一种 change 都涉及 intermolecular separation 或 attraction 的改变。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/thermal-energy-transfer/heating-curve.png){fig-alt="Original independently extracted heating curve showing constant temperature during latent heat changes of state"}
+
+Heating curve 的 horizontal sections 表示 latent heat：energy 继续输入，但 temperature 保持 constant，因为 energy 用于改变 molecular separation，而不是增加 average kinetic energy。
+:::
+
+::: {.study-card}
+### Typical values and molecular explanation / 典型数值与微观解释
+
+Water 的典型 values：
+
+$$L_f\approx330\ \mathrm{kJ\,kg^{-1}},\qquad
+L_v\approx2.26\ \mathrm{MJ\,kg^{-1}}.$$
+
+$L_v$ 比 $L_f$ 大得多，因为 melting 只需要使 molecules 能够相对移动；vaporisation 则需要大幅分离 molecules，几乎克服 intermolecular attractions。
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Specific latent heat
+
+将 $530\ \mathrm{g}$ liquid 完全 boil 需要 $0.60\ \mathrm{MJ}$ energy。求 liquid 的 specific latent heat，并判断是 fusion 还是 vaporisation。
+
+**Solution / 解**
+
+$$\Delta m=530\ \mathrm{g}=0.530\ \mathrm{kg},\qquad
+\Delta E=0.60\times10^6\ \mathrm{J}.$$
+
+$$L=\frac{\Delta E}{\Delta m}
+=\frac{0.60\times10^6}{0.530}
+=1.1\times10^6\ \mathrm{J\,kg^{-1}}.$$
+
+因为 liquid 变为 gas，这是 **specific latent heat of vaporisation**。
+:::
+
+## 5.3 Core Practical 13 / 核心实验 13 · Investigating Specific Latent Heat
+
+::: {.knowledge-figure}
+![](assets/notes/thermal-energy-transfer/latent-heat-equipment.png){fig-alt="Original independently extracted equipment table for investigating specific latent heat"}
+
+实验需要 heater、joulemeter、electronic balances、thermometers、funnels、filter paper、crushed ice 和 beakers。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/thermal-energy-transfer/latent-heat-practical.png){fig-alt="Original independently extracted apparatus diagram for the specific latent heat experiment"}
+
+Experimental funnel 中有 heater，control funnel 没有 heater；两者的 melted water mass difference 用来估计 heater 融化的 ice mass。
+:::
+
+::: {.practical-card}
+### Aim and method / 实验目的与方法
+
+目标是测量 ice 的 **Specific Latent Heat of Fusion**。
+
+| Quantity | Role |
+|---|---|
+| Energy supplied by joulemeter | independent quantity |
+| Mass of melted ice | measured quantity used to calculate $L_f$ |
+| Initial ice mass、time、apparatus | control quantities |
+
+实验流程：
+
+1. 在两个 funnels 中分别放 filter paper、$50\ \mathrm{g}$ crushed ice，下面各放一个 beaker 和 electronic balance。
+2. 等待 ice 达到 $0^\circ\mathrm{C}$，确认 water 开始滴出。
+3. 在 experimental funnel 中开启 heater，控制 heater supply $10\,000\ \mathrm{J}$；control funnel 不加热。
+4. 读取两个 beakers 的 water masses，重复至少 three times 并求 averages。
+5. Heater 融化的 ice mass 近似为
+
+$$\Delta m=m_A-m_B,$$
+
+其中 $m_A$ 是 experimental funnel 的 melted water mass，$m_B$ 是 control funnel 的 melted water mass。
+
+6. 用
+
+$$L_f=\frac{\Delta E}{\Delta m}$$
+
+计算 specific latent heat of fusion。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/thermal-energy-transfer/latent-heat-control.png){fig-alt="Original independently extracted close-up diagram of the control and experimental funnels"}
+
+Control funnel 用于扣除 room temperature、surroundings 和 apparatus 本身造成的 melting；这是实验的关键 control。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/thermal-energy-transfer/latent-heat-results.png){fig-alt="Original independently extracted sample results table for the latent heat experiment"}
+
+由多次 readings 求 average mass，可以降低 random error。最后将 melted mass 从 grams 转换为 kilograms。
+:::
+
+::: {.example-card}
+### Worked example 3 / 例题 3 · Practical result
+
+实验提供 $10\,000\ \mathrm{J}$ energy。三次 readings 后，experimental funnel 的 average melted water mass 是 $42.0\ \mathrm{g}$，control funnel 是 $12.6\ \mathrm{g}$。求 measured $L_f$。
+
+**Solution / 解**
+
+$$\Delta m=42.0-12.6=29.4\ \mathrm{g}=0.0294\ \mathrm{kg}.$$
+
+$$L_f=\frac{10\,000}{0.0294}
+=3.4\times10^5\ \mathrm{J\,kg^{-1}}.$$
+
+这接近 accepted value $3.34\times10^5\ \mathrm{J\,kg^{-1}}$。
+:::
+
+::: {.study-card}
+### Evaluation and safety / 实验评价与安全
+
+- 用 insulation/lagging 包住 funnels 和 beakers，减少 heat loss to surroundings。
+- 确认 ice 已达到 $0^\circ\mathrm{C}$，否则 energy 可能部分用于先改变 temperature。
+- Zero electronic balances，读取 thermometer 时保持 eye level。
+- Heater 在 readings 之间 switch off 并允许 cooling，保持 heater initial condition 一致。
+- 至少 repeat three times 并取 mean。
+- 保持 water 远离 electronic balance；不要直接用 bare hands 处理 ice；heater element 可能很 hot。
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Specific heat capacity
+
+为什么同样 mass、同样 energy input 下，specific heat capacity 越大的 material temperature rise 越小？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+由 $\Delta\theta=\Delta E/(mc)$，在 $\Delta E$ 和 $m$ 不变时，$c$ 越大，$\Delta\theta$ 越小。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Latent heat
+
+为什么 boiling 过程中继续输入 energy，但 temperature 保持 constant？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Energy 用于增加 molecular separation、克服 intermolecular attraction 以完成 phase change，而不是增加 average kinetic energy。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Units
+
+一个 $0.20\ \mathrm{kg}$ substance 的 specific latent heat 为 $2.0\times10^5\ \mathrm{J\,kg^{-1}}$。完全改变 state 需要多少 energy？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$\Delta E=L\Delta m=(2.0\times10^5)(0.20)=4.0\times10^4\ \mathrm{J}.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Control experiment
+
+为什么 Core Practical 13 需要一个没有 heater 的 control funnel？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Control funnel 测量由 room temperature 和 surroundings 造成的 melting；用 experimental mass 减 control mass，可以更接近 heater 单独造成的 melted ice mass。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Temperature change：$\Delta E=mc\Delta\theta$；phase change：$\Delta E=L\Delta m$。
+- Specific heat capacity unit 是 $\mathrm{J\,kg^{-1}\,K^{-1}}$；latent heat unit 是 $\mathrm{J\,kg^{-1}}$。
+- Temperature difference 可用 K 或 $^\circ\mathrm{C}$；mass 必须用 kg。
+- Latent heat phase change 时 temperature 不变。
+- Fusion 是 solid-liquid；vaporisation 是 liquid-gas。
+- Core Practical 12：thermistor resistance against temperature calibration。
+- Core Practical 13：experimental melted mass 减 control melted mass。
+- 减少 heat loss、zero instruments、repeat readings 和安全处理 hot equipment。
+
+## Source note / 来源说明
+
+::: {.source-card}
+本页面基于：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/5. Thermodynamics, Radiation, Oscillations - Cosmology.pdf`
+
+对应其中 **Thermal Energy Transfer 5.1-5.3**（第 3-16 页）。页面中的 12 张插图均来自这些页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。
+:::

@@ -1,0 +1,383 @@
+---
+title: "5.5 Simple Harmonic Motion"
+subtitle: "SHM conditions, equations, periods and motion graphs / 简谐运动条件、方程、周期与运动图像"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- state the conditions required for **simple harmonic motion (SHM)**;
+- use restoring force $F=-kx$ and acceleration $a=-\omega^2x$;
+- use sine and cosine equations for displacement;
+- calculate speed, angular frequency, frequency and time period;
+- use the period equations for a simple pendulum and mass-spring system;
+- interpret displacement-time and velocity-time graphs;
+- explain the phase relationship between displacement, velocity and acceleration.
+
+::: {.study-card}
+### The big picture / 核心思路
+
+SHM is an oscillation about an equilibrium position in which the restoring acceleration is proportional to displacement and directed towards equilibrium:
+
+$$
+a\propto-x,\qquad a=-\omega^2x.
+$$
+
+The object moves fastest at equilibrium and is momentarily stationary at maximum displacement. The displacement, velocity and acceleration are periodic but are not all in phase.
+
+<span class="tag">Restoring Force</span>
+<span class="tag">Angular Frequency</span>
+<span class="tag">Amplitude</span>
+<span class="tag">Period</span>
+<span class="tag">Phase</span>
+:::
+
+## 5.19 Conditions for Simple Harmonic Motion / 简谐运动条件
+
+An oscillation is **simple harmonic motion** when:
+
+1. the acceleration is proportional to the displacement from equilibrium;
+2. the acceleration is in the opposite direction to the displacement.
+
+The restoring force therefore has the form
+
+$$
+F=-kx,
+$$
+
+where $x$ is displacement from equilibrium, $k$ is a constant for the system and the negative sign shows that the force acts towards equilibrium.
+
+::: {.knowledge-figure}
+![](assets/notes/simple-harmonic-motion/restoring-force-diagram.png){fig-alt="Original independently extracted examples of systems that can undergo simple harmonic motion"}
+
+Examples include a clock pendulum, a mass on a spring, guitar strings and some electrical oscillations. The SHM approximation only applies over the range where the restoring force remains proportional to displacement.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/simple-harmonic-motion/restoring-force-example.png){fig-alt="Original independently extracted diagram showing displacement, restoring force and acceleration of a pendulum in simple harmonic motion"}
+
+At a displaced position, the restoring force and acceleration point back towards the equilibrium position. At equilibrium, $x=0$, so the restoring force and acceleration are zero.
+:::
+
+### Equilibrium, amplitude and period / 平衡位置、振幅与周期
+
+- **Equilibrium position**: the central position where the resultant force is zero.
+- **Displacement** $x$: the signed distance from equilibrium.
+- **Amplitude** $A$: the maximum magnitude of displacement.
+- **Time period** $T$: the time for one complete oscillation.
+- **Frequency** $f$: the number of oscillations per second, $f=1/T$.
+
+The restoring force is zero at equilibrium, maximum at the extreme positions and always points towards equilibrium.
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Restoring force and acceleration
+
+A $200\ \mathrm{g}$ robot is attached to a spring with spring constant $k=90\ \mathrm{N\,m^{-1}}$. It is $5.0\ \mathrm{cm}$ from equilibrium. Find the restoring force and acceleration.
+
+**Solution / 解**
+
+Convert to SI units: $m=0.200\ \mathrm{kg}$ and $x=0.050\ \mathrm{m}$.
+
+$$
+F=-kx=-(90)(0.050)=-4.5\ \mathrm{N}.
+$$
+
+$$
+a=\frac{F}{m}=\frac{-4.5}{0.200}=-22.5\ \mathrm{m\,s^{-2}}.
+$$
+
+**Answer / 答案：** the force is $4.5\ \mathrm{N}$ towards equilibrium and the acceleration is $22.5\ \mathrm{m\,s^{-2}}$ towards equilibrium.
+:::
+
+## 5.20 Equations for Simple Harmonic Motion / 简谐运动方程
+
+### Acceleration and displacement / 加速度与位移
+
+For SHM:
+
+$$
+a=-\omega^2x,
+$$
+
+where $a$ is acceleration in $\mathrm{m\,s^{-2}}$, $x$ is displacement in m and $\omega$ is angular frequency in $\mathrm{rad\,s^{-1}}$.
+
+- Maximum acceleration occurs at maximum displacement, $x=\pm A$.
+- Acceleration is zero at equilibrium, $x=0$.
+- The graph of $a$ against $x$ is a straight line through the origin with gradient $-\omega^2$.
+
+::: {.knowledge-figure}
+![](assets/notes/simple-harmonic-motion/acceleration-displacement-graph.png){fig-alt="Original independently extracted graph of acceleration against displacement for simple harmonic motion"}
+
+The negative gradient is the graphical evidence that acceleration and displacement are always in opposite directions.
+:::
+
+### Angular frequency and displacement / 角频率与位移
+
+Angular frequency is related to frequency and period by
+
+$$
+\omega=2\pi f=\frac{2\pi}{T}.
+$$
+
+If the object starts at maximum displacement at $t=0$:
+
+$$
+x=A\cos(\omega t).
+$$
+
+If the object starts at equilibrium at $t=0$:
+
+$$
+x=A\sin(\omega t).
+$$
+
+Choose sine or cosine from the initial position. The calculator must be in radians mode because $\omega$ is in $\mathrm{rad\,s^{-1}}$.
+
+::: {.knowledge-figure}
+![](assets/notes/simple-harmonic-motion/shm-sine-cosine-graphs.png){fig-alt="Original independently extracted sine and cosine displacement graphs for different starting positions in simple harmonic motion"}
+
+These equations describe the same type of SHM; the difference is only the starting position at $t=0$.
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Displacement at time $t$
+
+A mass is released from maximum displacement $A=4.3\ \mathrm{cm}$ and has period $T=0.80\ \mathrm{s}$. Find its displacement at $t=0.30\ \mathrm{s}$.
+
+**Solution / 解**
+
+Since it starts at maximum displacement, use cosine:
+
+$$
+\omega=\frac{2\pi}{T}=\frac{2\pi}{0.80}=7.85\ \mathrm{rad\,s^{-1}}.
+$$
+
+$$
+x=A\cos(\omega t)=4.3\cos[(7.85)(0.30)]\ \mathrm{cm}
+\approx-3.0\ \mathrm{cm}.
+$$
+
+The negative sign means the mass is $3.0\ \mathrm{cm}$ on the opposite side of equilibrium from its starting position.
+:::
+
+### Speed and velocity / 速度与速率
+
+The magnitude of velocity, or speed, at displacement $x$ is
+
+$$
+v=\pm\omega\sqrt{A^2-x^2}.
+$$
+
+Use the sign when the direction is required. For speed only, use the positive magnitude.
+
+- At equilibrium, $x=0$, speed is maximum: $v_{\max}=\omega A$.
+- At the extreme positions, $x=\pm A$, speed is zero.
+- A larger amplitude gives a larger maximum speed if $\omega$ is unchanged.
+
+::: {.knowledge-figure}
+![](assets/notes/simple-harmonic-motion/spring-force-example.png){fig-alt="Original independently extracted diagram showing a mass slowing as the spring restoring force increases"}
+
+As the mass moves away from equilibrium, the restoring force increases and the mass slows down. It has its greatest speed as it passes through equilibrium.
+:::
+
+::: {.example-card}
+### Worked example 3 / 例题 3 · Speed at a displacement
+
+A pendulum has amplitude $A=15\ \mathrm{cm}$ and frequency $f=6.7\ \mathrm{Hz}$. Find its speed at $x=12\ \mathrm{cm}$.
+
+**Solution / 解**
+
+$$
+A=0.15\ \mathrm{m},\qquad x=0.12\ \mathrm{m},\qquad
+\omega=2\pi f=2\pi(6.7)=42.1\ \mathrm{rad\,s^{-1}}.
+$$
+
+$$
+v=\omega\sqrt{A^2-x^2}
+=42.1\sqrt{(0.15)^2-(0.12)^2}
+\approx3.8\ \mathrm{m\,s^{-1}}.
+$$
+
+**Answer / 答案：** $v\approx3.8\ \mathrm{m\,s^{-1}}$.
+:::
+
+## 5.21 Period of Simple Harmonic Oscillators / 简谐振子的周期
+
+### Simple pendulum / 单摆
+
+For a simple pendulum undergoing small-angle SHM:
+
+$$
+T=2\pi\sqrt{\frac{l}{g}},
+$$
+
+where $l$ is the pendulum length and $g$ is gravitational field strength. The period is independent of the mass of the bob and, for small oscillations, approximately independent of amplitude.
+
+::: {.example-card}
+### Worked example 4 / 例题 4 · Pendulum period
+
+A swing has length $l=200\ \mathrm{cm}$. Find its period using $g=9.81\ \mathrm{m\,s^{-2}}$.
+
+$$
+l=2.00\ \mathrm{m},qquad
+T=2\pi\sqrt{\frac{2.00}{9.81}}
+\approx2.84\ \mathrm{s}.
+$$
+
+**Answer / 答案：** one complete oscillation takes approximately $2.84\ \mathrm{s}$.
+:::
+
+### Mass-spring system / 质点-弹簧系统
+
+For a mass $m$ attached to a spring of spring constant $k$:
+
+$$
+T=2\pi\sqrt{\frac{m}{k}}.
+$$
+
+The equation follows from $F=-kx$ and Newton's second law. A larger mass gives a longer period; a stiffer spring gives a shorter period.
+
+::: {.knowledge-figure}
+![](assets/notes/simple-harmonic-motion/mass-spring-observation.png){fig-alt="Original independently extracted diagram showing a mass and spring system being displaced and observed"}
+
+The motion can be observed by attaching a pencil to the mass and pulling graph paper horizontally as the mass oscillates. A real system may show decreasing amplitude because of damping.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/simple-harmonic-motion/mass-spring-apparatus.png){fig-alt="Original independently extracted diagram showing a pencil tracing the motion of a mass-spring oscillator"}
+:::
+
+## 5.22 Displacement-Time Graph for an Oscillator / 位移-时间图像
+
+For undamped SHM, displacement-time graphs are sine or cosine curves:
+
+$$
+x=A\sin(\omega t)\quad\text{or}\quad x=A\cos(\omega t).
+$$
+
+Read the key quantities directly from the graph:
+
+- amplitude $A$: maximum magnitude of displacement;
+- period $T$: time for one complete cycle;
+- frequency $f$: $1/T$;
+- initial position: determines whether the curve starts as a sine or cosine form.
+
+::: {.knowledge-figure}
+![](assets/notes/simple-harmonic-motion/displacement-time-graph.png){fig-alt="Original independently extracted displacement-time graph showing amplitude and period for an SHM oscillator"}
+
+The graph repeats after each period. It need not start at $x=0$; this depends on where the oscillator is released.
+:::
+
+### Reading maximum velocity from a displacement graph / 从位移图读取最大速度
+
+Velocity is the gradient of a displacement-time graph:
+
+$$
+v=\frac{\Delta x}{\Delta t}.
+$$
+
+The magnitude of the gradient is greatest when the curve crosses equilibrium. Therefore the oscillator's speed is maximum when $x=0$.
+
+::: {.knowledge-figure}
+![](assets/notes/simple-harmonic-motion/swing-displacement-example.png){fig-alt="Original independently extracted displacement-time graph for a swing used to identify the first maximum velocity"}
+
+In this example, the first crossing of $x=0$ occurs at $t\approx0.20\ \mathrm{s}$, so the speed is first maximum at that time.
+:::
+
+## 5.23 Velocity-Time Graph for an Oscillator / 速度-时间图像
+
+Velocity is the rate of change of displacement, so the velocity-time graph is $90^\circ$ out of phase with the displacement-time graph.
+
+- At maximum positive displacement, the gradient of the displacement graph is zero, so $v=0$.
+- At equilibrium, the gradient magnitude is greatest, so speed is maximum.
+- The velocity changes sign as the oscillator reverses direction.
+- The velocity graph has the same period $T$ as the displacement graph.
+
+::: {.knowledge-figure}
+![](assets/notes/simple-harmonic-motion/velocity-time-graph.png){fig-alt="Original independently extracted displacement and velocity graphs showing their phase relationship in SHM"}
+
+If displacement starts at maximum, displacement follows a cosine curve and velocity follows a negative sine curve. If displacement starts at equilibrium, the corresponding curves shift, but they remain $90^\circ$ out of phase.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/simple-harmonic-motion/swing-velocity-example.png){fig-alt="Original independently extracted displacement graph with the zero crossing marked where velocity is maximum"}
+
+Always check whether a question asks for velocity, which includes direction, or speed, which is the magnitude only.
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · SHM condition
+
+What two conditions define simple harmonic motion?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Acceleration is proportional to displacement and acts in the opposite direction: $a\propto-x$.
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Equilibrium
+
+Where is the speed of an SHM oscillator greatest?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+At the equilibrium position, where $x=0$.
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Angular frequency
+
+How are angular frequency, frequency and period related?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$\omega=2\pi f=2\pi/T.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Period
+
+What happens to the period of a mass-spring system if the mass is increased?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+From $T=2\pi\sqrt{m/k}$, the period increases in proportion to $\sqrt m$.
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Phase
+
+What is the phase difference between displacement and velocity in SHM?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+They are $90^\circ$ or $\pi/2$ radians out of phase.
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- SHM requires $a\propto-x$；restoring force $F=-kx$。
+- $a=-\omega^2x$；maximum acceleration occurs at $x=\pm A$。
+- $\omega=2\pi f=2\pi/T$；use radians mode for sine and cosine。
+- $x=A\cos(\omega t)$ starts at maximum displacement; $x=A\sin(\omega t)$ starts at equilibrium。
+- $v=\pm\omega\sqrt{A^2-x^2}$；maximum speed occurs at equilibrium。
+- Pendulum: $T=2\pi\sqrt{l/g}$；mass-spring: $T=2\pi\sqrt{m/k}$。
+- Velocity is the gradient of the displacement-time graph and is $90^\circ$ out of phase。
+- Convert cm and g to SI units before substituting into equations。
+
+## Source note / 来源说明
+
+本页面基于：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/5. Thermodynamics, Radiation, Oscillations - Cosmology.pdf`
+
+对应其中 **Simple Harmonic Motion 5.19-5.23**（第 71-85 页）。页面中的 11 张插图均来自这些页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。

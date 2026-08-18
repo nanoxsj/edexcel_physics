@@ -1,0 +1,325 @@
+---
+title: "5.3 Nuclear Fusion & Fission"
+subtitle: "Mass defect, binding energy, nuclear stability and fusion / 质量亏损、结合能、核稳定性与核聚变"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- define **mass defect** and **binding energy**;
+- use mass-energy equivalence, $\Delta E=\Delta mc^2$;
+- use the unified atomic mass unit $\mathrm{u}$ and convert between mass and energy;
+- calculate and interpret **binding energy per nucleon**;
+- explain why light nuclei undergo **fusion** and heavy nuclei undergo **fission**;
+- describe the conditions and products of nuclear fusion, including the deuterium-tritium reaction;
+- draw and interpret a binding energy per nucleon graph in an exam.
+
+::: {.study-card}
+### The big picture / 核心思路
+
+The nucleus is more stable when its nucleons are more strongly bound. The key quantity is **binding energy per nucleon**. It rises for light nuclei, reaches a maximum near iron, then falls slowly for very heavy nuclei.
+
+Energy is released when a reaction moves products towards the maximum of this graph:
+
+- **Fusion**: light nuclei combine to form a heavier nucleus;
+- **Fission**: a heavy nucleus splits into smaller nuclei.
+
+Both processes release energy because the products have a greater total binding energy than the original nucleus or nuclei.
+
+<span class="tag">Mass Defect</span>
+<span class="tag">Binding Energy</span>
+<span class="tag">Nuclear Stability</span>
+<span class="tag">Fusion</span>
+<span class="tag">Fission</span>
+:::
+
+## 5.9 Nuclear Binding Energy & Mass Deficit / 核结合能与质量亏损
+
+::: {.formula-panel}
+### Mass defect / 质量亏损
+
+The measured mass of a nucleus is less than the sum of the masses of its separated protons and neutrons. This difference is the **mass defect** $\Delta m$:
+
+$$
+\Delta m=Zm_p+(A-Z)m_n-m_{\mathrm{nucleus}}.
+$$
+
+Here $Z$ is the proton number, $A$ is the nucleon number, $m_p$ is the proton mass and $m_n$ is the neutron mass.
+
+The separated nucleons have a greater mass than the bound nucleus. When the nucleus forms, this mass difference is converted into released energy.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/nuclear-fusion-fission/binding-energy-separation.png){fig-alt="Original independently extracted diagram comparing a bound carbon nucleus with separated nucleons and their masses"}
+
+Bound nucleons have a smaller total mass than separated nucleons. This does not mean that nucleons have disappeared; it means that the system has lower mass-energy when it is bound.
+:::
+
+### Binding energy / 结合能
+
+**Binding energy** is the energy required to completely separate a nucleus into its constituent protons and neutrons.
+
+Using mass-energy equivalence:
+
+$$
+E_b=\Delta mc^2,
+$$
+
+where $E_b$ is the binding energy in joules, $\Delta m$ is in kilograms and $c=3.00\times10^8\ \mathrm{m\,s^{-1}}$.
+
+- Formation of the nucleus releases the same amount of energy as its binding energy.
+- Separating the nucleus requires energy input.
+- Binding energy is not simply energy "stored inside" the nucleus; it is the energy needed to pull the nucleus apart.
+
+### Mass-energy equivalence / 质量-能量等价
+
+Einstein's equation applies to nuclear reactions, particle collisions, fusion and fission:
+
+$$
+\Delta E=\Delta mc^2.
+$$
+
+If $\Delta m$ is calculated in kg, the result is in J. For nuclear calculations, the energy may then be converted using $1\ \mathrm{eV}=1.60\times10^{-19}\ \mathrm{J}$.
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Oxygen-16 binding energy
+
+The binding energy per nucleon of Oxygen-16 is $7.98\ \mathrm{MeV}$. Determine the approximate total energy required to completely separate its nucleons.
+
+**Solution / 解**
+
+Oxygen-16 contains $A=16$ nucleons:
+
+$$
+E_b=(7.98)(16)=127.68\ \mathrm{MeV}.
+$$
+
+**Answer / 答案：** $E_b\approx127.7\ \mathrm{MeV}$.
+:::
+
+## 5.10 Atomic Mass Unit / 原子质量单位
+
+::: {.formula-panel}
+### Definition and conversions / 定义与换算
+
+The unified atomic mass unit, written as $\mathrm{u}$, is defined as one-twelfth of the mass of one Carbon-12 atom.
+
+$$
+1\ \mathrm{u}=1.66\times10^{-27}\ \mathrm{kg}.
+$$
+
+Because mass and energy are equivalent:
+
+$$
+1\ \mathrm{u}\,c^2=931.5\ \mathrm{MeV}.
+$$
+
+The mass of an atom or nucleus is approximately its nucleon number in $\mathrm{u}$, although the actual mass is slightly lower because of the mass defect.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/nuclear-fusion-fission/atomic-mass-unit.png){fig-alt="Original independently extracted table of approximate masses of common particles in atomic mass units"}
+
+Typical approximate values are proton $\approx1\ \mathrm{u}$, neutron $\approx1\ \mathrm{u}$, electron $\approx0.0005\ \mathrm{u}$ and alpha particle $\approx4\ \mathrm{u}$.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/nuclear-fusion-fission/mass-unit-example.png){fig-alt="Original independently extracted worked example converting the approximate mass of Copernicium-285 from atomic mass units to kilograms"}
+
+For a rough estimate of Copernicium-285:
+
+$$
+m\approx285\ \mathrm{u}=285(1.66\times10^{-27})\ \mathrm{kg}
+\approx4.73\times10^{-25}\ \mathrm{kg}.
+$$
+:::
+
+## 5.11 Binding Energy per Nucleon Graph / 每核子的结合能图像
+
+::: {.formula-panel}
+### Definition and stability / 定义与稳定性
+
+Binding energy per nucleon is:
+
+$$
+\text{binding energy per nucleon}=\frac{E_b}{A}.
+$$
+
+A higher binding energy per nucleon means that more energy is required, on average, to remove a nucleon. Therefore the nucleus is more stable.
+
+Iron-56 is close to the maximum and is one of the most stable nuclei. The exact peak is commonly shown near $A=56$ with a binding energy per nucleon of about $8.8\ \mathrm{MeV}$.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/nuclear-fusion-fission/binding-energy-graph.png){fig-alt="Original independently extracted graph of binding energy per nucleon against number of nucleons, showing fusion and fission directions and the iron peak"}
+
+The graph explains both energy-releasing processes:
+
+- At low $A$, moving up towards iron by **fusion** increases binding energy per nucleon.
+- At high $A$, moving up towards iron by **fission** also increases binding energy per nucleon.
+- Helium-4 is an important anomaly: it has unusually high binding energy per nucleon for a light nucleus.
+:::
+
+### Reading and drawing the graph / 读图与作图
+
+- Horizontal axis: **number of nucleons in nucleus**, $A$; it has no unit.
+- Vertical axis: **average binding energy per nucleon**, usually in $\mathrm{MeV}$.
+- Do not start the curve at $A=0$: $A=0$ is not a nucleus.
+- Draw a smooth best-fit curve, with the peak near iron.
+- Show the helium anomaly if the question asks for the expected shape.
+- Label the iron peak and include numerical scale markings and units.
+
+### Worked calculation / 计算方法
+
+For a nucleus with proton number $Z$, nucleon number $A$ and measured nuclear mass $m_{\mathrm{nucleus}}$:
+
+1. Calculate the number of neutrons: $A-Z$.
+2. Calculate mass defect:
+   $$\Delta m=Zm_p+(A-Z)m_n-m_{\mathrm{nucleus}}.$$
+3. Calculate total binding energy: $E_b=\Delta mc^2$.
+4. Divide by $A$ to find binding energy per nucleon.
+5. Convert J to MeV if required.
+
+For Iron-56, applying the data sheet masses gives a binding energy per nucleon of approximately $8.7\ \mathrm{MeV}$.
+
+## 5.12 Nuclear Fusion & Fission / 核聚变与核裂变
+
+### Nuclear fission / 核裂变
+
+**Fission** is the splitting of a heavy nucleus into two smaller nuclei, usually with the release of several neutrons and energy.
+
+Very heavy nuclei lie on the falling right-hand side of the binding energy per nucleon graph. Splitting them into medium-mass nuclei can move the products closer to the iron peak, increasing total binding energy and releasing energy.
+
+Fission of uranium is used in nuclear power plants. A fission reaction can produce neutrons that trigger further fissions, creating a **chain reaction**. The energy output must be controlled in a reactor.
+
+### Nuclear fusion / 核聚变
+
+**Fusion** is the combining of two small nuclei to form a larger nucleus, releasing energy.
+
+::: {.knowledge-figure}
+![](assets/notes/nuclear-fusion-fission/fusion-reaction.png){fig-alt="Original independently extracted diagram showing deuterium and tritium fusing into helium, a neutron and released energy"}
+
+The common laboratory fusion reaction is:
+
+$$
+{}^2_1\mathrm{H}+{}^3_1\mathrm{H}
+\rightarrow{}^4_2\mathrm{He}+{}^1_0\mathrm{n}+\text{energy}.
+$$
+
+The products have a smaller total mass than the reactants. The mass difference becomes released energy, and the products have greater binding energy per nucleon.
+:::
+
+### Conditions for fusion / 核聚变条件
+
+Two positively charged nuclei repel each other through the electrostatic force. To fuse, they must get sufficiently close for the strong nuclear force to act. This requires:
+
+- very high kinetic energy, so the nuclei can overcome electrostatic repulsion;
+- temperature of roughly $100\times10^6\ \mathrm{K}$ in a fusion environment;
+- very high density, so collisions are frequent enough;
+- sufficient confinement time for fusion reactions to occur.
+
+Fusion occurs naturally in the cores of stars. In stars, the proton-proton chain converts hydrogen into helium and releases energy that supports the star.
+
+::: {.knowledge-figure}
+![](assets/notes/nuclear-fusion-fission/proton-proton-chain.png){fig-alt="Original independently extracted diagram showing the stages of the proton-proton chain and formation of helium-4"}
+
+The proton-proton chain includes proton conversion into a neutron through beta-plus decay, formation of deuterium and Helium-3, then the fusion of two Helium-3 nuclei to form Helium-4 and two protons.
+:::
+
+### Fusion versus fission / 聚变与裂变比较
+
+| Feature | Fusion | Fission |
+|---|---|---|
+| Starting nuclei | Light nuclei | Very heavy nucleus |
+| Main process | Nuclei combine | Nucleus splits |
+| Movement on graph | Towards the iron peak from low $A$ | Towards the iron peak from high $A$ |
+| Main difficulty | Electrostatic repulsion and confinement | Controlling chain reaction and radioactive products |
+| Example | Hydrogen isotopes forming helium | Uranium fission in a reactor |
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Why does a nuclear reaction release energy?
+
+A reaction changes reactants into products with a greater total binding energy. Explain why energy is released.
+
+**Solution / 解**
+
+The products are more strongly bound. Their total mass is lower than the total mass of the reactants, so the mass defect is positive:
+
+$$
+\Delta m=m_{\mathrm{reactants}}-m_{\mathrm{products}}>0.
+$$
+
+The missing mass is converted into released energy according to
+
+$$
+\Delta E=\Delta mc^2.
+$$
+
+**Answer / 答案：** energy is released because the products have lower mass-energy and greater total binding energy.
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Mass defect
+
+What does mass defect mean?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+It is the difference between the measured mass of a nucleus and the sum of the masses of its separated constituent nucleons.
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Binding energy
+
+What is the equation linking binding energy and mass defect?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$E_b=\Delta mc^2.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Stability
+
+Which region of the binding energy per nucleon graph contains the most stable nuclei?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The peak near Iron-56, where binding energy per nucleon is greatest.
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Fusion and fission
+
+Why can both fusion and fission release energy?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Both can move nuclei towards the iron peak, increasing total binding energy and converting mass defect into released energy.
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- $\Delta m=Zm_p+(A-Z)m_n-m_{\mathrm{nucleus}}$。
+- Binding energy is the energy required to separate a nucleus completely.
+- $E_b=\Delta mc^2$；use kg and m/s for a result in J.
+- $1\ \mathrm{u}=1.66\times10^{-27}\ \mathrm{kg}$ and $1\ \mathrm{u}\,c^2=931.5\ \mathrm{MeV}$。
+- Binding energy per nucleon $=E_b/A$；a larger value means greater nuclear stability.
+- Fusion joins light nuclei; fission splits a heavy nucleus.
+- Explain energy release using both the binding energy graph and mass-energy equivalence.
+- For fusion, mention high kinetic energy, very high temperature, high density and electrostatic repulsion.
+
+## Source note / 来源说明
+
+本页面基于：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/5. Thermodynamics, Radiation, Oscillations - Cosmology.pdf`
+
+对应其中 **Nuclear Fusion & Fission 5.9-5.12**（第 36-46 页）。页面中的 6 张插图均来自这些页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。

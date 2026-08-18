@@ -1,0 +1,428 @@
+---
+title: "4.3 Electric Field"
+subtitle: "Electric force, field strength, electric potential and equipotential diagrams / 电场力、电场强度、电势与等势图"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- 定义 **Electric Field** 和 **Electric Field Strength**；
+- 使用 $E=F/Q$、Coulomb's Law 和 $E=Q/(4\pi\varepsilon_0r^2)$；
+- 判断 electric field lines 的 direction，并解释 line spacing 的意义；
+- 区分 **Electric Field Strength** 与 **Electric Potential**；
+- 使用 $V=W/Q$、$V=Q/(4\pi\varepsilon_0r)$ 和 $E=V/d$；
+- 解释 radial field、uniform field、equipotential lines 与 potential gradient；
+- 正确处理 positive/negative charge 的 signs 和 force direction。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+一个 charged particle 会在周围产生 **Electric Field**。另一个 charge 放入这个 field 后会受到 electric force。Electric field 与 gravitational field 的共同点是都能在没有接触的情况下产生 force；不同点是 electric force 可以是 attractive 或 repulsive，而 gravity 只有 attractive。
+
+本专题可以用三条关系串起来：
+
+$$\text{charge} \longrightarrow \text{electric field} \longrightarrow \text{force on another charge},$$
+
+$$E=\frac{F}{Q},\qquad V=\frac{W}{Q},\qquad E=-\frac{\Delta V}{\Delta d}.$$
+
+<span class="tag">Electric Field</span>
+<span class="tag">Electric Field Strength</span>
+<span class="tag">Coulomb's Law</span>
+<span class="tag">Electric Potential</span>
+<span class="tag">Equipotential</span>
+:::
+
+## 4.12 Defining an Electric Field / 电场定义
+
+::: {.study-card}
+### Electric field and electrostatic force
+
+**Electric Field** 是一个 region of space，在其中 charged particle 会 experience a force。Charged particle 可以是 stationary 或 moving；只要它带电，就可能受到 electric force。
+
+所有 charged particles 都会产生自己的 electric field。若两个 charges 放在一起：
+
+- like charges（$+$ 与 $+$，或 $-$ 与 $-$）repel；
+- unlike charges（$+$ 与 $-$）attract；
+- separation 增大时，electrostatic force 减小。
+
+不要把 electric field 与 magnetic field 混淆：stationary charge 也会 experience electric force，但 stationary charge 不会因为 magnetic field 而受 magnetic force。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/electric-field/field-definition.png){fig-alt="Original independently extracted diagram showing the electric force between positive and negative charges"}
+
+**Electric force** 的 direction：positive test charge 在 field 中受到的 force direction 定义了 electric field direction。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/electric-field/field-lines.png){fig-alt="Original independently extracted diagram showing electric field lines around positive and negative point charges"}
+
+Electric field lines 从 positive charge 向外指，从 negative charge 向内指。Field lines 上的箭头表示 positive test charge 的 force direction。
+:::
+
+## 4.13 Electric Field Strength / 电场强度
+
+::: {.formula-panel}
+### Definition and units / 定义与单位
+
+某点的 **Electric Field Strength** 定义为：放置在该点的 positive test charge 每 unit charge 所受到的 force。
+
+$$E=\frac{F}{Q}.$$
+
+其中 $F$ 是 force on the test charge，$Q$ 是 test charge。Units：
+
+$$\mathrm{N\,C^{-1}}=\mathrm{V\,m^{-1}}.$$
+
+Electric field strength 是 vector quantity：
+
+- away from a positive source charge；
+- towards a negative source charge。
+
+定义中使用 positive test charge，是为了统一 field direction 的约定；实际计算 negative charge 时，$Q$ 的 sign 仍然必须保留。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/electric-field/point-charge-field.png){fig-alt="Original independently extracted radial electric field diagram for positive and negative point charges"}
+
+正、负 point charge 的 **radial electric field** direction 相反。Electric field strength 的 arrow direction 与 field lines 一致。
+:::
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Field strength and charge
+
+一个 charged particle 在 electric field strength $3.5\times10^4\ \mathrm{N\,C^{-1}}$ 的位置受到 $0.30\ \mathrm{N}$ 的 force。求 particle 的 charge magnitude。
+
+**Solution / 解**
+
+$$E=\frac{F}{Q}\quad\Longrightarrow\quad Q=\frac{F}{E}.$$
+
+$$Q=\frac{0.30}{3.5\times10^4}=8.6\times10^{-6}\ \mathrm{C}\quad(2\ \mathrm{s.f.}).$$
+
+**Answer / 答案：** $Q=8.6\times10^{-6}\ \mathrm{C}$。若题目给出 force direction，还要根据 $F=QE$ 判断 charge sign。
+:::
+
+## 4.14 Electric Force between Two Charges / 两电荷间的电力
+
+::: {.formula-panel}
+### Coulomb's Law
+
+两个 point charges $Q_1$、$Q_2$ 相距 $r$ 时，electrostatic force 的 magnitude 为
+
+$$F_e=\frac{Q_1Q_2}{4\pi\varepsilon_0r^2},$$
+
+其中 $\varepsilon_0$ 是 **permittivity of free space**：
+
+$$\varepsilon_0=8.85\times10^{-12}\ \mathrm{F\,m^{-1}}.$$
+
+如果使用 signed charges：
+
+- $F_e>0$ 表示 repulsive；
+- $F_e<0$ 表示 attractive。
+
+这是一个 **inverse square law**：separation doubles 时，force 变为原来的 $1/4$。$r$ 必须是两个 charges centres 之间的 distance，并且必须先把 mm、nm、nC 等 prefixes 转换为 SI units。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/electric-field/coulomb-force.png){fig-alt="Original independently extracted diagram showing Coulomb force between two point charges"}
+
+Coulomb's Law 中的 force 沿两 charges centres 的连线；两个 charges 受到的 force magnitude 相同、direction 相反。
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Coulomb force
+
+一个 alpha particle 与 gold nucleus 相距 $2.0\ \mathrm{mm}$。取 helium atomic number 为 2，gold atomic number 为 79，proton charge magnitude 为 $1.60\times10^{-19}\ \mathrm{C}$。求 force magnitude。
+
+**Solution / 解**
+
+Alpha particle charge：
+
+$$Q_1=2(1.60\times10^{-19})=3.20\times10^{-19}\ \mathrm{C}.$$
+
+Gold nucleus charge：
+
+$$Q_2=79(1.60\times10^{-19})=1.264\times10^{-17}\ \mathrm{C}.$$
+
+Distance $r=2.0\times10^{-3}\ \mathrm{m}$，所以
+
+$$F_e=\frac{(3.20\times10^{-19})(1.264\times10^{-17})}
+{4\pi(8.85\times10^{-12})(2.0\times10^{-3})^2}
+=9.1\times10^{-21}\ \mathrm{N}.$$
+
+两者都是 positive charge，因此 force 是 repulsive。
+:::
+
+## 4.15 Electric Field due to a Point Charge / 点电荷产生的电场
+
+::: {.formula-panel}
+### Radial electric field
+
+Point charge $Q$ 在 free space 中，距离其 centre 为 $r$ 的位置的 electric field strength 为
+
+$$E=\frac{Q}{4\pi\varepsilon_0r^2}.$$
+
+这与 Coulomb's Law 及 $E=F/Q$ 一致。该 equation 表明：
+
+- point charge 的 field 是 radial field；
+- $E\propto1/r^2$；
+- distance doubles，$E$ 变成 $1/4$；
+- positive $Q$ 的 field direction away from the charge；
+- negative $Q$ 的 field direction towards the charge。
+
+注意：该 equation 只适用于 point charge 或 spherical charge distribution 的 outside region，不适用于 uniform parallel-plate field。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/electric-field/field-strength-graph.png){fig-alt="Original independently extracted graph showing inverse-square variation of electric field strength with distance"}
+
+Radial field 的 $E-r$ graph 遵循 inverse-square relationship。曲线下的 area 与 potential difference 有关，但具体数值要根据 sign convention 处理。
+:::
+
+::: {.example-card}
+### Worked example 3 / 例题 3 · Field around an electron
+
+求距离 electron $2.0\ \mathrm{m}$ 处的 electric field strength，并说明 direction。取 electron charge 为 $-1.60\times10^{-19}\ \mathrm{C}$。
+
+**Solution / 解**
+
+$$E=\frac{Q}{4\pi\varepsilon_0r^2}
+=\frac{-1.60\times10^{-19}}
+{4\pi(8.85\times10^{-12})(2.0)^2}
+=-3.6\times10^{-10}\ \mathrm{N\,C^{-1}}.$$
+
+Negative sign 表示 field direction 指向 electron。
+:::
+
+## 4.16 Electric Field and Potential / 电场与电势
+
+::: {.study-card}
+### Potential gradient / 电势梯度
+
+**Electric Potential** $V$ 是把 unit positive charge 从 infinity 带到该点所需的 work。Potential 是 scalar quantity，没有 direction，但可以是 positive、negative 或 zero。
+
+Electric field strength 与 potential gradient 的关系为
+
+$$E=-\frac{\Delta V}{\Delta d},$$
+
+在 graph 上，$E$ 的 magnitude 等于 potential-distance graph 的 gradient；negative sign 表示 potential 沿 field direction 减小。
+
+因此：potential 变化越快，field strength 越大；potential 变化越缓慢，field strength 越小。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/electric-field/potential-graph.png){fig-alt="Original independently extracted graph linking electric field strength to the gradient and area of an electric potential graph"}
+
+在 **electric potential graph** 中，gradient 与 field strength 有关；$E-r$ graph 下的 area 可表示 potential difference。做题时要检查 graph axis 与 sign convention。
+:::
+
+::: {.formula-panel}
+### Electric potential due to a point charge
+
+Point charge $Q$ 在距离 $r$ 处的 potential：
+
+$$V=\frac{Q}{4\pi\varepsilon_0r}.$$
+
+与 electric field strength 比较：
+
+$$V\propto\frac1r,\qquad E\propto\frac1{r^2}.$$
+
+对于 isolated positive charge，$V$ 为 positive，距离增大时向 zero 减小；对于 isolated negative charge，$V$ 为 negative，距离增大时向 zero 增大。Infinity 处取 $V=0$。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/electric-field/potential-direction-positive.png){fig-alt="Original independently extracted diagram showing work and electric potential around a positive charge"}
+
+Positive charge 周围，positive test charge 自然会被 repelled；把它推近需要 external work，故 electric potential 增加。沿 test charge 自然运动方向，potential decreases。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/electric-field/potential-direction-negative.png){fig-alt="Original independently extracted diagram showing work and electric potential around a negative charge"}
+
+Negative charge 周围，positive test charge 自然会被 attracted；把它从 charge 拉远需要 external work。由于 source charge 是 negative，potential 的数值可以更 negative。
+:::
+
+::: {.example-card}
+### Worked example 4 / 例题 4 · Potential scaling
+
+某 point charge 在距离 $r$ 处产生 potential $V$。距离变为 $3r$ 时，potential 变为多少？
+
+**Solution / 解**
+
+由 $V=Q/(4\pi\varepsilon_0r)$，source charge $Q$ 不变：
+
+$$V'=\frac{Q}{4\pi\varepsilon_0(3r)}=\frac{V}{3}.$$
+
+**Answer / 答案：** potential 的 magnitude 变为原来的 $1/3$；sign 由 source charge 决定。
+:::
+
+## 4.17 Electric Field between Parallel Plates / 平行板间的电场
+
+::: {.formula-panel}
+### Uniform electric field
+
+Two oppositely charged parallel plates 之间的 electric field 近似为 **uniform field**，其 strength 为
+
+$$E=\frac{V}{d},$$
+
+其中 $V$ 是 potential difference，$d$ 是 plate separation。
+
+Units：
+
+$$\mathrm{V\,m^{-1}}=\mathrm{N\,C^{-1}}.$$
+
+该 equation 只适用于 uniform field between parallel plates，不能用于 point charge 的 radial field。Field direction 从 positive plate 指向 negative plate。
+
+若 particle charge 为 $Q$，它在 uniform field 中受到的 force 为
+
+$$F=QE.$$
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/electric-field/parallel-plates.png){fig-alt="Original independently extracted diagram of the uniform electric field between charged parallel plates"}
+
+Parallel plates 之间 field lines 互相平行、equally spaced，并由 positive plate 指向 negative plate。若其中一块 plate earthed，则其 potential 为 $0\ \mathrm{V}$。
+:::
+
+::: {.example-card}
+### Worked example 5 / 例题 5 · Force between parallel plates
+
+Two parallel metal plates 相距 $3.5\ \mathrm{cm}$，potential difference 为 $7.9\ \mathrm{kV}$。一个 stationary charged particle 的 charge 为 $2.6\times10^{-8}\ \mathrm{C}$。求它受到的 electric force。
+
+**Solution / 解**
+
+先转换 units：
+
+$$V=7.9\times10^3\ \mathrm{V},\qquad d=3.5\times10^{-2}\ \mathrm{m}.$$
+
+$$E=\frac{V}{d}=\frac{7.9\times10^3}{3.5\times10^{-2}}
+=2.26\times10^5\ \mathrm{N\,C^{-1}}.$$
+
+$$F=QE=(2.6\times10^{-8})(2.26\times10^5)
+=5.9\times10^{-3}\ \mathrm{N}.$$
+
+**Answer / 答案：** $5.9\times10^{-3}\ \mathrm{N}$，方向取决于 charge sign 和 field direction。
+:::
+
+## 4.18 Electric Potential for a Radial Field / 径向电场的电势
+
+::: {.study-card}
+### Electric potential energy / 电势能
+
+把 positive test charge 推向另一个 positive charge 时，要做 work 以 overcome repulsion，electric potential energy 增加。把 positive test charge 推向 negative charge 时，electric potential energy 变得更 negative。
+
+Electric potential 定义为 work done per unit charge：
+
+$$V=\frac{W}{Q}.$$
+
+它是 scalar；positive/negative sign 表示相对于 infinity（$V=0$）的 energy state，而不是 vector direction。
+:::
+
+## 4.19 Representing Radial and Uniform Electric Fields / 表示电场
+
+::: {.study-card}
+### Field lines and equipotential lines
+
+**Electric field lines**：
+
+- 从 positive charge 指向外，从 negative charge 指向内；
+- 箭头表示 positive test charge 的 force direction；
+- field lines 越密，field strength 越大；
+- field lines 不会相交。
+
+**Equipotential lines** 是 potential 相同的 points 的连线：
+
+- 总是 perpendicular to electric field lines；
+- 沿 equipotential line 移动 charge 时，$\Delta V=0$，因此 no work is done；
+- radial field 中是 concentric circles；
+- uniform field 中是 equally spaced parallel lines。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/electric-field/radial-equipotential.png){fig-alt="Original independently extracted radial electric field and equipotential diagram"}
+
+Radial field 中，equipotential lines 是以 point charge 为 centre 的 concentric circles，并与 radial field lines 成 $90^\circ$。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/electric-field/uniform-equipotential.png){fig-alt="Original independently extracted uniform electric field and equipotential diagram"}
+
+Uniform field 中，equipotential lines 是 equally spaced straight lines，并与 parallel field lines perpendicular。
+:::
+
+::: {.question-card}
+### Worked reasoning / 图像判断
+
+如果两组 oppositely charged parallel plates 的 potential-distance graph 中，Set X 的 gradient 比 Set Y 大，哪一组的 electric field strength 更大？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Set X。因为 $|E|$ 等于 potential-distance graph 的 gradient magnitude，gradient 越大表示 potential 随 displacement 变化越快，electric field strength 越大。
+</details>
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Field direction
+
+Positive test charge 放在 negative point charge 附近时，electric force 和 electric field direction 分别指向哪里？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+两者都指向 negative point charge 的 centre。Electric field direction 按 positive test charge 的 force direction 定义。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Inverse square law
+
+Point charge 不变，distance 从 $r$ 增加到 $2r$。Electric field strength 和 electric potential 各变为原来的多少？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+因为 $E\propto1/r^2$，所以 $E$ 变为 $1/4$；因为 $V\propto1/r$，所以 $V$ 变为 $1/2$。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Parallel plates
+
+Parallel plates 的 potential difference 加倍，而 separation 不变。Uniform electric field strength 如何变化？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+由 $E=V/d$，$d$ 不变而 $V$ 加倍，所以 $E$ 加倍。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Equipotential
+
+沿 equipotential line 移动一个 charge，为什么 no work is done？
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Equipotential line 上任意两点的 potential difference 都是 zero，因此 $W=Q\Delta V=0$。这不表示 electric field 为 zero；field 仍然可以 perpendicular to the line。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- $E=F/Q$ 的 test charge 是 positive charge；实际 charge 的 sign 仍然要保留。
+- Coulomb's Law 和 point-charge field 都有 $1/r^2$；electric potential 只有 $1/r$。
+- $r$ 必须从 source charge centre 量起，并在代入前转换为 metres。
+- Distinguish $E=Q/(4\pi\varepsilon_0r^2)$ from parallel-plate equation $E=V/d$。
+- Electric field lines 从 positive 到 negative；line spacing 越小表示 field 越强。
+- Equipotential lines 与 field lines perpendicular；沿 equipotential line 移动 no work is done。
+- Potential 是 scalar，可正可负；electric field strength 是 vector。
+
+## Source note / 来源说明
+
+::: {.source-card}
+本页面基于本地 Edexcel revision note 的 **Electric Fields 4.12-4.19** 部分：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/4. Further Mechanics, Fields - Particles.pdf`
+
+页面中的 11 张插图均来自该 PDF 第 42-63 页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。
+:::

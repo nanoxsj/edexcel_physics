@@ -1,0 +1,330 @@
+---
+title: "6.2 Practical Skills: Implementation & Measurements"
+subtitle: "Evaluating setups, collecting readings, significant figures, units and anomalies / 检查 setup、收集 readings、significant figures、units 与 anomalies"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- check whether an experimental setup is correctly aligned before taking readings;
+- use a fiducial marker and other additional apparatus to improve measurements;
+- choose a suitable number and range of readings;
+- record data with consistent significant figures and appropriate units;
+- identify anomalous readings and calculate a mean correctly。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Implementation 阶段要把一个合理的 plan 变成可靠的 data：
+
+$$
+\text{check the setup}
+\rightarrow
+\text{take enough readings}
+\rightarrow
+\text{cover a useful range}
+\rightarrow
+\text{record consistently}
+\rightarrow
+\text{evaluate anomalies}.
+$$
+
+一个数据表如果 readings 太少、range 太窄、units 不正确或 significant figures 不一致，即使 calculation 正确，conclusion 也可能不可靠。
+
+<span class="tag">Implementation</span>
+<span class="tag">Readings</span>
+<span class="tag">Range</span>
+<span class="tag">Significant Figures</span>
+<span class="tag">Anomalies</span>
+:::
+
+## 6.2.1 Evaluating the experimental setup / 检查 experimental setup
+
+开始记录 data 前，应先检查 apparatus 是否 alignment correctly。一个小的 angle 或 displacement 可能会使 measurement 产生 systematic error，尤其是在测量很小的 extension 或 length difference 时。
+
+### Level、vertical and perpendicular checks / 水平、垂直与 perpendicular
+
+- **Set square** 可检查两条边是否 at right angles，也可帮助确认 ruler 与 apparatus 的方向正确。
+- **Plumb line** 可判断 vertical alignment；悬挂的 mass 在静止时应沿 vertical direction。
+- 若 ruler 与 spring 或 wire 不平行，读到的 length 可能包含几何误差，而不是 object 的真实 extension。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation/alignment-checks.png){fig-alt="Original independently extracted diagram showing a set square and plumb line used to check a metre rule is horizontal and the setup is vertical"}
+
+先用 set square 检查 horizontal surface，再用 plumb line 检查 vertical line，可避免把 setup 的倾斜误认为 physical change。
+:::
+
+### Measuring the diameter of a cylinder / 测量 cylinder diameter
+
+用 ruler 直接读 cylinder 的两端时，视线很容易产生 parallax error。可以把两个 set squares 放在 cylinder 两侧：
+
+1. 让两个 set squares 的 vertical edges 接触 cylinder 两侧；
+2. 使两条 edges 互相 parallel，并与 ruler perpendicular；
+3. 读取两条 edges 在 ruler 上的位置之差。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation/cylinder-diameter.png){fig-alt="Original independently extracted diagram showing two set squares used with a ruler to measure the diameter of a cylinder"}
+
+这种 arrangement 让 ruler 的 reading 对应 cylinder 的 diameter，而不是斜向的 chord。
+:::
+
+### Additional apparatus: a fiducial marker / additional apparatus：fiducial marker
+
+在测量 periodic motion 的 time period 时，可使用 **fiducial marker** 作为清晰的 reference point。例如，在 pendulum 的 equilibrium position 放置 pin 或 blu tack：
+
+- observer 只在 bob 经过同一个 marker 时开始或停止 stopwatch；
+- 可测量多个 complete oscillations，再除以 oscillation number；
+- 在 equilibrium position 附近，bob 的 speed 最大，经过 marker 的瞬间较容易判断。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation/fiducial-marker.png){fig-alt="Original independently extracted pendulum diagram showing a fiducial marker at the centre of oscillation"}
+
+fiducial marker 的作用是给 repeated timing 一个一致的 reference position，减少 reaction-time variation。
+:::
+
+## 6.2.2 Number of readings / readings 的数量
+
+一个好的 data set 通常包含每个 setting 的 repeat readings，而不是只记录一次结果。常见的 practical convention 是每一个点测量 **3-5 次**，再计算 mean。
+
+例如测量不同 height 下的 pendulum time，可以设计如下表格：
+
+| Height $h$/m | Time $t_1$/s | Time $t_2$/s | Time $t_3$/s | Mean time $\bar t$/s |
+|---:|---:|---:|---:|---:|
+| 0.10 |  |  |  |  |
+| 0.15 |  |  |  |  |
+| 0.20 |  |  |  |  |
+| 0.25 |  |  |  |  |
+| 0.30 |  |  |  |  |
+
+Repeat readings 的好处：
+
+- reduce the effect of random error；
+- allow a mean value to be calculated；
+- show whether readings are reproducible；
+- make it easier to recognise an anomaly。
+
+若只记录同一个 setting 的多个 readings，repeat readings 的 spread 可以估计 measurement uncertainty：
+
+$$
+\text{absolute uncertainty}\approx \pm\frac{\text{maximum}-\text{minimum}}{2}.
+$$
+
+注意：repeat readings 不能消除 systematic error；如果 ruler 没有 zero correctly 或 apparatus 没有 alignment，重复同一个错误 setup 仍然会得到 biased data。
+
+## 6.2.3 Range of measurements / measurements 的 range
+
+每个 variable 应覆盖一个有意义的 range。常见建议是约 **5-10 个不同 values**，相邻 readings 的 step 可以采用 $1$、$2$、$5$ 或其 multiples of ten。
+
+例如，用不同 wire lengths 测量 current，data table 可以覆盖 $0.25\ \mathrm{m}$ 到 $2.00\ \mathrm{m}$，而不是只测量非常接近的两个 values。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation/range-table.png){fig-alt="Original independently extracted example results table showing a useful range of wire lengths and repeated current readings"}
+
+好的 range 让 graph 能显示更完整的 relationship，也更容易判断 trend 是否在整个 interval 中成立。
+:::
+
+选择 range 时要同时考虑：
+
+- **instrument limitation**：ruler 的 maximum range 与 smallest division；
+- **apparatus limitation**：例如 spring 不能被 load 到超过 elastic limit；
+- **component limitation**：过大的 current 或 potential difference 可能使 component 过热；
+- **physical range**：range 必须足够宽，才能观察完整 pattern，但不能超出 safe operating range。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation/range-comparison.png){fig-alt="Original independently extracted comparison showing how a wider range of measurements can reveal a different relationship between variables"}
+
+如果 range 太窄，graph 可能看起来近似 horizontal 或 linear，无法显示在更大 range 中出现的 turning point 或 rapid change。
+:::
+
+Exam answer 不要只写 “take more readings”。更具体的写法是：
+
+> Take 8 readings of the independent variable from $0.5$ to $5.0$ in equal steps, with three repeat readings at each value, and calculate a mean.
+
+这种写法同时说明了 number、range、step、repeats 与 processing method。
+
+## 6.2.4 Significant figures in measurements / measurements 的 significant figures
+
+**Significant figures (s.f.)** 是表达 quantitative data 时真正携带 precision information 的 digits。
+
+基本规则：
+
+- 所有 non-zero digits 都是 significant；
+- 两个 non-zero digits 之间的 zero 是 significant，例如 $4107$ 有 4 s.f.；
+- 最前面的 leading zeros 不 significant，例如 $0.0079$ 有 2 s.f.；
+- 没有 decimal point 时，末尾 zeros 通常不 significant；
+- decimal point 后、non-zero digit 后的 trailing zeros 是 significant，例如 $0.480$ 有 3 s.f.。
+
+### Rounding / rounding 规则
+
+把 $1.0478$ round to 3 s.f.：
+
+1. 前三位 significant digits 是 `1.04`；
+2. 下一位是 `7`，因此把 `4` round up；
+3. 结果是
+
+$$
+1.0478\approx 1.05\quad\text{(3 s.f.)}.
+$$
+
+如果下一位是 $5$ 或更大，就把保留的最后一位增加 1；否则保持不变。
+
+### Consistent data tables / data table 的一致性
+
+同一个 column 的 readings 应使用一致的 decimal places 或 significant figures，并且不能比 instrument 的 resolution 更精细。例如：
+
+- resolution 为 $1\ \mathrm{mm}$ 的 ruler，不能把一个 length 写成 $12.347\ \mathrm{mm}$；
+- data table 中同一个 variable 不应混用 `250.0`、`320` 与 `348.23` 这种不同 precision 的格式；
+- calculated values 最终应按题目要求 rounding，或保留与 input data 相匹配的 precision。
+
+## 6.2.5 Correcting units / 检查并修正 units
+
+在 Physics 中，一个没有 appropriate unit 的 number 通常不完整；同一个 numerical value 配上不同 unit，代表完全不同的 physical quantity。例如 `5 mm` 与 `5 m` 相差 $10^3$。
+
+| Physical quantity | SI unit | Symbol |
+|---|---|---|
+| Frequency | hertz | Hz |
+| Force | newton | N |
+| Energy | joule | J |
+| Power | watt | W |
+| Pressure / stress | pascal | Pa |
+| Electric charge | coulomb | C |
+| Potential difference / emf | volt | V |
+| Resistance | ohm | $\Omega$ |
+| Magnetic flux density | tesla | T |
+
+### Deriving units from an equation / 从 equation 推导 units
+
+如果不确定 derived quantity 的 unit，可以从 equation 开始。例如 resistivity：
+
+$$
+\rho=\frac{RA}{L},
+$$
+
+其中 $R$ 的 unit 是 $\Omega$，$A$ 是 $\mathrm{m^2}$，$L$ 是 $\mathrm{m}$，因此
+
+$$
+[\rho]=\frac{\Omega\,\mathrm{m^2}}{\mathrm{m}}
+=\Omega\,\mathrm{m}.
+$$
+
+### Worked unit corrections / units 修正例题
+
+| Incorrect statement | Correct statement | Reason |
+|---|---|---|
+| magnetic flux density $=2\ \mathrm{Wb}$ | $2\ \mathrm{T}$ | Magnetic flux density 的 SI unit 是 tesla。 |
+| emf $=7.8\ \mathrm{N}$ | $7.8\ \mathrm{V}$ | emf 是 potential difference。 |
+| capacitance $=0.3\ \mu\mathrm{C}$ | $0.3\ \mu\mathrm{F}$ | Capacitance 的 unit 是 farad。 |
+| stress $=600\ \mathrm{m^2}$ | $600\ \mathrm{Pa}$ | Stress 是 force per area。 |
+
+## 6.2.6 Anomalous readings / anomalous readings 的处理
+
+**Anomalous reading** 是明显不符合其他 readings 或 graph trend 的 result。它可能由 one-off experimental error、读数错误、timing error 或 apparatus disturbance 引起。
+
+识别 anomaly 的方法包括：
+
+- 一个 point 明显偏离 line of best fit；
+- 同一次 setting 的 repeat readings 中，一个 value 与其余 values 差别很大；
+- data point 的差异远大于其他 readings 的 normal spread。
+
+::: {.knowledge-figure}
+![](assets/notes/practical-skills-implementation/anomalous-reading.png){fig-alt="Original independently extracted graph showing an anomalous data point away from the trend of the other readings"}
+
+图中被圈出的 point 不符合其余 data 的 trend，因此应进一步检查，而不是直接把它当作真实 pattern。
+:::
+
+正确处理流程：
+
+1. identify the anomalous value；
+2. 检查 apparatus、recording 与 calculation 是否有明显错误；
+3. repeat that measurement；
+4. 如果确认是 anomaly，计算 mean 时不要使用该 value，并说明原因；
+5. 如果没有证据证明它是错误，不能仅仅为了让 graph 更漂亮而删除它。
+
+::: {.example-card}
+### Worked example / 例题 · Mean current with an anomaly
+
+一组 repeat readings 为 $2.5\ \mathrm{mA}$、$2.8\ \mathrm{mA}$、$6.1\ \mathrm{mA}$、$2.0\ \mathrm{mA}$、$2.3\ \mathrm{mA}$。
+
+$6.1\ \mathrm{mA}$ 明显与其他 readings 不一致，因此应将其 identify as anomalous，并 repeat 该 measurement。若题目要求在确认 anomaly 后计算其余 readings 的 mean：
+
+$$
+\bar I=\frac{2.5+2.8+2.0+2.3}{4}
+=2.4\ \mathrm{mA}.
+$$
+
+**Answer / 答案：** mean current 为 $2.4\ \mathrm{mA}$，使用 4 个 consistent readings。
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Alignment
+
+Why can a set square and plumb line improve an experimental setup?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+它们可以检查 apparatus 是否 horizontal、vertical 或 perpendicular，减少由倾斜引起的 systematic error。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Repeat readings
+
+What is a typical number of repeat readings at each setting?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+通常为 3-5 次；然后计算 mean，并检查 readings 是否 reproducible。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Range
+
+Why should an experiment use a wide enough range of the independent variable?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+较宽的 range 能更清楚地显示 relationship、turning point 或 change in gradient，同时减少只在狭窄区间内作出错误 conclusion 的风险。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Units
+
+What is the SI unit of stress?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Pascal，symbol 为 Pa，且 $1\ \mathrm{Pa}=1\ \mathrm{N\,m^{-2}}$。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Anomaly
+
+Should an anomalous reading be removed immediately from every data set?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+不应立即删除。应先检查原因并 repeat；只有确认它是 one-off error 或 anomaly 后，才可在计算 mean 时排除，并说明理由。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- 在开始 readings 前，用 set square、plumb line 或 fiducial marker 检查 setup。
+- 每个 setting 通常做 3-5 次 repeat readings，并计算 mean。
+- independent variable 取约 5-10 个 values，step 保持 regular，并覆盖足够宽的 range。
+- readings 要符合 instrument resolution，data table 中同一 column 使用 consistent precision。
+- 结果必须写 correct SI units；不确定 derived unit 时，从 equation 推导。
+- Anomalous reading 要 identify、检查并 repeat；确认后才从 mean 中排除。
+- 不要用删除 anomaly、缩小 range 或增加无意义 decimal places 的方式让 graph 看起来更漂亮。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页依据 `6. Practical Skills in Physics II.pdf` 中 **Practical Skills II: Implementation & Measurements** 的相关内容整理，覆盖 `6.8 Evaluating Experiments` 至 `6.13 Anomalous Readings`（PDF pp. 24-38）。页面中的 6 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。
+:::

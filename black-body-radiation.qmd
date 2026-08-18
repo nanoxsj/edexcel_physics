@@ -1,0 +1,283 @@
+---
+title: "5.8 Black Body Radiation"
+subtitle: "Thermal spectra, Stefan-Boltzmann Law and Wien's Law / 热辐射光谱、Stefan-Boltzmann 定律与 Wien 定律"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- define a perfect **black body**;
+- explain how black body radiation depends on temperature;
+- interpret intensity-wavelength graphs;
+- use the Stefan-Boltzmann Law to calculate luminosity;
+- use Wien's Law to find surface temperature or peak wavelength;
+- connect star colour with surface temperature;
+- convert all temperatures to Kelvin before using thermal radiation equations.
+
+::: {.study-card}
+### The big picture / 核心思路
+
+All objects emit thermal electromagnetic radiation. The temperature determines the distribution of wavelengths, while surface area and temperature determine the total power emitted.
+
+$$
+\text{temperature}\rightarrow\text{black body spectrum}\rightarrow\lambda_{\max},
+\qquad
+L=\sigma AT^4,
+\qquad
+\lambda_{\max}T=2.90\times10^{-3}\ \mathrm{m\,K}.
+$$
+
+<span class="tag">Black Body</span>
+<span class="tag">Thermal Spectrum</span>
+<span class="tag">Luminosity</span>
+<span class="tag">Stefan-Boltzmann Law</span>
+<span class="tag">Wien's Law</span>
+:::
+
+## 5.37 Black Body Radiation / 黑体辐射
+
+**Black body radiation** is the thermal electromagnetic radiation emitted by a body. Every object emits radiation, even if it is not visibly glowing. At ordinary temperatures, much of the radiation is in the infrared region; at higher temperatures, visible and shorter-wavelength radiation becomes more significant.
+
+### Perfect black body / 理想黑体
+
+A **perfect black body**:
+
+- absorbs all radiation incident on it;
+- reflects no radiation;
+- transmits no radiation;
+- is also the best possible emitter at a given temperature.
+
+Good absorbers are good emitters. A black or dull surface is generally a better absorber and emitter than a shiny white surface.
+
+::: {.knowledge-figure}
+![](assets/notes/black-body-radiation/infrared-camera.png){fig-alt="Original independently extracted image comparing thermal infrared emission from surfaces with different colours"}
+
+Infrared cameras detect thermal radiation that is invisible to the human eye.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/black-body-radiation/absorption-emission-table.png){fig-alt="Original independently extracted table comparing the absorption and emission properties of black, dull, white and shiny surfaces"}
+
+For the same temperature, black/dull surfaces are better absorbers and emitters; shiny surfaces are poor absorbers and good reflectors.
+:::
+
+### Black body radiation curves / 黑体辐射曲线
+
+An intensity-wavelength graph shows the distribution of emitted radiation.
+
+When temperature increases:
+
+- the intensity at each wavelength generally increases;
+- the total area under the curve increases, meaning more total power is emitted;
+- the peak wavelength $\lambda_{\max}$ becomes shorter;
+- the radiation shifts towards visible and then ultraviolet wavelengths.
+
+::: {.knowledge-figure}
+![](assets/notes/black-body-radiation/blackbody-curves.png){fig-alt="Original independently extracted black body spectrum curves for bodies at different temperatures"}
+
+The hotter curve is higher and its peak is at a shorter wavelength. The spectrum of an ideal black body is determined by temperature alone.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/black-body-radiation/temperature-wavelength-graph.png){fig-alt="Original independently extracted intensity-wavelength graph showing black body curves from ultraviolet through infrared for different temperatures"}
+
+Shorter wavelengths carry higher photon energy, so the shift of the peak towards shorter wavelengths is evidence of increasing thermodynamic temperature.
+:::
+
+Stars are good approximations to black body radiators. Their spectra can therefore be used to estimate surface temperature.
+
+## 5.38 Stefan-Boltzmann Law / Stefan-Boltzmann 定律
+
+The **luminosity** $L$ of a black body is the total power it emits. It depends on both surface area and absolute temperature.
+
+The Stefan-Boltzmann Law states that the total energy emitted per unit area per unit time is proportional to the fourth power of absolute temperature:
+
+$$
+L=\sigma AT^4,
+$$
+
+where
+
+- $L$ is luminosity in $\mathrm{W}$;
+- $A$ is surface area in $\mathrm{m^2}$;
+- $T$ is absolute surface temperature in K;
+- $\sigma=5.67\times10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}$ is the Stefan-Boltzmann constant.
+
+For a spherical star of radius $r$:
+
+$$
+A=4\pi r^2,
+\qquad
+L=4\pi r^2\sigma T^4.
+$$
+
+The fourth-power relationship is important: if temperature doubles while area stays constant, luminosity increases by a factor of $2^4=16$.
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Luminosity of a camel
+
+A camel has a body temperature of $40^\circ\mathrm{C}$ and surface area $16\ \mathrm{m^2}$. Calculate its total power radiated.
+
+**Solution / 解**
+
+Convert to Kelvin:
+
+$$
+T=40+273=313\ \mathrm{K}.
+$$
+
+Then
+
+$$
+L=\sigma AT^4
+=(5.67\times10^{-8})(16)(313)^4
+\approx8.7\times10^3\ \mathrm{W}.
+$$
+
+**Answer / 答案：** $L\approx8.7\times10^3\ \mathrm{W}$ to 2 significant figures.
+:::
+
+### Common errors / 常见错误
+
+- Never use Celsius in $L=\sigma AT^4$; convert to Kelvin first.
+- If radius is given, calculate the complete surface area $A=4\pi r^2$.
+- Distinguish luminosity, the power emitted by the object, from radiant flux received at a distance.
+
+## 5.39 Wien's Law / Wien 定律
+
+**Wien's displacement law** states that the peak wavelength of a black body spectrum is inversely proportional to absolute temperature:
+
+$$
+\lambda_{\max}T=2.90\times10^{-3}\ \mathrm{m\,K}.
+$$
+
+Therefore:
+
+$$
+\lambda_{\max}\propto\frac1T,
+\qquad
+T=\frac{2.90\times10^{-3}}{\lambda_{\max}}.
+$$
+
+Here $\lambda_{\max}$ is in metres and $T$ is in Kelvin.
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Comparing Rigel and Betelgeuse
+
+The spectrum of Rigel peaks at $263\ \mathrm{nm}$, while Betelgeuse peaks at $828\ \mathrm{nm}$. Which star is cooler?
+
+**Solution / 解**
+
+Convert nanometres to metres:
+
+$$
+263\ \mathrm{nm}=263\times10^{-9}\ \mathrm{m},
+\qquad
+828\ \mathrm{nm}=828\times10^{-9}\ \mathrm{m}.
+$$
+
+$$
+T_{\mathrm{Rigel}}=\frac{2.90\times10^{-3}}{263\times10^{-9}}
+\approx1.10\times10^4\ \mathrm{K},
+$$
+
+$$
+T_{\mathrm{Betelgeuse}}=\frac{2.90\times10^{-3}}{828\times10^{-9}}
+\approx3.50\times10^3\ \mathrm{K}.
+$$
+
+**Answer / 答案：** Betelgeuse is cooler because its peak wavelength is longer.
+:::
+
+### Star colour and temperature / 恒星颜色与温度
+
+Hotter stars tend to appear blue or blue-white; cooler stars tend to appear orange or red. This is a consequence of the shift in $\lambda_{\max}$.
+
+::: {.knowledge-figure}
+![](assets/notes/black-body-radiation/star-colour-temperature.png){fig-alt="Original independently extracted table relating star colour to approximate surface temperature"}
+
+The colour ranges are approximate. Use Wien's Law for a quantitative temperature estimate.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/black-body-radiation/star-colour-example.png){fig-alt="Original independently extracted Orion constellation diagram identifying cooler Betelgeuse and hotter Rigel"}
+
+Rigel appears blue-white and has a shorter peak wavelength; Betelgeuse appears red and has a longer peak wavelength.
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Black body
+
+What is a perfect black body?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+An object that absorbs all incident radiation and reflects or transmits none. It is also the best possible emitter.
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Temperature shift
+
+What happens to the peak wavelength when black body temperature increases?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+It becomes shorter: $\lambda_{\max}\propto1/T$.
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Stefan-Boltzmann
+
+If the temperature doubles and surface area is unchanged, how does luminosity change?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+It increases by a factor of 16 because $L\propto T^4$.
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Wien's Law
+
+Which star is hotter: one with $\lambda_{\max}=300\ \mathrm{nm}$ or one with $\lambda_{\max}=700\ \mathrm{nm}$?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+The star with $\lambda_{\max}=300\ \mathrm{nm}$ is hotter because its peak wavelength is shorter.
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Units
+
+Which temperature scale must be used in Stefan-Boltzmann Law and Wien's Law?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Absolute thermodynamic temperature in Kelvin.
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- A perfect black body absorbs all incident radiation and is the best possible emitter。
+- Hotter black bodies emit more total radiation and have a shorter $\lambda_{\max}$。
+- Stefan-Boltzmann Law: $L=\sigma AT^4$，$\sigma=5.67\times10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}$。
+- Spherical surface area: $A=4\pi r^2$。
+- Wien's Law: $\lambda_{\max}T=2.90\times10^{-3}\ \mathrm{m\,K}$。
+- Use Kelvin, metres and SI units throughout calculations。
+- Blue/blue-white stars are hotter; orange/red stars are cooler。
+- Distinguish luminosity emitted by a star from flux received at a detector。
+
+## Source note / 来源说明
+
+本页面基于：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/5. Thermodynamics, Radiation, Oscillations - Cosmology.pdf`
+
+对应其中 **Black Body Radiation 5.37-5.39**（第 122-129 页）。页面中的 6 张插图均来自这些页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。

@@ -1,0 +1,338 @@
+---
+title: "1.3 Moments"
+subtitle: "Turning effects, couples, equilibrium and centre of gravity / turning effects、couples、equilibrium 与 centre of gravity"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- calculate the moment of a force about a pivot;
+- use the perpendicular distance from the pivot correctly;
+- distinguish a single turning force from a couple;
+- apply the principle of moments to objects in equilibrium;
+- locate and interpret the centre of gravity;
+- explain stable、unstable and neutral equilibrium。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Moments 描述 force 产生 turning effect 的能力：
+
+$$
+\text{force}
+\rightarrow
+\text{perpendicular distance from pivot}
+\rightarrow
+\text{moment}
+\rightarrow
+\text{equilibrium or rotation}.
+$$
+
+同一个 force，如果 line of action 离 pivot 越远，turning effect 越大；如果 line of action 经过 pivot，moment 为 zero。
+
+<span class="tag">Moment</span>
+<span class="tag">Pivot</span>
+<span class="tag">Couple</span>
+<span class="tag">Equilibrium</span>
+<span class="tag">Centre of Gravity</span>
+:::
+
+## 1.3.1 Moment of a force / force 的 moment
+
+一个 force 关于 pivot 的 moment 为：
+
+$$
+\boxed{\text{moment}=F\times d}
+$$
+
+其中：
+
+- $F$ 是 force，单位 N；
+- $d$ 是从 pivot 到 force **line of action** 的 perpendicular distance，单位 m；
+- moment 的 unit 是 $\mathrm{N\,m}$。
+
+不要使用 force 到 pivot 的斜线距离，除非该距离本身就是 perpendicular distance。正确的 $d$ 必须与 force direction 成 $90^\circ$。
+
+::: {.knowledge-figure}
+![](assets/notes/moments/moment-arm.png){fig-alt="Original independently extracted diagram showing the perpendicular moment arm from a pivot to the line of action of a force"}
+
+moment arm 是 pivot 到 force line of action 的 perpendicular distance。
+:::
+
+### Clockwise and anticlockwise moments / clockwise 与 anticlockwise
+
+Force 可能造成：
+
+- clockwise rotation；
+- anticlockwise rotation。
+
+解题时可以把 clockwise moment 取 positive、anticlockwise 取 negative，或反过来；关键是整个 calculation 使用一致的 sign convention。
+
+如果 force angle $\theta$ 是相对于 lever measured，moment 也可写成：
+
+$$
+M=Fr\sin\theta,
+$$
+
+其中 $r$ 是 pivot 到 force application point 的 distance。因为 $r\sin\theta$ 正好是 perpendicular distance。
+
+::: {.example-card}
+### Worked example / 例题 · Moment about a pivot
+
+一个 $25\ \mathrm{N}$ force 作用在离 pivot $0.40\ \mathrm{m}$ 的位置，force 与 lever perpendicular。求 moment。
+
+$$
+M=Fd=(25)(0.40)=10\ \mathrm{N\,m}.
+$$
+
+如果该 force 造成 clockwise rotation，可写成 $+10\ \mathrm{N\,m}$（若规定 clockwise 为 positive）。
+:::
+
+### Line of action / line of action
+
+判断 moment 时，把 force arrow 沿其 direction 延长成一条 straight line，这就是 line of action：
+
+- line of action 经过 pivot：$d=0$，moment 为 zero；
+- line of action 离 pivot 越远：$d$ 越大，moment 越大；
+- force perpendicular to lever 时，在相同 $F$ 和 $r$ 下 moment 最大。
+
+## 1.3.2 Couples / couples
+
+**Couple** 由两个：
+
+- equal magnitude；
+- opposite direction；
+- parallel；
+
+的 forces 构成。两个 forces 的 resultant force 为 zero，但它们产生 non-zero turning effect。
+
+couple 的 moment：
+
+$$
+\boxed{M=F\times s}
+$$
+
+其中 $s$ 是两个 force lines of action 之间的 perpendicular separation，称为 **couple arm**。
+
+::: {.knowledge-figure}
+![](assets/notes/moments/couple.png){fig-alt="Original independently extracted diagram showing equal and opposite forces forming a couple"}
+
+Couple 可以使 object rotate，即使 resultant force 为 zero。
+:::
+
+常见 examples：
+
+- turning a steering wheel；
+- opening a tap with two opposite forces；
+- turning a screwdriver；
+- rotating a wheel using a pair of tangential forces。
+
+不要把 couple 与一对 Newton's Third Law forces 混淆：couple 的两个 forces 都作用在 **同一个 object** 上，而 Third Law pair 作用在 different objects。
+
+## 1.3.3 Principle of moments / principle of moments
+
+当 object 处于 rotational equilibrium 时：
+
+$$
+\boxed{\text{sum of clockwise moments}
+=\text{sum of anticlockwise moments}}
+$$
+
+也可以写成带 sign 的形式：
+
+$$
+\sum M=0.
+$$
+
+完整的 equilibrium 还要求 resultant force 为 zero：
+
+$$
+\sum F_x=0,
+\qquad
+\sum F_y=0.
+$$
+
+只有满足 moments balance 而不满足 forces balance 的 object，仍可能有 translational acceleration。
+
+::: {.knowledge-figure}
+![](assets/notes/moments/principle-of-moments.png){fig-alt="Original independently extracted beam diagram illustrating the principle of moments with clockwise and anticlockwise moments"}
+:::
+
+### Solving equilibrium problems / solving equilibrium problems
+
+1. 选定 pivot；
+2. 标出所有 forces 及其 lines of action；
+3. 计算每个 force 的 perpendicular distance；
+4. 分别列出 clockwise 与 anticlockwise moments；
+5. 使用 principle of moments 求 unknown force 或 distance；
+6. 最后检查 force equilibrium 是否也满足。
+
+::: {.example-card}
+### Worked example / 例题 · Balanced beam
+
+一根 horizontal beam 以左端为 pivot。右侧 $0.80\ \mathrm{m}$ 处有 $30\ \mathrm{N}$ downward force；左侧 $0.40\ \mathrm{m}$ 处需要放置一个 force $F$ 来平衡 beam。求 $F$。
+
+取 clockwise 与 anticlockwise moments 相等：
+
+$$
+F(0.40)=30(0.80),
+$$
+
+$$
+F=60\ \mathrm{N}.
+$$
+
+**Answer / 答案：** $F=60\ \mathrm{N}$，direction 应造成 opposite rotation。
+:::
+
+## 1.3.4 Centre of gravity / centre of gravity
+
+**Centre of gravity** 是可以认为整个 weight 集中作用的 point。对于均匀、对称的 object，centre of gravity 通常位于几何中心；对于不规则 object，需要通过 experiment 或 symmetry 判断。
+
+若 object 可以在一点 support 而保持平衡，support point 的 vertical line 通常经过 centre of gravity。
+
+::: {.knowledge-figure}
+![](assets/notes/moments/centre-of-gravity.png){fig-alt="Original independently extracted diagrams showing the centre of gravity for regular and irregular objects"}
+
+object 的 weight 可视为从 centre of gravity 垂直向下作用。
+:::
+
+### Finding the centre of gravity experimentally / experimental method
+
+对于 irregular lamina：
+
+1. 从一个 point 悬挂 lamina，使其静止；
+2. 从 suspension point 挂一条 plumb line；
+3. 沿 plumb line 在 lamina 上画 vertical line；
+4. 从另一个 point 重复；
+5. 两条 vertical lines 的交点就是 centre of gravity。
+
+### Stability and tipping / stability 与 tipping
+
+object stable 的关键是 centre of gravity 的 line of action 是否落在 base area 内：
+
+- line of action 在 base 内：object 保持 stable；
+- line of action 到达 edge：object 处于 tipping point；
+- line of action 超出 base：weight moment 使 object tip over。
+
+提高 stability 的方法：
+
+- lower the centre of gravity；
+- increase the width of the base；
+- distribute mass lower and more widely。
+
+## 1.3.5 Equilibrium types / equilibrium 的 types
+
+### Stable equilibrium
+
+Object 被 small displacement 后，weight 的 line of action 产生 restoring moment，使 object 回到原 position。例子：ball 在 bowl 的 bottom。
+
+### Unstable equilibrium
+
+Small displacement 会使 centre of gravity 的 line of action 越来越偏离 base，产生 moment 使 object 远离原 position。例子：pencil 竖直站立。
+
+### Neutral equilibrium
+
+Small displacement 后，centre of gravity 高度与 potential energy 近似不变，object 停在新 position。例子：在水平面上滚动的 ball。
+
+::: {.knowledge-figure}
+![](assets/notes/moments/stable-equilibrium.png){fig-alt="Original independently extracted diagrams illustrating stable equilibrium and the effect of displacement"}
+
+Stable equilibrium 产生 restoring moment。
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/moments/unstable-equilibrium.png){fig-alt="Original independently extracted diagrams illustrating unstable equilibrium and tipping"}
+
+Unstable equilibrium 中，small displacement 会增加 tipping tendency。
+:::
+
+## 1.3.6 Applications and exam method / applications 与 exam method
+
+遇到 moment problem，可以按以下结构：
+
+- 明确 pivot；
+- 写出 force 的 magnitude、direction 和 application point；
+- 画出 perpendicular distance，而不是随意使用斜距；
+- 标记 clockwise / anticlockwise；
+- 使用 $M=Fd$ 或 $M=Fr\sin\theta$；
+- 若是 equilibrium，使用 $\sum M=0$，并检查 $\sum F=0$；
+- 若是 stability，判断 centre of gravity 的 line of action 与 base 的关系。
+
+::: {.knowledge-figure}
+![](assets/notes/moments/moments-worked-example.png){fig-alt="Original independently extracted worked example showing moments about a pivot and perpendicular distances"}
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Moment arm
+
+What distance is used in $M=Fd$?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Pivot 到 force line of action 的 **perpendicular distance**。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Pivot
+
+What is the moment of a force whose line of action passes through the pivot?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Zero，因为 perpendicular distance $d=0$。
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Couple
+
+What is special about a couple?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+两个 equal、opposite、parallel forces 产生 zero resultant force，但有 non-zero turning moment。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Equilibrium
+
+What is the principle of moments for a body in rotational equilibrium?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Sum of clockwise moments 等于 sum of anticlockwise moments。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Centre of gravity
+
+What happens when the line of action of weight moves outside the base?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Weight produces a tipping moment，object 会 tip over。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Moment：$M=Fd$，$d$ 必须是 perpendicular distance from pivot to line of action。
+- Angle form：$M=Fr\sin\theta$；先确认 $\theta$ 是 force 与 lever 的 angle。
+- Rotational equilibrium：clockwise moments = anticlockwise moments；完整 equilibrium 还要满足 resultant force = zero。
+- Couple：equal and opposite parallel forces on the same object，$M=Fs$。
+- Centre of gravity 是 weight 可视为作用的 point；stability 取决于 weight line of action 是否落在 base 内。
+- 提高 stability：lower centre of gravity、wider base、lower mass distribution。
+- 解题始终标记 pivot、directions、perpendicular distances 与 sign convention。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页依据 `1. Mechanics - Materials.pdf` 中 **Moments** 单元整理，覆盖 `1.15 Moments` 与 `1.16 Centre of Gravity & The Principle of Moments`（PDF pp. 71-79）。页面中的 7 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。
+:::

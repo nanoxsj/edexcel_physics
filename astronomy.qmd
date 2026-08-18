@@ -1,0 +1,327 @@
+---
+title: "5.9 Astronomy"
+subtitle: "Astronomical distances, HR diagrams and stellar evolution / 天文距离、HR 图与恒星演化"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- use the inverse square law of flux to determine distance or luminosity;
+- explain stellar parallax and use $d=1/p$ in parsecs;
+- explain how standard candles build a cosmic distance ladder;
+- interpret a Hertzsprung-Russell (HR) diagram;
+- identify main sequence, red giant, red supergiant and white dwarf regions;
+- describe the life cycle of low-mass and high-mass stars.
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Astronomers measure distance using a sequence of methods, from nearby objects to distant galaxies:
+
+$$
+\text{radar ranging}\rightarrow\text{parallax}\rightarrow\text{main-sequence fitting}
+\rightarrow\text{Cepheid variables}\rightarrow\text{Type Ia supernovae}.
+$$
+
+The HR diagram links a star's luminosity and surface temperature. A star's initial mass determines the path it follows after leaving the main sequence.
+
+<span class="tag">Radiant Flux</span>
+<span class="tag">Parallax</span>
+<span class="tag">Standard Candle</span>
+<span class="tag">HR Diagram</span>
+<span class="tag">Stellar Evolution</span>
+:::
+
+## 5.40 Inverse Square Law of Flux / 辐射通量反平方定律
+
+When light leaves a star, it spreads uniformly through a spherical shell. At distance $d$, the shell has area $4\pi d^2$. Therefore the **radiant flux intensity** or observed intensity is
+
+$$
+F=\frac{L}{4\pi d^2},
+$$
+
+where $F$ is in $\mathrm{W\,m^{-2}}$, $L$ is the source luminosity in W and $d$ is the distance from the source in m.
+
+This assumes that:
+
+- radiation spreads uniformly in all directions;
+- no radiation is absorbed between the source and observer;
+- the luminosity of the source is constant.
+
+For a fixed star:
+
+$$
+F\propto\frac1{d^2}.
+$$
+
+If the distance doubles, the light spreads over four times the area and the measured flux becomes one quarter as large.
+
+::: {.knowledge-figure}
+![](assets/notes/astronomy/inverse-flux.png){fig-alt="Original independently extracted diagram showing stellar radiation spreading over spherical shells and decreasing in intensity with distance"}
+
+The same luminosity is spread over a larger spherical area as distance increases.
+:::
+
+::: {.example-card}
+### Worked example 1 / 例题 1 · Distance from luminosity and flux
+
+A star has luminosity $L=4.8\times10^{27}\ \mathrm{W}$ and observed flux $F=2.6\ \mathrm{nW\,m^{-2}}$. Estimate its distance.
+
+Convert the flux:
+
+$$
+F=2.6\times10^{-9}\ \mathrm{W\,m^{-2}}.
+$$
+
+Rearrange the inverse square law:
+
+$$
+d=\sqrt{\frac{L}{4\pi F}}
+=\sqrt{\frac{4.8\times10^{27}}{4\pi(2.6\times10^{-9})}
+\approx3.8\times10^{17}\ \mathrm{m}.
+$$
+
+**Answer / 答案：** $d\approx3.8\times10^{17}\ \mathrm{m}$.
+:::
+
+## 5.41 Parallax / 视差
+
+**Stellar parallax** is the apparent shift of a nearby star against a background of much more distant stars when the Earth is viewed from different positions in its orbit.
+
+The star is observed approximately six months apart, for example in January and July. The Earth's orbital movement provides a large baseline while the distant background stars appear fixed.
+
+For a small parallax angle $p$:
+
+$$
+\tan p=\frac{1\ \mathrm{AU}}{d},
+\qquad
+p\approx\frac{1\ \mathrm{AU}}{d}
+$$
+
+when $p$ is measured in radians. In the astronomical unit system:
+
+$$
+d(\mathrm{pc})=\frac1{p(\mathrm{arcsec})}.
+$$
+
+The parsec relation is reliable for nearby stars, approximately up to $100\ \mathrm{pc}$, because parallax angles become too small to measure accurately at greater distances.
+
+::: {.knowledge-figure}
+![](assets/notes/astronomy/distance-ladder-2.png){fig-alt="Original independently extracted cosmic distance ladder panel showing parallax and main-sequence fitting"}
+
+Parallax is the first major stellar distance method beyond Solar System radar ranging.
+:::
+
+::: {.example-card}
+### Worked example 2 / 例题 2 · Proxima Centauri
+
+Proxima Centauri has a parallax of $0.768$ arcsec. Find its distance in parsecs and light-years.
+
+$$
+d=\frac1p=\frac1{0.768}=1.30\ \mathrm{pc}.
+$$
+
+Using $1\ \mathrm{pc}\approx3.26\ \mathrm{ly}$:
+
+$$
+d=(1.30)(3.26)\approx4.2\ \mathrm{ly}.
+$$
+
+**Answer / 答案：** $d\approx1.30\ \mathrm{pc}\approx4.2\ \mathrm{ly}$.
+:::
+
+## 5.42 Standard Candles / 标准烛光
+
+A **standard candle** is an astronomical object with a known luminosity because of a characteristic property of its class. Once its luminosity $L$ is known, measure its flux $F$ and calculate distance using
+
+$$
+d=\sqrt{\frac{L}{4\pi F}}.
+$$
+
+Important examples:
+
+- **Cepheid variable stars**: pulsate with a regular period; the period-luminosity relationship allows their luminosity to be found;
+- **Type Ia supernovae**: white dwarf explosions with a characteristic luminosity at maximum brightness.
+
+Standard candles are useful for objects too distant for direct parallax. Combining several methods gives a **cosmic distance ladder**.
+
+::: {.knowledge-figure}
+![](assets/notes/astronomy/distance-ladder-1.png){fig-alt="Original independently extracted diagram showing the Cepheid period-luminosity relationship in the cosmic distance ladder"}
+
+The period of a Cepheid variable gives information about its luminosity, so comparing its measured flux with its known luminosity gives distance.
+:::
+
+### Cosmic distance ladder / 宇宙距离阶梯
+
+The ladder may include:
+
+1. radar ranging within the Solar System;
+2. parallax for nearby stars;
+3. main-sequence fitting for star clusters;
+4. Cepheid variables for nearby galaxies;
+5. Type Ia supernovae for still more distant galaxies.
+
+## 5.43 Hertzsprung-Russell Diagram / Hertzsprung-Russell 图
+
+The **Hertzsprung-Russell (HR) diagram** plots star luminosity against surface temperature.
+
+- Vertical axis: luminosity, often relative to the Sun, increasing upwards.
+- Horizontal axis: surface temperature in K, with hot stars on the left and cool stars on the right.
+- Most stable stars lie on the **main sequence**.
+
+::: {.knowledge-figure}
+![](assets/notes/astronomy/hr-diagram.png){fig-alt="Original independently extracted Hertzsprung-Russell diagram showing main sequence, giants, supergiants and white dwarfs"}
+
+Read the temperature axis carefully: it decreases from left to right. A star on the upper right is cool but very luminous, so it must have a very large surface area.
+:::
+
+### Main regions / 主要区域
+
+| Region | Temperature | Luminosity | Typical size |
+|---|---|---|---|
+| Main sequence | Range of temperatures | Increases with temperature along the band | Normal stellar range |
+| Red giants | Relatively cool | High | Large |
+| Red supergiants | Relatively cool | Extremely high | Very large |
+| White dwarfs | Hot | Low | Very small |
+
+The HR diagram shows stable phases. Short-lived transitional phases may not contain many observed stars. Black holes do not appear because they emit no light.
+
+::: {.example-card}
+### Worked example 3 / 例题 3 · Classifying an HR diagram
+
+On a diagram with regions A, B, C and D, the usual classification is:
+
+- A: white dwarfs;
+- B: main sequence;
+- C: red supergiants;
+- D: red giants.
+
+For a star with surface temperature $20\,000\ \mathrm{K}$ and luminosity $10^4$ times the Sun, plot the point at $20\,000\ \mathrm{K}$ on the horizontal axis and $10^4L_{\odot}$ on the vertical axis. Since the temperature axis is reversed, the point lies towards the left of the diagram.
+:::
+
+::: {.knowledge-figure}
+![](assets/notes/astronomy/hr-example-areas.png){fig-alt="Original independently extracted HR diagram exercise showing regions A, B, C and D and the Sun"}
+
+For plotting questions, first identify the axes and their directions, then locate temperature and luminosity separately.
+:::
+
+## 5.44 The Life Cycle of Stars / 恒星生命周期
+
+The route through stellar evolution depends mainly on the star's initial mass. The first four stages are common to all stars.
+
+### Initial stages for all stars / 所有恒星的初始阶段
+
+1. **Nebula**: a giant cloud of hydrogen gas and dust. Gravity causes denser regions to collapse.
+2. **Protostar**: gravitational collapse increases particle kinetic energy, temperature and infrared emission.
+3. **Nuclear fusion**: at millions of kelvin, hydrogen nuclei fuse into helium and release energy.
+4. **Main sequence star**: inward gravitational pressure is balanced by outward gas and radiation pressure. The star spends most of its life in this stable phase.
+
+The approximate branch point is $1.4M_{\odot}$:
+
+- low mass: $M<1.4M_{\odot}$;
+- high mass: $M>1.4M_{\odot}$.
+
+### Low-mass stars / 低质量恒星
+
+After the main sequence:
+
+1. **Red giant**: core hydrogen runs out; the core contracts, outer layers expand and cool, and shell fusion continues.
+2. **Planetary nebula**: the outer layers are released.
+3. **White dwarf**: the hot, dense remnant carbon-oxygen core remains after the outer layers have gone. It is not massive enough to continue normal fusion.
+
+::: {.knowledge-figure}
+![](assets/notes/astronomy/low-mass-lifecycle.png){fig-alt="Original independently extracted diagram showing the balanced forces in a main sequence star"}
+
+During the main sequence, inward gravitational pressure is balanced by outward gas and radiation pressure.
+:::
+
+### High-mass stars / 高质量恒星
+
+After the main sequence:
+
+1. **Red supergiant**: shell and core fusion continue through heavier elements, eventually producing an iron core.
+2. **Supernova**: the iron core collapses and the outer layers are expelled in a powerful explosion.
+3. **Neutron star or black hole**: the collapsed remnant may remain as a neutron star. If the remnant core is sufficiently massive, it collapses further to form a black hole.
+
+::: {.knowledge-figure}
+![](assets/notes/astronomy/massive-lifecycle-colour.png){fig-alt="Original independently extracted diagram showing the life cycle of a massive star from stellar nebula to neutron star or black hole"}
+
+The final outcome depends on the mass of the collapsed core. A black hole cannot be observed directly through emitted light.
+:::
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Flux
+
+If a star's distance is tripled, how does the observed flux change?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+It becomes $1/9$ as large because $F\propto1/d^2$.
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Parallax
+
+What is the distance in parsecs of a star with parallax $0.20$ arcsec?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$d=1/p=1/0.20=5.0\ \mathrm{pc}.$$
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Standard candles
+
+Why can a Cepheid variable be used as a standard candle?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Its pulsation period has a known relationship with luminosity, so its luminosity can be inferred and used with measured flux to find distance.
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · HR diagram
+
+Where are hot, low-luminosity stars found on an HR diagram?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+In the lower-left white dwarf region.
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Stellar evolution
+
+What is the final remnant of a low-mass star after the planetary nebula stage?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+A hot, dense white dwarf.
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Inverse square flux: $F=L/(4\pi d^2)$；convert nW to $\mathrm{W\,m^{-2}}$。
+- Parallax: $d(\mathrm{pc})=1/p(\mathrm{arcsec})$；parallax is suitable mainly for nearby stars。
+- Standard candles have known luminosity；use measured flux with the inverse square law。
+- HR diagram: hot is left, cool is right；luminosity increases upwards。
+- Main sequence runs diagonally；red giants/supergiants are upper right；white dwarfs are lower left。
+- Common stages: nebula -> protostar -> hydrogen fusion -> main sequence。
+- Low mass: red giant -> planetary nebula -> white dwarf。
+- High mass: red supergiant -> supernova -> neutron star or black hole。
+
+## Source note / 来源说明
+
+本页面基于：
+
+`Edexcel-ALevel-Note/Edexcel-ALevel-Note/5. Thermodynamics, Radiation, Oscillations - Cosmology.pdf`
+
+对应其中 **Astronomy 5.40-5.44**（第 130-148 页）。页面中的 7 张插图均来自这些页中的 independently extractable image objects；带 smask 的对象已合成到 white background。正文为中文讲解，Edexcel 常用的专业词汇保留 English。

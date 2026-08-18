@@ -1,0 +1,307 @@
+---
+title: "2.1 Transverse & Longitudinal Waves"
+subtitle: "Wave properties, wave equation, transverse and longitudinal motion, and wave graphs / wave properties、wave equation、transverse 与 longitudinal motion、wave graphs"
+---
+
+## Learning objectives / 学习目标
+
+学完本专题后，你应能够：
+
+- describe waves as transfers of energy and information;
+- define amplitude、wavelength、frequency、period and phase;
+- use the wave equation $v=f\lambda$;
+- distinguish transverse waves from longitudinal waves;
+- identify compressions and rarefactions;
+- interpret displacement-distance and displacement-time wave graphs。
+
+::: {.study-card}
+### The big picture / 核心思路
+
+Wave analysis 可以分成三个问题：
+
+$$
+\text{What oscillates?}
+\rightarrow
+\text{How does it oscillate?}
+\rightarrow
+\text{How fast does the pattern travel?}
+$$
+
+Wave 本身传递 energy 和 information，但在 progressive wave 中，medium particles 通常只在 equilibrium position 附近 oscillate，并不随 wave 一起向前移动。
+
+<span class="tag">Amplitude</span>
+<span class="tag">Wavelength</span>
+<span class="tag">Frequency</span>
+<span class="tag">Transverse</span>
+<span class="tag">Longitudinal</span>
+:::
+
+## 2.1.1 Properties of waves / wave properties
+
+### Progressive waves / progressive waves
+
+**Progressive wave** 是一种向外传播的 disturbance，能量由一个 position transfer 到另一个 position。Wave 传递 energy，但 medium particles 只进行 local oscillations。
+
+常见 wave quantities：
+
+| Quantity | Symbol | Meaning | Unit |
+|---|---|---|---|
+| Amplitude | $A$ | displacement from equilibrium to maximum displacement | m |
+| Wavelength | $\lambda$ | distance between adjacent points in phase | m |
+| Frequency | $f$ | oscillations per second | Hz |
+| Period | $T$ | time for one complete oscillation | s |
+| Wave speed | $v$ | speed at which the wave pattern travels | m s$^{-1}$ |
+| Phase difference | $\phi$ | position in the oscillation cycle relative to another point | rad or degrees |
+
+Amplitude 是 displacement 的 maximum magnitude，不是 crest 到 trough 的 total height；crest-to-trough distance 是 $2A$。
+
+::: {.knowledge-figure}
+![](assets/notes/transverse-longitudinal-waves/wave-properties.png){fig-alt="Original independently extracted diagram labelling amplitude and wavelength on a wave"}
+
+相邻 crests 或相邻 troughs 之间的 distance 是 one wavelength。
+:::
+
+### Frequency and period / frequency 与 period
+
+$$
+\boxed{f=\frac{1}{T}}
+\qquad\text{and}\qquad
+\boxed{T=\frac{1}{f}}.
+$$
+
+Frequency 越高，period 越短；两者描述同一个 oscillation rate。
+
+## 2.1.2 The wave equation / wave equation
+
+Wave speed、frequency 和 wavelength 的关系：
+
+$$
+\boxed{v=f\lambda}
+$$
+
+也可以写成：
+
+$$
+v=\frac{\lambda}{T}.
+$$
+
+注意：$v$ 是 wave pattern 的 speed，不一定是 medium particle 的 instantaneous speed。
+
+### Worked example / 例题 · Finding wavelength
+
+一个 sound wave 的 frequency 是 $500\ \mathrm{Hz}$，speed 是 $340\ \mathrm{m\,s^{-1}}$。求 wavelength。
+
+$$
+\lambda=\frac{v}{f}=\frac{340}{500}=0.68\ \mathrm{m}.
+$$
+
+**Answer / 答案：** $\lambda=0.68\ \mathrm{m}$。
+
+### Worked example / 例题 · Finding frequency
+
+一个 wave 的 wavelength 是 $2.4\ \mathrm{m}$，wave speed 是 $12\ \mathrm{m\,s^{-1}}$：
+
+$$
+f=\frac{v}{\lambda}=\frac{12}{2.4}=5.0\ \mathrm{Hz},
+\qquad
+T=\frac{1}{5.0}=0.20\ \mathrm{s}.
+$$
+
+## 2.1.3 Longitudinal waves / longitudinal waves
+
+在 **longitudinal wave** 中，medium particles 的 oscillations 与 energy transfer direction **parallel**。
+
+Longitudinal waves 包含：
+
+- compressions：particles 较密，pressure / density 较高；
+- rarefactions：particles 较疏，pressure / density 较低。
+
+Sound in air 是 longitudinal wave。空气 molecules 在 sound wave 传播方向前后 oscillate，但不会随 sound wave 从 speaker 一直移动到 listener。
+
+::: {.knowledge-figure}
+![](assets/notes/transverse-longitudinal-waves/longitudinal-waves.png){fig-alt="Original independently extracted diagram showing compressions and rarefactions in a longitudinal wave"}
+
+Compression 与 compression 之间，或 rarefaction 与 rarefaction 之间的距离，是 longitudinal wave 的 wavelength。
+:::
+
+### Longitudinal wave graph / longitudinal wave graph
+
+Longitudinal wave 可以用 displacement-distance graph 表示，但 graph 的 horizontal axis 是 position，不是 particles 的 actual curved path。也可以画 pressure 或 density variation against position。
+
+## 2.1.4 Transverse waves / transverse waves
+
+在 **transverse wave** 中，medium particles 的 oscillations 与 energy transfer direction **perpendicular**。
+
+Examples：
+
+- waves on a string；
+- water surface waves 的 idealised transverse component；
+- electromagnetic waves，例如 light、radio 与 X-rays；
+- seismic S-waves。
+
+Transverse wave 有 crests 与 troughs。对于 transverse wave，polarisation 是可能的，因为 oscillations 有明确的 perpendicular direction；longitudinal wave 不能 undergo ordinary polarisation。
+
+::: {.knowledge-figure}
+![](assets/notes/transverse-longitudinal-waves/transverse-waves.png){fig-alt="Original independently extracted diagram showing oscillation direction perpendicular to the direction of energy transfer in a transverse wave"}
+
+判断 wave type 时，比较 particle oscillation direction 与 wave energy transfer direction，而不是看 wave 的 graphical shape。
+:::
+
+### Comparing transverse and longitudinal waves / 对比
+
+| Feature | Transverse wave | Longitudinal wave |
+|---|---|---|
+| Particle oscillation | perpendicular to energy transfer | parallel to energy transfer |
+| Distinctive features | crests and troughs | compressions and rarefactions |
+| Polarisation | possible | not possible in the usual sense |
+| Example | light、wave on a string | sound in air |
+
+## 2.1.5 Representing waves on graphs / 用 graphs 表示 waves
+
+### Displacement-distance graph / displacement-distance graph
+
+在固定时刻，把不同 positions 的 displacement 画出来：
+
+- amplitude 是 vertical displacement from equilibrium；
+- wavelength 是相邻同相 points 的 horizontal distance；
+- graph 的 shape 显示同一时刻的 spatial pattern。
+
+### Displacement-time graph / displacement-time graph
+
+在固定 position，记录 displacement 随 time 的变化：
+
+- amplitude 是 vertical maximum displacement；
+- period 是相邻同相 points 的 time interval；
+- frequency 为 $f=1/T$；
+- graph 描述一个 medium particle 的 oscillation，不是 wave 在空间中的 shape。
+
+同一个 progressive wave 的 displacement-distance graph 与 displacement-time graph 可能形状相似，但 horizontal axes 的 physical meaning 不同。
+
+::: {.knowledge-figure}
+![](assets/notes/transverse-longitudinal-waves/wave-graphs.png){fig-alt="Original independently extracted graphs showing how transverse and longitudinal waves can be represented"}
+:::
+
+### Phase and phase difference / phase difference
+
+两个 points **in phase**：
+
+- displacement 相同；
+- velocity direction 相同；
+- phase difference 是 $0$ 或 $2\pi$ 的 integer multiples；
+
+相隔 half a wavelength 的 points 通常 **antiphase**：
+
+$$
+\Delta\phi=\pi\ \mathrm{rad}=180^\circ.
+$$
+
+对于相隔 path difference $\Delta x$ 的 points：
+
+$$
+\boxed{\Delta\phi=2\pi\frac{\Delta x}{\lambda}}.
+$$
+
+如果 phase difference 用 degrees：
+
+$$
+\Delta\phi=360^\circ\frac{\Delta x}{\lambda}.
+$$
+
+::: {.knowledge-figure}
+![](assets/notes/transverse-longitudinal-waves/wave-graph-relationships.png){fig-alt="Original independently extracted wave graph diagram showing wavelength, phase and relationships between wave quantities"}
+:::
+
+### Phase difference example / phase difference 例题
+
+两个 points 相距 $0.25\lambda$：
+
+$$
+\Delta\phi=2\pi(0.25)=\frac{\pi}{2}\ \mathrm{rad}=90^\circ.
+$$
+
+两个 points 相距 $0.50\lambda$，phase difference 为 $\pi\ \mathrm{rad}$，即 antiphase。
+
+## Quick self-check / 快速自检
+
+::: {.question-card}
+### Check 1 / 检查 1 · Wave transfer
+
+What is transferred by a progressive wave?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Energy and information；medium particles 通常只在 equilibrium position 附近 oscillate。
+</details>
+:::
+
+::: {.question-card}
+### Check 2 / 检查 2 · Wave equation
+
+What equation links wave speed, frequency and wavelength?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$$v=f\lambda.$$ 
+</details>
+:::
+
+::: {.question-card}
+### Check 3 / 检查 3 · Wave type
+
+What is the difference between transverse and longitudinal waves?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Transverse：oscillation perpendicular to energy transfer；longitudinal：oscillation parallel to energy transfer。
+</details>
+:::
+
+::: {.question-card}
+### Check 4 / 检查 4 · Longitudinal wave
+
+What are compressions and rarefactions?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Compressions 是 particles 较密、pressure 较高的 regions；rarefactions 是 particles 较疏、pressure 较低的 regions。
+</details>
+:::
+
+::: {.question-card}
+### Check 5 / 检查 5 · Graphs
+
+On a displacement-time graph, what does the time between adjacent peaks represent?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+Period $T$；frequency 为 $f=1/T$。
+</details>
+:::
+
+::: {.question-card}
+### Check 6 / 检查 6 · Phase
+
+What is the phase difference between points separated by half a wavelength?
+
+<details class="answer-panel"><summary>Show answer / 显示答案</summary>
+
+$\pi\ \mathrm{rad}$ 或 $180^\circ$，即 antiphase。
+</details>
+:::
+
+## Exam checklist / 考试清单
+
+- Progressive wave transfer energy/information；medium particles 不会整体随 wave 前进。
+- $f=1/T$，$v=f\lambda$；检查 units 是否一致。
+- Amplitude 是 equilibrium 到 crest/trough 的最大 displacement；crest-to-trough 是 $2A$。
+- Transverse：oscillation perpendicular；longitudinal：oscillation parallel。
+- Longitudinal wave 用 compressions / rarefactions 描述；transverse wave 用 crests / troughs 描述。
+- Displacement-distance graph 反映 spatial pattern；displacement-time graph 反映一个位置的 oscillation。
+- $\Delta\phi=2\pi\Delta x/\lambda$；half wavelength 对应 $180^\circ$ antiphase。
+- Polarisation 是 transverse wave 的特征，ordinary longitudinal wave 不能 polarise。
+
+::: {.source-card}
+### Source note / 来源说明
+
+本页依据 `2. Waves - Electricity.pdf` 中 **Transverse & Longitudinal Waves** 单元整理，覆盖 `2.1 Properties of Waves` 至 `2.5 Representing Waves on Graphs`（PDF pp. 3-15）。页面中的 5 张图均来自该 PDF 中可独立提取的 image objects；正文采用中文解释，Edexcel 常用的专业词汇保留 English。
+:::

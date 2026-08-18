@@ -42,6 +42,7 @@ body:has(.home-hero) h2::before { content: ""; display: inline-block; width: .55
 body:has(.home-hero) .unit-four { --paper: #0369a1; --paper-rgb: 3, 105, 161; }
 body:has(.home-hero) .unit-one { --paper: #b45309; --paper-rgb: 180, 83, 9; }
 body:has(.home-hero) .unit-two { --paper: #0891b2; --paper-rgb: 8, 145, 178; }
+body:has(.home-hero) .unit-three { --paper: #2563eb; --paper-rgb: 37, 99, 235; }
 body:has(.home-hero) .unit-five { --paper: #6d28d9; --paper-rgb: 109, 40, 217; }
 body:has(.home-hero) .unit-six { --paper: #0f766e; --paper-rgb: 15, 118, 110; }
 body:has(.home-hero) .topic-card {
